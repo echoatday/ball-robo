@@ -21,6 +21,8 @@ enum Lens {
 	FULLDOME,
 }
 
+@export var z_distance = 0.1
+
 ## The horizontal FoV of the camera, in degrees.[br]
 ## [b]Warning:[/b] This value is not accurate for most lenses.
 @export_range(10, 360) var fovx := 150.0:
@@ -61,14 +63,16 @@ var mat := ShaderMaterial.new()
 
 
 func _ready() -> void:
+	var original_cull_mask := cull_mask
 	render_layer = int(pow(2, render_layer - 1))
 	cull_mask = render_layer
 
 	render_quad = MeshInstance3D.new()
 	add_child(render_quad)
-	render_quad.translate_object_local(Vector3.FORWARD * (near + 0.1 * (far - near)))
+	render_quad.translate_object_local(Vector3.FORWARD * (near + z_distance * (far - near)))
 	var quad_mesh := QuadMesh.new()
 	quad_mesh.size = Vector2(2, 2)
+	#quad_mesh.center_offset.x = clip_near # for testing purposes
 	render_quad.mesh = quad_mesh
 	render_quad.layers = render_layer
 	render_quad.mesh.surface_set_material(0, mat)
@@ -76,6 +80,7 @@ func _ready() -> void:
 	mat.shader = preload("res://addons/godot360/src/camera360.gdshader")
 	mat.set_shader_parameter("fovx", fovx)
 	mat.set_shader_parameter("lens", lens)
+	#mat.set_shader_parameter("show_grid", true)
 	@warning_ignore("unsafe_property_access")
 	mat.set_shader_parameter("resolution", get_viewport().size)
 	mat.set_shader_parameter("subcamera_fov", camera_fov)
@@ -91,7 +96,7 @@ func _ready() -> void:
 		camera.fov = camera_fov
 		camera.near = clip_near
 		camera.far = clip_far
-		camera.cull_mask -= render_layer
+		camera.cull_mask = original_cull_mask & ~render_layer
 		camera.environment = camera_environment
 		cameras.append(camera)
 

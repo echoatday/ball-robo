@@ -381,7 +381,7 @@ mesh = SubResource("PrismMesh_bqny8")
 
 [sub_resource type="PrismMesh" id="PrismMesh_qabq5"]
 material = ExtResource("10_lnno2")
-size = Vector3(1.5, 1.5, 2)
+size = Vector3(1.25, 1.25, 2)
 
 [sub_resource type="MultiMesh" id="MultiMesh_bqny8"]
 transform_format = 1
@@ -767,6 +767,8 @@ _surfaces = [{
 "vertex_data": PackedByteArray("AACAPgAAAAAAAAC/AABAPwAAAAAAAAC/AABAPwAAgD8AAAC/AACAPgAAgD8AAAC/AAAAPwAAAAAAAAC+AABAPwAAAAAAAAC/AACAPgAAAAAAAAC/AAAAPwAAgD8AAAC+AACAPgAAgD8AAAC/AABAPwAAgD8AAAC/AAAAPwAAAAAAAAC+AACAPgAAAAAAAAC/AACAPgAAgD8AAAC/AAAAPwAAgD8AAAC+AAAAPwAAgD8AAAC+AABAPwAAgD8AAAC/AABAPwAAAAAAAAC/AAAAPwAAAAAAAAC+AACAvgAAkD8AAEA/AACAvgAAAAAAAKA+AACAPgAAAAAAAKA+AACAPgAAkD8AAEA/AAAAAAAAgL4AABA/AACAPgAAAAAAAKA+AACAvgAAAAAAAKA+AAAAAAAAYD8AAIA/AACAPgAAkD8AAEA/AACAPgAAAAAAAKA+AAAAAAAAgL4AABA/AAAAAAAAYD8AAIA/AAAAAAAAgL4AABA/AACAvgAAAAAAAKA+AACAvgAAkD8AAEA/AACAvgAAkD8AAEA/AACAPgAAkD8AAEA/AAAAAAAAYD8AAIA/AAAAvwAAwL4AAMC+AAAgvgAAAL4AAMC+AAA4vwAAQD8AADi/AADAvgAAgD8AABi/AAA4vwAAQD8AADi/AAAgvgAAAL4AAMC+AABYvwAAgD8AAIC+AAA4vwAAQD8AADi/AADAvgAAgD8AABi/AAAAvwAAwL4AAMC+AAA4vwAAQD8AADi/AABYvwAAgD8AAIC+AADAvgAAAL4AAAC9AAAgvgAAAL4AAMC+AAAAvwAAwL4AAMC+AABYvwAAgD8AAIC+AADAvgAAAL4AAAC9AAAAvwAAwL4AAMC+AADAvgAAAL4AAAC9AADAvgAAgD8AABi/AAAgvgAAAL4AAMC+AADAvgAAAL4AAAC9AABYvwAAgD8AAIC+AADAvgAAgD8AABi//////////z//////////P/////////8//////////z//fwAA/3//P/9/AAD/f/8//38AAP9//z//f////3//v/9/////f/+//3////9//78yM/9//3//vzIz/3//f/+/MjP/f/9//78yM/9//3//v8zM/3//f/8/zMz/f/9//z/MzP9//3//P8zM/3//f/8/otv//////z+i2///////P6Lb//////8/otv//////z//vwAA/3//P/+/AAD/f/8//78AAP9//z//v9Ft/3//P/+/0W3/f/8//7/Rbf9//z//v9Ft/3//P/8/0W3//wAA/z/Rbf//AAD/P9Ft//8AAP8/0W3//wAA/3//v/9/AAD/f/+//38AAP9//7//fwAAGejlEP+//z8Z6OUQ/7//Pxno5RD/v/8/jfbmI/+//z+N9uYj/7//P4325iP/v/8/Nzwy4/+//z83PDLj/7//Pzc8MuP/v/8/qRboXP///x+pFuhc////H6kW6Fz///8f0anaRAAA/x/RqdpEAAD/H9Gp2kQAAP8f7zv8agAA/x/vO/xqAAD/H+87/GoAAP8frMCClf8//z+swIKV/z//P6zAgpX/P/8/8qlEnf8//z/yqUSd/z//P/KpRJ3/P/8/")
 }]
 
+[sub_resource type="QuadMesh" id="QuadMesh_d4mp6"]
+
 [node name="Player" type="CharacterBody3D" unique_id=218428464 node_paths=PackedStringArray("camera", "camera_gimbal", "cockpit", "collider", "stuck_area_shape", "sphere", "bounce_sphere", "entire_ui", "reticle", "reticle_pilot", "dummy_reticle", "dummy_reticle2", "box_display", "dead_text", "pilot_cast", "grapple_cable", "grapple_cast", "spin_cast", "pilot_rig", "seat", "cockpit_light", "estop_button", "estop_button_body", "disable_movement_timer", "regrab_timer", "coyote_timer", "lever_timer", "email_reference")]
 physics_interpolation_mode = 1
 collision_layer = 2
@@ -790,7 +792,7 @@ dummy_reticle2 = NodePath("Cockpit/Sphere/UI/dummy_reticle_pilot_2")
 box_display = NodePath("Cockpit/Sphere/UI/Reticle/box")
 dead_text = NodePath("Cockpit/Sphere/DeadText")
 pilot_cast = NodePath("Cockpit/Seat/camera_gimbal/camera/PilotCast")
-grapple_cable = NodePath("Cockpit/Sphere/Icosphere/Screens/ico_walking/gun/cable_controller")
+grapple_cable = NodePath("Cockpit/Sphere/Icosphere/Screens/walking/ico_walking/gun/cable_controller")
 grapple_cast = NodePath("Cockpit/Sphere/UI/Reticle/GrappleCast")
 spin_cast = NodePath("Cockpit/Sphere/UI/Reticle/SpinCast")
 pilot_rig = NodePath("Cockpit/Seat/pilot_rig")
@@ -801,7 +803,7 @@ estop_button_body = NodePath("Cockpit/Seat/pilot_rig/heat_gauge/e_button/estop_b
 disable_movement_timer = NodePath("Timer")
 regrab_timer = NodePath("Timer2")
 coyote_timer = NodePath("CoyoteTimer")
-lever_timer = NodePath("Cockpit/Sphere/Icosphere/Screens/ico_walking/gun/LeverTimer")
+lever_timer = NodePath("Cockpit/Sphere/Icosphere/Screens/walking/ico_walking/gun/LeverTimer")
 email_reference = NodePath("Cockpit/Seat/pilot_rig/screen_u/email_border")
 
 [node name="PlayerCollision3D" type="CollisionShape3D" parent="." unique_id=475040309]
@@ -845,23 +847,24 @@ physics_interpolation_mode = 1
 
 [node name="camera" type="Camera3D" parent="Cockpit/Seat/camera_gimbal" unique_id=318843731 node_paths=PackedStringArray("subviewport")]
 physics_interpolation_mode = 1
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.00010433793)
+cull_mask = 2
 current = true
 far = 500.0
 script = ExtResource("3_84ti5")
 fovx = 160.0
 lens = 1
-clip_near = 0.001
+clip_near = 0.009999999999999998
 camera_environment = ExtResource("4_qycqj")
 subviewport = NodePath("SubViewport")
 metadata/_custom_type_script = "uid://7m0ekawqrbcw"
 
 [node name="SubViewport" type="SubViewport" parent="Cockpit/Seat/camera_gimbal/camera" unique_id=1919873154]
+transparent_bg = true
 vrs_mode = 1
 size = Vector2i(2048, 2048)
 
 [node name="reticle_pilot" type="Sprite3D" parent="Cockpit/Seat/camera_gimbal/camera" unique_id=827514668]
-transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, 0, -0.03)
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, -0.3)
 layers = 2
 cast_shadow = 0
 modulate = Color(0.44797218, 1, 0.99787265, 1)
@@ -874,11 +877,30 @@ pointer_texture = Array[Texture]([ExtResource("2_ax5xn"), ExtResource("8_36yat")
 
 [node name="PilotCast" type="RayCast3D" parent="Cockpit/Seat/camera_gimbal/camera" unique_id=1117786796]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
-target_position = Vector3(0, 0, 0.1)
+target_position = Vector3(0, 0, 1)
 collision_mask = 8
 debug_shape_thickness = 1
 
+[node name="outcamera" type="Camera3D" parent="Cockpit/Seat/camera_gimbal/camera" unique_id=717421105 node_paths=PackedStringArray("subviewport")]
+physics_interpolation_mode = 1
+cull_mask = 1048573
+current = true
+far = 500.0
+script = ExtResource("3_84ti5")
+z_distance = 0.2
+fovx = 160.0
+lens = 1
+clip_near = 0.009999999999999998
+camera_environment = ExtResource("4_qycqj")
+subviewport = NodePath("SubViewport")
+metadata/_custom_type_script = "uid://7m0ekawqrbcw"
+
+[node name="SubViewport" type="SubViewport" parent="Cockpit/Seat/camera_gimbal/camera/outcamera" unique_id=2076982393]
+vrs_mode = 1
+size = Vector2i(2048, 2048)
+
 [node name="pilot_rig" type="Node3D" parent="Cockpit/Seat" unique_id=1503290293 node_paths=PackedStringArray("shake_timer")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 0, 0, 0)
 script = ExtResource("5_blnfk")
 shake_timer = NodePath("SeatShakeTimer")
 
@@ -5173,17 +5195,18 @@ wait_time = 0.1
 one_shot = true
 
 [node name="Sphere" type="Node3D" parent="Cockpit" unique_id=1770536803 node_paths=PackedStringArray("icosphere", "screen", "walk_sphere", "arms")]
-transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 0, 0, 0)
+transform = Transform3D(13, 0, 0, 0, 13, 0, 0, 0, 13, 0, 0, 0)
 top_level = true
 script = ExtResource("14_y10qh")
 icosphere = NodePath("Icosphere")
 screen = [NodePath("Icosphere/Screens/ico_1"), NodePath("Icosphere/Screens/ico_2"), NodePath("Icosphere/Screens/ico_3"), NodePath("Icosphere/Screens/ico_4"), NodePath("Icosphere/Screens/ico_5"), NodePath("Icosphere/Screens/ico_6"), NodePath("Icosphere/Screens/ico_7"), NodePath("Icosphere/Screens/ico_8"), NodePath("Icosphere/Screens/ico_9"), NodePath("Icosphere/Screens/ico_10"), NodePath("Icosphere/Screens/ico_11"), NodePath("Icosphere/Screens/ico_12"), NodePath("Icosphere/Screens/ico_13"), NodePath("Icosphere/Screens/ico_14"), NodePath("Icosphere/Screens/ico_15"), NodePath("Icosphere/Screens/ico_16"), NodePath("Icosphere/Screens/ico_17"), NodePath("Icosphere/Screens/ico_18"), NodePath("Icosphere/Screens/ico_19"), NodePath("Icosphere/Screens/ico_20"), NodePath("Icosphere/Screens/ico_21"), NodePath("Icosphere/Screens/ico_22"), NodePath("Icosphere/Screens/ico_23"), NodePath("Icosphere/Screens/ico_24"), NodePath("Icosphere/Screens/ico_25"), NodePath("Icosphere/Screens/ico_26"), NodePath("Icosphere/Screens/ico_27"), NodePath("Icosphere/Screens/ico_28"), NodePath("Icosphere/Screens/ico_29"), NodePath("Icosphere/Screens/ico_30"), NodePath("Icosphere/Screens/ico_31"), NodePath("Icosphere/Screens/ico_32"), NodePath("Icosphere/Screens/ico_33"), NodePath("Icosphere/Screens/ico_34"), NodePath("Icosphere/Screens/ico_35"), NodePath("Icosphere/Screens/ico_36"), NodePath("Icosphere/Screens/ico_37"), NodePath("Icosphere/Screens/ico_38"), NodePath("Icosphere/Screens/ico_39"), NodePath("Icosphere/Screens/ico_40")]
-walk_sphere = NodePath("Icosphere/Screens/ico_walking")
-arms = NodePath("Icosphere/Screens/ico_walking/ArmPath")
+walk_sphere = NodePath("Icosphere/Screens/walking")
+arms = NodePath("Icosphere/Screens/walking/ArmPath")
 
 [node name="UI" type="Node3D" parent="Cockpit/Sphere" unique_id=538750737]
 
 [node name="halo" type="MeshInstance3D" parent="Cockpit/Sphere/UI" unique_id=2120037919]
+layers = 2
 mesh = SubResource("SphereMesh_ksomn")
 skeleton = NodePath("../../../..")
 script = ExtResource("22_07ay5")
@@ -5192,11 +5215,11 @@ script = ExtResource("22_07ay5")
 transform = Transform3D(-0.35, 0, -5.284853e-08, 0, 0.35, 0, 5.284853e-08, 0, -0.35, 0, 0, -0.2)
 
 [node name="SpinCast" type="RayCast3D" parent="Cockpit/Sphere/UI/Reticle" unique_id=211535948]
-target_position = Vector3(0, 0, 30)
+target_position = Vector3(0, 0, 3)
 collision_mask = 0
 
 [node name="GrappleCast" type="ShapeCast3D" parent="Cockpit/Sphere/UI/Reticle" unique_id=1167853482]
-transform = Transform3D(0.77, 0, 0, 0, 0.77, 0, 0, 0, 0.77, 0, 0, 0)
+transform = Transform3D(0.075, 0, 0, 0, 0.075, 0, 0, 0, 0.075, 0, 0, 0)
 shape = SubResource("ConvexPolygonShape3D_7s8xn")
 target_position = Vector3(0, 0, 0)
 margin = 0.04
@@ -5205,6 +5228,7 @@ collision_mask = 256
 
 [node name="box" type="Sprite3D" parent="Cockpit/Sphere/UI/Reticle" unique_id=1926687302]
 transform = Transform3D(-2.6, 0, -3.9258907e-07, 0, 2.6, 0, 3.9258907e-07, 0, -2.6, 0, 0, 0)
+layers = 2
 pixel_size = 0.0001
 double_sided = false
 alpha_cut = 1
@@ -5288,6 +5312,7 @@ script = ExtResource("29_84ti5")
 
 [node name="speedometer_direction_base" type="MeshInstance3D" parent="Cockpit/Sphere/UI" unique_id=1602059318]
 transform = Transform3D(0.5, 0, 0, 0, -1.0927847e-08, 0.5, 0, -0.25, -2.1855694e-08, 0.062, -0.013, -0.073684625)
+layers = 2
 mesh = SubResource("CylinderMesh_afj6a")
 skeleton = NodePath("../speedometer_direction")
 
@@ -5298,10 +5323,12 @@ speedometer_base = NodePath("../speedometer_direction_base")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Cockpit/Sphere/UI/speedometer_direction" unique_id=734862088]
 transform = Transform3D(0.3, 0, 0, 0, -4.371139e-08, -0.3, 0, 1, -1.3113417e-08, 0, 0, -0.005)
+layers = 2
 mesh = SubResource("CylinderMesh_84ti5")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="Cockpit/Sphere/UI/speedometer_direction" unique_id=941672595]
 transform = Transform3D(0.8, 0, 0, 0, -2.6226834e-08, 0.8, 0, -0.6, -3.4969112e-08, 0, 0, -0.01)
+layers = 2
 mesh = SubResource("CylinderMesh_pnher")
 
 [node name="dummy_reticle_pilot_2" type="Sprite3D" parent="Cockpit/Sphere/UI" unique_id=496738371]
@@ -5316,6 +5343,7 @@ texture = ExtResource("28_xmxrx")
 
 [node name="ui_roll" type="MeshInstance3D" parent="Cockpit/Sphere/UI" unique_id=1958659508 node_paths=PackedStringArray("sphere")]
 transform = Transform3D(-3.496911e-09, 0, -0.08, 0, 0.08, 0, 0.08, 0, -3.496911e-09, -0.03270537, 0, 8.2993323e-10)
+layers = 2
 mesh = ExtResource("77_p0eor")
 skeleton = NodePath("../..")
 surface_material_override/0 = SubResource("StandardMaterial3D_dsbg5")
@@ -5324,6 +5352,7 @@ sphere = NodePath("../..")
 
 [node name="ui_yaw" type="MeshInstance3D" parent="Cockpit/Sphere/UI" unique_id=868312468]
 transform = Transform3D(-0.098, 0, -1.4797588e-08, 0, 0.098, 0, 1.4797588e-08, 0, -0.098, 0, 0.003, 0)
+layers = 2
 cast_shadow = 0
 mesh = ExtResource("78_nrwhh")
 skeleton = NodePath("../../../..")
@@ -5332,6 +5361,7 @@ script = ExtResource("80_wx1s8")
 
 [node name="ui_altitude" type="MeshInstance3D" parent="Cockpit/Sphere/UI" unique_id=1726854023]
 transform = Transform3D(0.059999995, 0, 0.10392305, 0, 0.12, 0, -0.10392305, 0, 0.059999995, -0.08835891, 0, -0.05673483)
+layers = 2
 mesh = SubResource("QuadMesh_iy5dr")
 skeleton = NodePath("../ui_yaw")
 surface_material_override/0 = SubResource("StandardMaterial3D_uobdy")
@@ -5674,22 +5704,74 @@ layers = 2
 mesh = ExtResource("67_7riei")
 surface_material_override/0 = ExtResource("28_yrgn6")
 
-[node name="ico_walking" type="MeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens" unique_id=552130949]
+[node name="walking" type="Node3D" parent="Cockpit/Sphere/Icosphere/Screens" unique_id=1189137101]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 4.4703485e-09, 0, -4.4703485e-09, 0.3, 0, 0, 0)
+
+[node name="ArmPath" type="Path3D" parent="Cockpit/Sphere/Icosphere/Screens/walking" unique_id=586217627]
+transform = Transform3D(1, 0, 0, 0, 1, 1.4901161e-08, 0, -1.4901161e-08, 1, 5.000001, 1, 1.7)
+curve = SubResource("Curve3D_blnfk")
+script = ExtResource("92_qabq5")
+distance_interval = 2.0
+
+[node name="ArmMesh1" type="MultiMeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/walking/ArmPath" unique_id=1780129099]
+layers = 2
+multimesh = SubResource("MultiMesh_qabq5")
+
+[node name="ArmMesh2" type="MultiMeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/walking/ArmPath" unique_id=634055237]
+layers = 2
+multimesh = SubResource("MultiMesh_bqny8")
+
+[node name="ClawMesh" type="MeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/walking/ArmPath" unique_id=138938031]
+transform = Transform3D(0.72649217, -0.025334, 0.6867076, -0.65283, 0.2865309, 0.70122254, -0.2145277, -0.957736, 0.19162367, 0, -3, -6)
+visible = false
+layers = 2
+mesh = SubResource("ArrayMesh_qycqj")
+skeleton = NodePath("")
+
+[node name="ClawFist" type="MeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/walking/ArmPath" unique_id=719937654]
+transform = Transform3D(0.2818733, -0.08594333, 0.7437484, -0.74789834, 0.0043900907, 0.28395295, -0.034586012, -0.7953583, -0.078799106, 0.3505087, -3, -6)
+layers = 2
+mesh = SubResource("ArrayMesh_i5kac")
+skeleton = NodePath("")
+
+[node name="ClawGrabBrain" type="MeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/walking/ArmPath" unique_id=1356570102]
+transform = Transform3D(0.2818733, -0.08594333, 0.7437484, -0.74789834, 0.0043900907, 0.28395295, -0.034586012, -0.7953583, -0.078799106, 0.3505087, -3, -6)
+visible = false
+layers = 2
+mesh = SubResource("ArrayMesh_eav3a")
+skeleton = NodePath("")
+
+[node name="ClawGrabCube" type="MeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/walking/ArmPath" unique_id=2099842007]
+transform = Transform3D(0.2818733, -0.08594333, 0.7437484, -0.74789834, 0.0043900907, 0.28395295, -0.034586012, -0.7953583, -0.078799106, 0.3505087, -3, -6)
+visible = false
+layers = 2
+mesh = SubResource("ArrayMesh_yoxdq")
+skeleton = NodePath("")
+
+[node name="BrokenArm" type="MeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/walking/ArmPath" unique_id=242406004]
+transform = Transform3D(-0.09352715, -1.2386928, 0.8407692, 0.94757473, -0.7011683, -0.92761266, 1.1590319, 0.47328973, 0.8262216, -10.459, -1.062, 0.279)
+layers = 2
+mesh = SubResource("ArrayMesh_24r77")
+skeleton = NodePath("")
+
+[node name="ico_walking" type="MeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/walking" unique_id=552130949]
+transform = Transform3D(3.34, 0, 0, 0, 3.34, 4.9769877e-08, 0, -4.9769877e-08, 3.34, 0, 0, 0)
 layers = 2
 mesh = ExtResource("69_8inck")
+skeleton = NodePath("../..")
 surface_material_override/0 = ExtResource("28_yrgn6")
 
-[node name="gun" type="MeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/ico_walking" unique_id=1336044653]
+[node name="gun" type="MeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/walking/ico_walking" unique_id=1336044653]
 transform = Transform3D(-2.7090039e-08, -2.3129766e-10, -0.6, -0.15529138, 0.5795556, 6.787999e-09, 0.5795556, 0.15529138, -2.6226834e-08, 5.588026, -0.7953503, -3.206001)
 visible = false
 mesh = ExtResource("71_be0uw")
-skeleton = NodePath("../../..")
+skeleton = NodePath("../../../..")
 surface_material_override/0 = ExtResource("69_qm4gb")
 
-[node name="cable_controller" type="Node3D" parent="Cockpit/Sphere/Icosphere/Screens/ico_walking/gun" unique_id=511496611]
+[node name="cable_controller" type="Node3D" parent="Cockpit/Sphere/Icosphere/Screens/walking/ico_walking/gun" unique_id=511496611]
 transform = Transform3D(-2.91409e-07, 0, 6.66667, 0, 6.66667, 0, -6.66667, 0, -2.91409e-07, -2.24985, -1.31843, -0.0249643)
 
-[node name="grapple_cable" type="CSGCylinder3D" parent="Cockpit/Sphere/Icosphere/Screens/ico_walking/gun/cable_controller" unique_id=861865469]
+[node name="grapple_cable" type="CSGCylinder3D" parent="Cockpit/Sphere/Icosphere/Screens/walking/ico_walking/gun/cable_controller" unique_id=861865469]
 transform = Transform3D(1.50475, 0, 0, 0, -4.38498e-08, -1.00317, 0, 1.00317, -4.38498e-08, -0.000695884, -0.00207834, -0.500199)
 radius = 0.2
 height = 1.0
@@ -5697,60 +5779,20 @@ sides = 6
 smooth_faces = false
 material = ExtResource("10_lnno2")
 
-[node name="LeverTimer" type="Timer" parent="Cockpit/Sphere/Icosphere/Screens/ico_walking/gun" unique_id=328961816]
+[node name="LeverTimer" type="Timer" parent="Cockpit/Sphere/Icosphere/Screens/walking/ico_walking/gun" unique_id=328961816]
 wait_time = 0.2
 one_shot = true
 
-[node name="arm" type="MeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/ico_walking" unique_id=870476816]
+[node name="arm" type="MeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/walking/ico_walking" unique_id=870476816]
 transform = Transform3D(0.4, 0, 0, 0, 0.38637036, -0.10352758, 0, 0.10352758, 0.38637036, 0, -0.138325, -0.140592)
 visible = false
 mesh = ExtResource("70_fjarb")
-skeleton = NodePath("../../..")
+skeleton = NodePath("../../../..")
 surface_material_override/0 = ExtResource("69_qm4gb")
 surface_material_override/1 = ExtResource("69_qm4gb")
 
-[node name="ArmPath" type="Path3D" parent="Cockpit/Sphere/Icosphere/Screens/ico_walking" unique_id=586217627]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.0000005, 1.0000001, 1.7)
-curve = SubResource("Curve3D_blnfk")
-script = ExtResource("92_qabq5")
-distance_interval = 2.0
-
-[node name="ArmMesh1" type="MultiMeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/ico_walking/ArmPath" unique_id=1780129099]
-multimesh = SubResource("MultiMesh_qabq5")
-
-[node name="ArmMesh2" type="MultiMeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/ico_walking/ArmPath" unique_id=634055237]
-multimesh = SubResource("MultiMesh_bqny8")
-
-[node name="ClawMesh" type="MeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/ico_walking/ArmPath" unique_id=138938031]
-transform = Transform3D(2.1794765, -0.076002, 2.060123, -1.95849, 0.85959274, 2.1036677, -0.64358306, -2.873208, 0.574871, 0, -3, -6)
-visible = false
-mesh = SubResource("ArrayMesh_qycqj")
-skeleton = NodePath("")
-
-[node name="ClawFist" type="MeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/ico_walking/ArmPath" unique_id=719937654]
-transform = Transform3D(0.2818733, -0.08594333, 0.7437484, -0.74789834, 0.0043900907, 0.28395295, -0.034586012, -0.7953583, -0.078799106, 0.3505087, -3, -6)
-mesh = SubResource("ArrayMesh_i5kac")
-skeleton = NodePath("")
-
-[node name="ClawGrabBrain" type="MeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/ico_walking/ArmPath" unique_id=1356570102]
-transform = Transform3D(0.2818733, -0.08594333, 0.7437484, -0.74789834, 0.0043900907, 0.28395295, -0.034586012, -0.7953583, -0.078799106, 0.3505087, -3, -6)
-visible = false
-mesh = SubResource("ArrayMesh_eav3a")
-skeleton = NodePath("")
-
-[node name="ClawGrabCube" type="MeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/ico_walking/ArmPath" unique_id=2099842007]
-transform = Transform3D(0.2818733, -0.08594333, 0.7437484, -0.74789834, 0.0043900907, 0.28395295, -0.034586012, -0.7953583, -0.078799106, 0.3505087, -3, -6)
-visible = false
-mesh = SubResource("ArrayMesh_yoxdq")
-skeleton = NodePath("")
-
-[node name="BrokenArm" type="MeshInstance3D" parent="Cockpit/Sphere/Icosphere/Screens/ico_walking/ArmPath" unique_id=242406004]
-transform = Transform3D(-0.09352715, -1.2386928, 0.8407692, 0.94757473, -0.7011683, -0.92761266, 1.1590319, 0.47328973, 0.8262216, -10.459, -1.062, 0.279)
-mesh = SubResource("ArrayMesh_24r77")
-skeleton = NodePath("")
-
 [node name="SpotLight3D" type="SpotLight3D" parent="Cockpit/Sphere" unique_id=1928287098]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.09492874)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.05)
 light_energy = 6.0
 light_indirect_energy = 0.0
 light_volumetric_fog_energy = 0.0
@@ -6028,10 +6070,13 @@ stream = ExtResource("197_5dwh2")
 mix_target = 2
 bus = &"SFX_In"
 
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1293382043]
+mesh = SubResource("QuadMesh_d4mp6")
+
 [connection signal="body_entered" from="StuckArea" to="." method="_on_stuck_area_body_entered"]
 [connection signal="visibility_changed" from="Cockpit/Seat/pilot_rig/screen_l/main_border/game_section" to="Cockpit/Seat/pilot_rig/screen_l/main_border/game_section" method="_on_visibility_changed"]
 [connection signal="visibility_changed" from="Cockpit/Seat/pilot_rig/screen_l/main_border/memory_section" to="Cockpit/Seat/pilot_rig/screen_l/main_border/memory_section" method="_on_visibility_changed"]
 [connection signal="visibility_changed" from="Cockpit/Seat/pilot_rig/screen_l/main_border/option_section" to="Cockpit/Seat/pilot_rig/screen_l/main_border/option_section" method="_on_visibility_changed"]
 [connection signal="visibility_changed" from="Cockpit/Seat/pilot_rig/screen_l/main_border/control_section" to="Cockpit/Seat/pilot_rig/screen_l/main_border/control_section" method="_on_visibility_changed"]
 [connection signal="visibility_changed" from="Cockpit/Seat/pilot_rig/screen_l/main_border/quit_section" to="Cockpit/Seat/pilot_rig/screen_l/main_border/quit_section" method="_on_visibility_changed"]
-[connection signal="curve_changed" from="Cockpit/Sphere/Icosphere/Screens/ico_walking/ArmPath" to="Cockpit/Sphere/Icosphere/Screens/ico_walking/ArmPath" method="_on_curve_changed"]
+[connection signal="curve_changed" from="Cockpit/Sphere/Icosphere/Screens/walking/ArmPath" to="Cockpit/Sphere/Icosphere/Screens/walking/ArmPath" method="_on_curve_changed"]

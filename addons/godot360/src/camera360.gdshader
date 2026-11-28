@@ -1,5 +1,5 @@
 shader_type spatial;
-render_mode unshaded, cull_front;
+render_mode unshaded, cull_front, blend_premul_alpha;
 
 uniform float subcamera_fov = 100.0;
 uniform float fovx;
@@ -9,12 +9,12 @@ uniform vec2 camera_resolution;
 uniform bool show_grid;
 
 uniform sampler2D Grid;
-uniform sampler2D Texture0 : hint_default_black;
-uniform sampler2D Texture1 : hint_default_black;
-uniform sampler2D Texture2 : hint_default_black;
-uniform sampler2D Texture3 : hint_default_black;
-uniform sampler2D Texture4 : hint_default_black;
-uniform sampler2D Texture5 : hint_default_black;
+uniform sampler2D Texture0 : hint_default_transparent;
+uniform sampler2D Texture1 : hint_default_transparent;
+uniform sampler2D Texture2 : hint_default_transparent;
+uniform sampler2D Texture3 : hint_default_transparent;
+uniform sampler2D Texture4 : hint_default_transparent;
+uniform sampler2D Texture5 : hint_default_transparent;
 
 
 vec3 latlon_to_ray(vec2 latlon) {
@@ -222,12 +222,14 @@ void fragment() {
 			if (pos.z < 0.0) {
 				uv = vec2(fov_fix * 0.5 * (vec2(pos.x / az, pos.y / az)) + 0.5);
 				ALBEDO = srgb_to_linear(texture(Texture0, uv).rgb);
+				ALPHA = texture(Texture0, uv).a;
 				if (show_grid) {
 					ALBEDO = mix(ALBEDO, ALBEDO * (vec4(color_front, 1.0) * texture(Grid, uv)).rgb, alpha);
 				}
 			} else {
 				uv = vec2(fov_fix * 0.5 * (vec2(-pos.x / az, pos.y / az)) + 0.5);
 				ALBEDO = srgb_to_linear(texture(Texture5, uv).rgb);
+				ALPHA = texture(Texture5, uv).a;
 				if (show_grid) {
 					ALBEDO = mix(ALBEDO, ALBEDO * (vec4(color_back, 1.0) * texture(Grid, uv)).rgb, alpha);
 				}
@@ -236,6 +238,7 @@ void fragment() {
 			if (pos.x < 0.0) {
 				uv = vec2(fov_fix * 0.5 * (vec2(-pos.z / ax, pos.y / ax)) + 0.5);
 				ALBEDO = srgb_to_linear(texture(Texture1, uv).rgb);
+				ALPHA = texture(Texture1, uv).a;
 				if (show_grid) {
 					ALBEDO = mix(ALBEDO, ALBEDO * (vec4(color_left, 1.0) * texture(Grid, uv)).rgb, alpha);
 				}
@@ -243,6 +246,7 @@ void fragment() {
 				ALBEDO = color_right;
 				uv = vec2(fov_fix * 0.5 * (vec2(pos.z / ax, pos.y / ax)) + 0.5);
 				ALBEDO = srgb_to_linear(texture(Texture2, uv).rgb);
+				ALPHA = texture(Texture2, uv).a;
 				if (show_grid) {
 					ALBEDO = mix(ALBEDO, ALBEDO * (vec4(color_right, 1.0) * texture(Grid, uv)).rgb, alpha);
 				}
@@ -251,18 +255,21 @@ void fragment() {
 			if (pos.y > 0.0) {
 				uv = vec2(fov_fix * 0.5 * (vec2(pos.x / ay, pos.z / ay)) + 0.5);
 				ALBEDO = srgb_to_linear(texture(Texture3, uv).rgb);
+				ALPHA = texture(Texture3, uv).a;
 				if (show_grid) {
 					ALBEDO = mix(ALBEDO, ALBEDO * (vec4(color_bottom, 1.0) * texture(Grid, uv)).rgb, alpha);
 				}
 			} else {
 				uv = vec2(fov_fix * 0.5 * (vec2(pos.x / ay, -pos.z / ay)) + 0.5);
 				ALBEDO = srgb_to_linear(texture(Texture4, uv).rgb);
+				ALPHA = texture(Texture4, uv).a;
 				if (show_grid) {
 					ALBEDO = mix(ALBEDO, ALBEDO * (vec4(color_top, 1.0) * texture(Grid, uv)).rgb, alpha);
 				}
 			}
 		} else {
 			ALBEDO = vec3(0.0, 0.0, 0.0);
+			ALPHA = 0.0;
 		}
 	}
 	if (debug) {

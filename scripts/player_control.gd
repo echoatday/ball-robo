@@ -468,7 +468,7 @@ func aim() -> void:
 		cursor_location.y = clamp(cursor_location.y, 50.0, get_viewport().size.y-50.0)
 		pilot_rig.look_at(camera.project_position((cursor_location/9)+Vector2(get_viewport().size/2.25),10))
 		#reticle handling
-		reticle.global_position = camera.project_position(cursor_location,0.2)
+		reticle.global_position = camera.project_position(cursor_location,2)
 		reticle.position.z = abs(reticle.position.x/3)-0.09
 		reticle.look_at(camera.global_position)
 		reticle.rotation.z = 0
