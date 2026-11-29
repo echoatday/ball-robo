@@ -112,7 +112,7 @@ collision_mask = 3
 [node name="door_text" type="Label3D" parent="UI" unique_id=948433535]
 transform = Transform3D(-0.00090000004, 0, -1.3589622e-10, 0, 0.00090000004, 0, 1.3589622e-10, 0, -0.00090000004, 0.0018000603, 0, 0.5)
 layers = 2
-pixel_size = 0.02
+pixel_size = 0.2
 texture_filter = 0
 modulate = Color(0.47843137, 0.8039216, 0.8039216, 1)
 text = "ooo"

@@ -183,6 +183,7 @@ shape = SubResource("BoxShape3D_iy5dr")
 
 [node name="UI" type="Node3D" parent="." unique_id=471755212]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+visible = false
 
 [node name="TargetingRayCast" type="RayCast3D" parent="UI" unique_id=1822898903]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.35)
@@ -194,7 +195,7 @@ transform = Transform3D(-0.9, 0, -1.3589622e-07, 0, 0.9, 0, 1.3589622e-07, 0, -0
 layers = 2
 cast_shadow = 0
 modulate = Color(0.44705883, 1, 0.99607843, 1)
-pixel_size = 0.0001
+pixel_size = 0.001
 alpha_cut = 1
 render_priority = 1
 texture = ExtResource("9_4sxsm")
@@ -202,7 +203,7 @@ texture = ExtResource("9_4sxsm")
 [node name="item_text" type="Label3D" parent="UI/targeting_line" unique_id=478569492]
 transform = Transform3D(0.001, 0, 0, 0, 0.001, 0, 0, 0, 0.001, -0.002, 0, 0)
 layers = 2
-pixel_size = 0.02
+pixel_size = 0.2
 texture_filter = 0
 modulate = Color(0.47843137, 0.8039216, 0.8039216, 1)
 text = "ooo"

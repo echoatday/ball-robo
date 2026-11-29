@@ -129,10 +129,13 @@ func _process(_delta: float) -> void:
 		ui_all.look_at(Globals.player.global_position)
 		var distance_to_player = ui_all.global_position.distance_to(Globals.player.global_position)
 		if raycast.is_colliding() and raycast.get_collider() == Globals.player:
-			ui_element.position.z = -distance_to_player + 0.11
-			ui_element.position.y = -Globals.player.reticle.position.y/randi_range(16,22) + 0.01 + (-0.0001 * distance_to_player)
-			ui_element.position.x = Globals.player.reticle.position.x/randi_range(14,22) - 0.01 - (-0.0001 * distance_to_player)
+			if not collected_state:
+				ui_element.visible = true
+			ui_element.position.z = -distance_to_player + 1.1
+			ui_element.position.y = -Globals.player.reticle.position.y + 0.1 + (-0.001 * distance_to_player)
+			ui_element.position.x = Globals.player.reticle.position.x - 0.1 - (-0.001 * distance_to_player)
 		else:
+			ui_element.visible = false
 			ui_element.position = Vector3.ZERO
 
 func _on_pickup_trigger_body_entered(body: Node3D) -> void:

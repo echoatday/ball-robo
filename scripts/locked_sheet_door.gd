@@ -32,10 +32,12 @@ func _physics_process(delta: float) -> void:
 	ui_all.look_at(Globals.player.global_position)
 	var distance_to_player = ui_all.global_position.distance_to(Globals.player.global_position)
 	if raycast.is_colliding() and raycast.get_collider() == Globals.player:
-		ui_text.position.z = -distance_to_player + 0.11
-		ui_text.position.y = -Globals.player.reticle.position.y/randi_range(24,26)
-		ui_text.position.x = Globals.player.reticle.position.x/randi_range(26,28)
+		ui_text.visible = true
+		ui_text.position.z = -distance_to_player + 1.1
+		ui_text.position.y = -Globals.player.reticle.position.y
+		ui_text.position.x = Globals.player.reticle.position.x
 	else:
+		ui_text.visible = false
 		ui_text.position = Vector3.ZERO
 	
 	if opening:

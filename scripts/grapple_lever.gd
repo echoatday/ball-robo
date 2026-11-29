@@ -23,14 +23,16 @@ func _physics_process(_delta: float) -> void:
 			lever.rotation_degrees.x = 45
 	
 	if raycast.is_colliding() and raycast.get_collider() == Globals.player:
-		targeting_box.position.z = -distance_to_player + 0.11
-		targeting_box.position.y = -Globals.player.reticle.position.y/randi_range(16,22)
-		targeting_box.position.x = Globals.player.reticle.position.x/randi_range(14,22)
+		targeting_box.visible = true
+		targeting_box.position.z = -distance_to_player + 1.1
+		targeting_box.position.y = -Globals.player.reticle.position.y
+		targeting_box.position.x = Globals.player.reticle.position.x
 		if distance_to_player <= 36.2 and Globals.unlock_grapple:
 			targeting_box.rotation_degrees.z = 0
 		else:
 			targeting_box.rotation_degrees.z = 45
 		target_visible = true
 	else:
+		targeting_box.visible = false
 		targeting_box.position = Vector3.ZERO
 		target_visible = false
