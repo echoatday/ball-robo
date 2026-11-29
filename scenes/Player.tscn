@@ -367,7 +367,7 @@ distance_fade_max_distance = 0.2
 [sub_resource type="Curve3D" id="Curve3D_blnfk"]
 _data = {
 "points": PackedVector3Array(-0.35859537, -0.02224183, 0.0182755, 0.3, 0, 0, 0, 0, 0, -0.5595417, 1.3876674, 0.21484542, 0.5595417, -1.3876674, -0.21484542, 3, -2, 2, 0.38749504, 0.13793182, 1.3495188, -0.38749504, -0.13793182, -1.3495188, 1, -5, -3, 0, 0, 0, 0, 0, 0, 0.5, -3, -6),
-"tilts": PackedFloat32Array(0, 0, 0, 0)
+"tilts": PackedFloat64Array(0, 0, 0, 0)
 }
 point_count = 4
 
@@ -851,7 +851,7 @@ far = 500.0
 script = ExtResource("3_84ti5")
 fovx = 160.0
 lens = 1
-clip_near = 0.009999999999999998
+clip_near = 0.00999999999999999
 num_cameras = 5
 camera_environment = ExtResource("4_qycqj")
 subviewport = NodePath("SubViewport")
@@ -889,7 +889,7 @@ script = ExtResource("3_84ti5")
 z_distance = 0.11
 fovx = 160.0
 lens = 1
-clip_near = 0.009999999999999998
+clip_near = 0.00999999999999999
 num_cameras = 5
 camera_environment = ExtResource("4_qycqj")
 subviewport = NodePath("SubViewport")
@@ -3291,7 +3291,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_24" unique_id=2045806552]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3355,7 +3355,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_25" unique_id=1283057326]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3419,7 +3419,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_26" unique_id=1511802242]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3483,7 +3483,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_34" unique_id=1748187926]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3547,7 +3547,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_35" unique_id=673046677]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3611,7 +3611,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_36" unique_id=1101525567]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3675,7 +3675,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_44" unique_id=994478622]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3739,7 +3739,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_45" unique_id=1438387701]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3803,7 +3803,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_46" unique_id=465640807]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3867,7 +3867,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_54" unique_id=1898049638]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3931,7 +3931,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_55" unique_id=1622705001]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3995,7 +3995,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_56" unique_id=1122897200]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -5206,7 +5206,7 @@ arms = NodePath("Icosphere/Screens/walking/ArmPath")
 [node name="UI" type="Node3D" parent="Cockpit/Sphere" unique_id=538750737]
 
 [node name="halo" type="MeshInstance3D" parent="Cockpit/Sphere/UI" unique_id=2120037919]
-layers = 2
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
 mesh = SubResource("SphereMesh_ksomn")
 skeleton = NodePath("../../../..")
 script = ExtResource("22_07ay5")

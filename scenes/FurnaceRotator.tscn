@@ -256,6 +256,7 @@ rotator = NodePath("AnimatableBody3D")
 heatzone = NodePath("Area3D")
 
 [node name="AnimatableBody3D" type="AnimatableBody3D" parent="." unique_id=348541691]
+collision_mask = 0
 
 [node name="entity_0_mesh_instance" type="MeshInstance3D" parent="AnimatableBody3D" unique_id=127882425]
 mesh = SubResource("ArrayMesh_mtv7i")

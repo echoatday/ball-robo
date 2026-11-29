@@ -123,25 +123,17 @@ remote_path = NodePath("../../AnimatableBody3D")
 
 [node name="AnimatableBody3D" type="AnimatableBody3D" parent="." unique_id=20610032]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7)
+collision_mask = 0
 
 [node name="entity_0_mesh_instance" type="MeshInstance3D" parent="AnimatableBody3D" unique_id=989178902]
 mesh = SubResource("ArrayMesh_g2gc3")
-skeleton = NodePath("../FuncGodotMap/entity_0_worldspawn")
+skeleton = NodePath("")
 
 [node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="AnimatableBody3D" unique_id=1667573005]
 shape = SubResource("ConvexPolygonShape3D_kwwsn")
 
 [node name="entity_0_brush_1_collision_shape" type="CollisionShape3D" parent="AnimatableBody3D" unique_id=1491588853]
 shape = SubResource("ConvexPolygonShape3D_pg6vv")
-
-[node name="FuncGodotMap" type="Node3D" parent="AnimatableBody3D" unique_id=319411396]
-visible = false
-script = ExtResource("3_vjcdg")
-local_map_file = "res://maps/objects/moving_piston.map"
-map_settings = ExtResource("4_ce2l8")
-
-[node name="entity_0_worldspawn" type="StaticBody3D" parent="AnimatableBody3D/FuncGodotMap" unique_id=230364873]
-collision_mask = 0
 
 [node name="FuncGodotMap" type="Node3D" parent="." unique_id=1369850719]
 script = ExtResource("3_vjcdg")
