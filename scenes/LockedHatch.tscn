@@ -46,7 +46,7 @@ points = PackedVector3Array(1.5, 3, 0.5, 1.5, 0, 0.5, 0.5, 3, 0.5, 0.5, 0, 0.5, 
 resource_local_to_scene = true
 _data = {
 "points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.5, 0, 0, 0, 0, 0, 0, -1.6, 0, 0.5),
-"tilts": PackedFloat32Array(0, 0, 0)
+"tilts": PackedFloat64Array(0, 0, 0)
 }
 point_count = 3
 
@@ -80,6 +80,7 @@ cubic_interp = false
 remote_path = NodePath("../../AnimatableBody3D")
 
 [node name="AnimatableBody3D" type="AnimatableBody3D" parent="Hatch1" unique_id=99217362]
+collision_mask = 0
 
 [node name="entity_0_mesh_instance" type="MeshInstance3D" parent="Hatch1/AnimatableBody3D" unique_id=2118212449]
 mesh = SubResource("ArrayMesh_lej4k")
@@ -102,6 +103,7 @@ cubic_interp = false
 remote_path = NodePath("../../AnimatableBody3D")
 
 [node name="AnimatableBody3D" type="AnimatableBody3D" parent="Hatch2" unique_id=1596424855]
+collision_mask = 0
 
 [node name="entity_0_mesh_instance" type="MeshInstance3D" parent="Hatch2/AnimatableBody3D" unique_id=474639776]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0.5)

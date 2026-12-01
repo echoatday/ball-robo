@@ -120,6 +120,8 @@ loop = false
 
 [node name="RemoteTransform3D" type="RemoteTransform3D" parent="PathFollow3D" unique_id=85735312]
 remote_path = NodePath("../../AnimatableBody3D")
+update_rotation = false
+update_scale = false
 
 [node name="AnimatableBody3D" type="AnimatableBody3D" parent="." unique_id=20610032]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7)

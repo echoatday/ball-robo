@@ -68,6 +68,7 @@ var current_wall_normal
 var previous_wall_normal
 
 var sliding = false
+var bounce_collision
 
 var max_energy := 300
 var energy := 200
@@ -407,12 +408,13 @@ func _physics_process(delta: float) -> void:
 	
 	aim()
 	if state_bouncing and state_rolling and not is_on_floor():
-		var collision = move_and_collide(velocity * delta)
-		if collision:
+		bounce_collision = move_and_collide(velocity * delta)
+		if bounce_collision:
 			can_spin = true
 			can_boost = true
-			velocity = (velocity.bounce(collision.get_normal()) * 0.95)
+			velocity = (velocity.bounce(bounce_collision.get_normal()) * 0.95)
 	else:
+		bounce_collision = null
 		if not state_rolling:
 			if is_on_floor() and not sliding and Globals.unlock_jump:
 				coyote_timer.start()

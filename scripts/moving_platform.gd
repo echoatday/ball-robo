@@ -19,15 +19,17 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(delta: float) -> void:
+	var distance_to_player = global_position.distance_to(Globals.player.global_position)
 	if $Timer.is_stopped():
-		if not $SFX.playing:
+		if distance_to_player < 20 and not $SFX.playing:
 			$SFX.play()
 		if path.progress_ratio < 1.0 and pushing == true:
 			path.progress += speed * delta
 		elif path.progress_ratio > 0.0 and pushing == false:
 			path.progress -= speed * delta
 		else:
-			$SFX.stop()
-			$SFX2.play()
+			if $SFX.playing:
+				$SFX.stop()
+				$SFX2.play()
 			pushing = not pushing
 			$Timer.start()

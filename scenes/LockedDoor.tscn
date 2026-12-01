@@ -12,7 +12,7 @@
 resource_local_to_scene = true
 _data = {
 "points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0),
-"tilts": PackedFloat32Array(0, 0)
+"tilts": PackedFloat64Array(0, 0)
 }
 point_count = 2
 
@@ -75,6 +75,7 @@ cubic_interp = false
 remote_path = NodePath("../../AnimatableBody3D")
 
 [node name="AnimatableBody3D" type="AnimatableBody3D" parent="." unique_id=99217362]
+collision_mask = 0
 
 [node name="entity_0_mesh_instance" type="MeshInstance3D" parent="AnimatableBody3D" unique_id=295749311]
 mesh = SubResource("ArrayMesh_dwrgd")

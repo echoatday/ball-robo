@@ -169,7 +169,7 @@ func _process(delta: float) -> void:
 			if $WallScrape.playing:
 				$WallScrape.stop()
 			
-			if owner.state_bouncing and owner.test_move(owner.global_transform, owner.velocity * delta):
+			if owner.state_bouncing and owner.bounce_collision:
 				$Bounce.play()
 		#--
 		if Input.is_action_just_pressed("jump") and not owner.regrab_timer.is_stopped():

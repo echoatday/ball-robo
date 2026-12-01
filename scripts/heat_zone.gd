@@ -36,8 +36,18 @@ func _on_body_entered(body: Node3D) -> void:
 		if "primary_room" in child.get_child(1) and not child.get_child(1).primary_room:
 			child.queue_free()
 	
+	get_tree().paused = true
+	await spawn_rooms()
+	get_tree().paused = false
+	
+
+func _on_body_exited(body: Node3D) -> void:
+	self.primary_room = false
+	body.heat_level -= heat_level
+
+func spawn_rooms() -> void:
 	for current in door:
-		await get_tree().process_frame
+		#await get_tree().process_frame
 		if is_instance_valid(current):
 			var direction := Vector3.ZERO
 			var opposite_door := "Door"
@@ -78,11 +88,6 @@ func _on_body_entered(body: Node3D) -> void:
 				
 				current.spawn_position = owner.global_position
 				current.spawn_position +=  current.position - entry_door.position
-				world.add_child.call_deferred(instance)
-				await get_tree().node_added
+				world.add_child(instance)
+				#await get_tree().node_added
 				instance.global_position = current.spawn_position
-
-
-func _on_body_exited(body: Node3D) -> void:
-	self.primary_room = false
-	body.heat_level -= heat_level

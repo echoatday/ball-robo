@@ -13,7 +13,7 @@
 resource_local_to_scene = true
 _data = {
 "points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0),
-"tilts": PackedFloat32Array(0, 0)
+"tilts": PackedFloat64Array(0, 0)
 }
 point_count = 2
 
@@ -129,10 +129,11 @@ cubic_interp = false
 remote_path = NodePath("../../AnimatableBody3D")
 
 [node name="AnimatableBody3D" type="AnimatableBody3D" parent="." unique_id=99217362]
+collision_mask = 0
 
 [node name="entity_0_mesh_instance" type="MeshInstance3D" parent="AnimatableBody3D" unique_id=1526650266]
 mesh = SubResource("ArrayMesh_g5t7c")
-skeleton = NodePath("../FuncGodotMap/entity_0_worldspawn")
+skeleton = NodePath("")
 
 [node name="entity_0_brush_0_collision_shape" type="CollisionShape3D" parent="AnimatableBody3D" unique_id=704490047]
 shape = SubResource("ConvexPolygonShape3D_rav1t")
@@ -151,15 +152,6 @@ shape = SubResource("ConvexPolygonShape3D_ynp8w")
 
 [node name="entity_0_brush_5_collision_shape" type="CollisionShape3D" parent="AnimatableBody3D" unique_id=908150733]
 shape = SubResource("ConvexPolygonShape3D_5l41w")
-
-[node name="FuncGodotMap" type="Node3D" parent="AnimatableBody3D" unique_id=697555256]
-visible = false
-script = ExtResource("4_4vcc7")
-local_map_file = "uid://h4gtccp5eoyb"
-map_settings = ExtResource("5_ea0dq")
-
-[node name="entity_0_worldspawn" type="StaticBody3D" parent="AnimatableBody3D/FuncGodotMap" unique_id=521746092]
-collision_mask = 0
 
 [node name="Timer" type="Timer" parent="." unique_id=1210285512]
 wait_time = 0.1
