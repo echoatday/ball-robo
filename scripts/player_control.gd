@@ -95,6 +95,7 @@ var fog_color: Color
 var ambient_color: Color
 
 func _ready() -> void:
+	Globals.world = get_tree().current_scene
 	Globals.player = self
 	state_dead = true
 

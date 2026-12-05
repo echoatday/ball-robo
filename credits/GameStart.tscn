@@ -1,0 +1,692 @@
+[gd_scene format=3 uid="uid://hm1dx4vl5uif"]
+
+[ext_resource type="Texture2D" uid="uid://co7oqpo6fpowf" path="res://credits/game_start.png" id="1_7wj0d"]
+[ext_resource type="Script" uid="uid://lu4mne7egrri" path="res://credits/game_start.gd" id="1_bblru"]
+[ext_resource type="Material" uid="uid://bpxi0l621ahdn" path="res://materials/cable.tres" id="2_bblru"]
+[ext_resource type="Material" uid="uid://dl2prsr523g2r" path="res://materials/ui_item.tres" id="3_0dims"]
+[ext_resource type="Material" uid="uid://bhe8qkmrjyxtk" path="res://materials/unit_seat.tres" id="4_cpvy2"]
+[ext_resource type="Material" uid="uid://ct08yrxl6wl3n" path="res://materials/black_back.tres" id="5_x8ons"]
+[ext_resource type="Material" uid="uid://bcmkbj7lgvjwn" path="res://materials/gauge_back.tres" id="6_jyr40"]
+[ext_resource type="Material" uid="uid://ck00ajppk6fe8" path="res://materials/unit_metal.tres" id="7_l75a3"]
+[ext_resource type="Material" uid="uid://cxfyouko7xq08" path="res://materials/unit_outside.tres" id="8_pbu65"]
+[ext_resource type="Material" uid="uid://cmtsqrhbc5xq0" path="res://materials/window_frame.tres" id="9_pgm2f"]
+[ext_resource type="Material" uid="uid://bukw7cscdnlfw" path="res://materials/unit_metal_small.tres" id="10_4q35r"]
+[ext_resource type="Material" uid="uid://2dpiticqgk5r" path="res://textures/librequake/lq_dev/clip.tres" id="11_g22jc"]
+[ext_resource type="Material" uid="uid://dba0qpbgfoxvb" path="res://textures/librequake/lq_tech/met2.tres" id="12_qpp3a"]
+[ext_resource type="Material" uid="uid://bq4jd1l4y4tv1" path="res://textures/librequake/lq_tech/w17_1.tres" id="13_3ugak"]
+[ext_resource type="Material" uid="uid://ctup3ubrap5m" path="res://textures/librequake/lq_tech/w94_1.tres" id="14_u20bq"]
+[ext_resource type="Material" uid="uid://rsniv27nto6j" path="res://textures/librequake/lq_greek/black.tres" id="15_dyo6b"]
+[ext_resource type="Material" uid="uid://dmvvlrs7n3u6a" path="res://textures/librequake/lq_legacy/sky4.tres" id="16_43q1x"]
+[ext_resource type="Material" uid="uid://dnf1ogt6lxea0" path="res://textures/librequake/lq_tech/aqf032.tres" id="17_eubx1"]
+[ext_resource type="Material" uid="uid://kl6iiscvje6y" path="res://textures/librequake/lq_tech/aqf074.tres" id="18_dwwds"]
+[ext_resource type="Material" uid="uid://u4n3ooucvv6b" path="res://textures/librequake/lq_tech/aqf075.tres" id="19_matix"]
+[ext_resource type="Material" uid="uid://dyttgltso1pm" path="res://textures/librequake/lq_tech/light2.tres" id="20_m4j62"]
+[ext_resource type="Material" uid="uid://cqochfyi84tnt" path="res://textures/librequake/lq_tech/rw33_1.tres" id="21_k6giv"]
+[ext_resource type="Material" uid="uid://pob5jdqr02vk" path="res://textures/librequake/lq_tech/rw33_2.tres" id="22_8ckp8"]
+[ext_resource type="Material" uid="uid://w7173v5qlv5u" path="res://textures/librequake/lq_tech/rw33_3.tres" id="23_m48lm"]
+[ext_resource type="Material" uid="uid://c48daka6mklhr" path="res://textures/librequake/lq_tech/rw33_4.tres" id="24_iujtq"]
+[ext_resource type="Material" uid="uid://bhpx37d0y40ks" path="res://textures/librequake/lq_tech/rw33_5.tres" id="25_d1lbl"]
+[ext_resource type="Material" uid="uid://dmdvuh0bnrcy8" path="res://textures/librequake/lq_tech/rw37_1.tres" id="26_4eq0u"]
+[ext_resource type="Material" uid="uid://30h6ay2jgfpx" path="res://textures/librequake/lq_tech/rw37_2.tres" id="27_uostw"]
+[ext_resource type="Material" uid="uid://f2r0hes3kwba" path="res://textures/librequake/lq_tech/rw37_3.tres" id="28_fex5e"]
+[ext_resource type="Material" uid="uid://cg1j1m07ut1y6" path="res://textures/librequake/lq_tech/rw37_4.tres" id="29_4drl3"]
+[ext_resource type="Material" uid="uid://d06w7jfavkiyu" path="res://textures/librequake/lq_conc/conc1_1.tres" id="30_afi5g"]
+[ext_resource type="Material" uid="uid://btcri4tix0ajh" path="res://textures/librequake/lq_conc/conc1_2.tres" id="31_58ee0"]
+[ext_resource type="Material" uid="uid://cxs0jkdunrxal" path="res://textures/librequake/lq_conc/conc1_3.tres" id="32_o0s7p"]
+[ext_resource type="Material" uid="uid://dc86pwc2k24tw" path="res://textures/librequake/lq_conc/conc1_4.tres" id="33_8611e"]
+[ext_resource type="Material" uid="uid://dlffig0i1g0ex" path="res://textures/librequake/lq_conc/conc1_5.tres" id="34_ool5a"]
+[ext_resource type="Material" uid="uid://ejn7yhl0248s" path="res://textures/librequake/lq_conc/conc1_6.tres" id="35_yahxl"]
+[ext_resource type="Material" uid="uid://cp7ailxtodwqd" path="res://textures/librequake/lq_conc/conc1_7.tres" id="36_by1rf"]
+[ext_resource type="Material" uid="uid://f57nybnls3pl" path="res://textures/librequake/lq_conc/conc1_8.tres" id="37_5punx"]
+[ext_resource type="Material" uid="uid://bgm6f4qn04p8w" path="res://textures/librequake/lq_conc/conc1_9.tres" id="38_itv7f"]
+[ext_resource type="Material" uid="uid://b7nob1neupqbu" path="res://textures/librequake/lq_conc/conc2_1.tres" id="39_o78og"]
+[ext_resource type="Material" uid="uid://c7t70oj63n0qx" path="res://textures/librequake/lq_conc/conc3_8.tres" id="40_bha0b"]
+[ext_resource type="Material" uid="uid://bjnswrfdrkvj2" path="res://textures/librequake/lq_conc/conc5_1.tres" id="41_00i22"]
+[ext_resource type="Material" uid="uid://bynypbvam0cyl" path="res://textures/librequake/lq_conc/conc5_2.tres" id="42_kcehm"]
+[ext_resource type="Material" uid="uid://qvr2qviulimg" path="res://textures/librequake/lq_conc/conc5_8.tres" id="43_bvtwq"]
+[ext_resource type="Material" uid="uid://cxvfc8m65qely" path="res://textures/librequake/lq_conc/conc5_9.tres" id="44_xcf7x"]
+[ext_resource type="Material" uid="uid://jsir3fpy6xey" path="res://textures/librequake/lq_tech/comp1_2.tres" id="45_jq1dl"]
+[ext_resource type="Material" uid="uid://e4sfo2p3kkuj" path="res://textures/librequake/lq_tech/fdoor02.tres" id="46_dcc6p"]
+[ext_resource type="Material" uid="uid://cbbfx7o1jqplo" path="res://textures/librequake/lq_tech/rw33b_1.tres" id="47_el45o"]
+[ext_resource type="Material" uid="uid://c5o37jvjiaf30" path="res://textures/librequake/lq_tech/rw33b_2.tres" id="48_7bmrg"]
+[ext_resource type="Material" uid="uid://d33df5rnlrg0h" path="res://textures/librequake/lq_tech/rw33b_3.tres" id="49_ye71d"]
+[ext_resource type="Material" uid="uid://jk0pgx5l6whe" path="res://textures/librequake/lq_tech/rw33b_4.tres" id="50_2bsv3"]
+[ext_resource type="Material" uid="uid://crkiplncnbl6s" path="res://textures/librequake/lq_tech/rw33b_5.tres" id="51_6nu8n"]
+[ext_resource type="Material" uid="uid://5cv7qpyw4pul" path="res://textures/librequake/lq_conc/conc1_10.tres" id="52_5tkql"]
+[ext_resource type="Material" uid="uid://nutssommalqb" path="res://textures/librequake/lq_conc/conc1_a1.tres" id="53_l0cch"]
+[ext_resource type="Material" uid="uid://becoixi2sx567" path="res://textures/librequake/lq_conc/conc2_a1.tres" id="54_80apo"]
+[ext_resource type="Material" uid="uid://c2wc88vpfy6tv" path="res://textures/librequake/lq_conc/conc3_10.tres" id="55_xuhxj"]
+[ext_resource type="Material" uid="uid://bgb1j16rytdd4" path="res://textures/librequake/lq_conc/conc4_a1.tres" id="56_tcasl"]
+[ext_resource type="Material" uid="uid://dnkc4qlrs6a2t" path="res://textures/librequake/lq_conc/conc5_10.tres" id="57_0ks2w"]
+[ext_resource type="Material" uid="uid://di85n0vhk7m0r" path="res://textures/librequake/lq_conc/conc5_a1.tres" id="58_16mfu"]
+[ext_resource type="Material" uid="uid://cywh4646ala06" path="res://textures/librequake/lq_flesh/bone1_1.tres" id="59_w65ob"]
+[ext_resource type="Material" uid="uid://532rue1sth6u" path="res://textures/librequake/lq_tech/aqconc05.tres" id="60_viwof"]
+[ext_resource type="Material" uid="uid://dtgwn7hrq4x36" path="res://textures/librequake/lq_tech/aqmetl28.tres" id="61_c7nrk"]
+[ext_resource type="Material" uid="uid://c8my4d21xiesb" path="res://textures/librequake/lq_tech/aqmetl30.tres" id="62_hyesr"]
+[ext_resource type="Material" uid="uid://gt04q2sup77v" path="res://textures/librequake/lq_tech/aqmetl33.tres" id="63_ovixv"]
+[ext_resource type="Material" uid="uid://dgomrxu4wjc6y" path="res://textures/librequake/lq_tech/aqpipe01.tres" id="64_6j016"]
+[ext_resource type="Material" uid="uid://d0ontgb3vfkul" path="res://textures/librequake/lq_tech/aqpipe04.tres" id="65_p1nut"]
+[ext_resource type="Material" uid="uid://02nu5q2rrvwe" path="res://textures/librequake/lq_tech/aqpipe05.tres" id="66_ox5e0"]
+[ext_resource type="Material" uid="uid://c8whiiltgy62l" path="res://textures/librequake/lq_tech/aqpipe08.tres" id="67_pfvx4"]
+[ext_resource type="Material" uid="uid://ccp11msbltmk3" path="res://textures/librequake/lq_tech/aqpipe09.tres" id="68_imb4l"]
+[ext_resource type="Material" uid="uid://eoacnvmrrybv" path="res://textures/librequake/lq_tech/aqpipe12.tres" id="69_jrq4j"]
+[ext_resource type="Material" uid="uid://c4a6ou442krg6" path="res://textures/librequake/lq_tech/aqpipe13.tres" id="70_snvvw"]
+[ext_resource type="Material" uid="uid://cvq5lgrkeouur" path="res://textures/librequake/lq_tech/aqrust01.tres" id="71_eiopw"]
+[ext_resource type="Material" uid="uid://282h4dfwcsi0" path="res://textures/librequake/lq_tech/aqrust02.tres" id="72_2ewq6"]
+[ext_resource type="Material" uid="uid://cq0n8ixf2627m" path="res://textures/librequake/lq_tech/aqrust03.tres" id="73_w11ci"]
+[ext_resource type="Material" uid="uid://61ahrmr8vkn2" path="res://textures/librequake/lq_tech/aqrust04.tres" id="74_3jbrj"]
+[ext_resource type="Material" uid="uid://d2gsep2uqgnrv" path="res://textures/librequake/lq_tech/aqrust10.tres" id="75_amal1"]
+[ext_resource type="Material" uid="uid://8a4wyc6j8fe0" path="res://textures/librequake/lq_tech/aqsupp01.tres" id="76_86etp"]
+[ext_resource type="Material" uid="uid://cqrk7u4txtdeh" path="res://textures/librequake/lq_tech/aqsupp03.tres" id="77_2ussr"]
+[ext_resource type="Material" uid="uid://8bnk3k3syle0" path="res://textures/librequake/lq_tech/aqsupp06.tres" id="78_1n72w"]
+[ext_resource type="Material" uid="uid://bnb3ie0aphnja" path="res://textures/librequake/lq_tech/aqsupp09.tres" id="79_xu3fw"]
+[ext_resource type="Material" uid="uid://g1n72ommoajf" path="res://textures/librequake/lq_tech/aqtrim01.tres" id="80_8jh5t"]
+[ext_resource type="Material" uid="uid://cuve5oibkvxiw" path="res://textures/librequake/lq_tech/aqtrim03.tres" id="81_3psv2"]
+[ext_resource type="Material" uid="uid://tnakwkmvx81o" path="res://textures/librequake/lq_tech/aqtrim08.tres" id="82_sccyo"]
+[ext_resource type="Material" uid="uid://dwe3ftsvocdvm" path="res://textures/librequake/lq_tech/compbase.tres" id="83_88v77"]
+[ext_resource type="Material" uid="uid://ntril8d376sc" path="res://textures/librequake/lq_tech/fddoor01.tres" id="84_guibv"]
+[ext_resource type="Material" uid="uid://k48rnyyl2ls0" path="res://textures/librequake/lq_tech/floor5_3.tres" id="85_aeetq"]
+[ext_resource type="Material" uid="uid://b7mjmnh6q23j7" path="res://textures/librequake/lq_tech/t_band1a.tres" id="86_87dgh"]
+[ext_resource type="Material" uid="uid://dr5xc6v5yy4t4" path="res://textures/librequake/lq_tech/t_band1b.tres" id="87_8u5xm"]
+[ext_resource type="Material" uid="uid://donh3qjjjl1vu" path="res://textures/librequake/lq_tech/t_blok04.tres" id="88_6ucxi"]
+[ext_resource type="Material" uid="uid://cxf4w3sm6fww8" path="res://textures/value_0.tres" id="89_rgsek"]
+[ext_resource type="Material" uid="uid://dpmntve512h46" path="res://textures/value_1.tres" id="90_kecnd"]
+[ext_resource type="Material" uid="uid://c7gqrs13tnfpe" path="res://textures/value_2.tres" id="91_amyoc"]
+[ext_resource type="Material" uid="uid://c83hs1ap8dmee" path="res://materials/gun.tres" id="92_oj1p2"]
+[ext_resource type="Material" uid="uid://v03khpxdagdt" path="res://textures/shade_0.tres" id="93_h1qe2"]
+[ext_resource type="Material" uid="uid://b82donr0anca" path="res://textures/shade_1.tres" id="94_fb3uc"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_iy5dr"]
+
+[node name="GameStart" type="Node3D" unique_id=269118527]
+script = ExtResource("1_bblru")
+
+[node name="Timer" type="Timer" parent="." unique_id=293650136]
+process_callback = 0
+one_shot = true
+autostart = true
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=471941368]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_7wj0d")
+expand_mode = 3
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=759181413]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 7)
+
+[node name="Planes" type="Node3D" parent="." unique_id=1356387191]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Planes" unique_id=652951218]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("2_bblru")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Planes" unique_id=1974331769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("3_0dims")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Planes" unique_id=1363784802]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("4_cpvy2")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Planes" unique_id=919862078]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("5_x8ons")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="Planes" unique_id=1246695859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("6_jyr40")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="Planes" unique_id=1744273904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("7_l75a3")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="Planes" unique_id=1781478981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("8_pbu65")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="Planes" unique_id=1329194022]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("9_pgm2f")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="Planes" unique_id=788059069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("10_4q35r")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="Planes" unique_id=283033529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("11_g22jc")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="Planes" unique_id=306735301]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("12_qpp3a")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="Planes" unique_id=880454364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("13_3ugak")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="Planes" unique_id=1169575252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("14_u20bq")
+
+[node name="MeshInstance3D14" type="MeshInstance3D" parent="Planes" unique_id=347545156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("15_dyo6b")
+
+[node name="MeshInstance3D15" type="MeshInstance3D" parent="Planes" unique_id=2004789015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("16_43q1x")
+
+[node name="MeshInstance3D16" type="MeshInstance3D" parent="Planes" unique_id=92082014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("17_eubx1")
+
+[node name="MeshInstance3D17" type="MeshInstance3D" parent="Planes" unique_id=1680376287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 4.2, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("18_dwwds")
+
+[node name="MeshInstance3D18" type="MeshInstance3D" parent="Planes" unique_id=1333784190]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("19_matix")
+
+[node name="MeshInstance3D19" type="MeshInstance3D" parent="Planes" unique_id=832020098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("20_m4j62")
+
+[node name="MeshInstance3D20" type="MeshInstance3D" parent="Planes" unique_id=1390884296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("21_k6giv")
+
+[node name="MeshInstance3D21" type="MeshInstance3D" parent="Planes" unique_id=2046789854]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("22_8ckp8")
+
+[node name="MeshInstance3D22" type="MeshInstance3D" parent="Planes" unique_id=1451688041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("23_m48lm")
+
+[node name="MeshInstance3D23" type="MeshInstance3D" parent="Planes" unique_id=1125214896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("24_iujtq")
+
+[node name="MeshInstance3D24" type="MeshInstance3D" parent="Planes" unique_id=659699029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("25_d1lbl")
+
+[node name="MeshInstance3D25" type="MeshInstance3D" parent="Planes" unique_id=1167935462]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("26_4eq0u")
+
+[node name="MeshInstance3D26" type="MeshInstance3D" parent="Planes" unique_id=1816608446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("27_uostw")
+
+[node name="MeshInstance3D27" type="MeshInstance3D" parent="Planes" unique_id=72762308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("28_fex5e")
+
+[node name="MeshInstance3D28" type="MeshInstance3D" parent="Planes" unique_id=865382570]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("29_4drl3")
+
+[node name="MeshInstance3D29" type="MeshInstance3D" parent="Planes" unique_id=182350440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("30_afi5g")
+
+[node name="MeshInstance3D30" type="MeshInstance3D" parent="Planes" unique_id=1907278741]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("31_58ee0")
+
+[node name="MeshInstance3D31" type="MeshInstance3D" parent="Planes" unique_id=1475529567]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("32_o0s7p")
+
+[node name="MeshInstance3D32" type="MeshInstance3D" parent="Planes" unique_id=551960821]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("33_8611e")
+
+[node name="MeshInstance3D33" type="MeshInstance3D" parent="Planes" unique_id=1773543831]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("34_ool5a")
+
+[node name="MeshInstance3D34" type="MeshInstance3D" parent="Planes" unique_id=63587074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 3.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("35_yahxl")
+
+[node name="MeshInstance3D35" type="MeshInstance3D" parent="Planes" unique_id=1485736141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("36_by1rf")
+
+[node name="MeshInstance3D36" type="MeshInstance3D" parent="Planes" unique_id=1026316754]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("37_5punx")
+
+[node name="MeshInstance3D37" type="MeshInstance3D" parent="Planes" unique_id=1692423780]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("38_itv7f")
+
+[node name="MeshInstance3D38" type="MeshInstance3D" parent="Planes" unique_id=1277915388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("39_o78og")
+
+[node name="MeshInstance3D39" type="MeshInstance3D" parent="Planes" unique_id=733982054]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("40_bha0b")
+
+[node name="MeshInstance3D40" type="MeshInstance3D" parent="Planes" unique_id=2000434410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("41_00i22")
+
+[node name="MeshInstance3D41" type="MeshInstance3D" parent="Planes" unique_id=56660952]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("42_kcehm")
+
+[node name="MeshInstance3D42" type="MeshInstance3D" parent="Planes" unique_id=1026195543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("43_bvtwq")
+
+[node name="MeshInstance3D43" type="MeshInstance3D" parent="Planes" unique_id=1783973723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("44_xcf7x")
+
+[node name="MeshInstance3D44" type="MeshInstance3D" parent="Planes" unique_id=899867390]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("45_jq1dl")
+
+[node name="MeshInstance3D45" type="MeshInstance3D" parent="Planes" unique_id=1784715201]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("46_dcc6p")
+
+[node name="MeshInstance3D46" type="MeshInstance3D" parent="Planes" unique_id=2073081495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("47_el45o")
+
+[node name="MeshInstance3D47" type="MeshInstance3D" parent="Planes" unique_id=739426674]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("48_7bmrg")
+
+[node name="MeshInstance3D48" type="MeshInstance3D" parent="Planes" unique_id=1491297985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("49_ye71d")
+
+[node name="MeshInstance3D49" type="MeshInstance3D" parent="Planes" unique_id=1322847047]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("50_2bsv3")
+
+[node name="MeshInstance3D50" type="MeshInstance3D" parent="Planes" unique_id=1073437968]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("51_6nu8n")
+
+[node name="MeshInstance3D51" type="MeshInstance3D" parent="Planes" unique_id=581533311]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 2.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("52_5tkql")
+
+[node name="MeshInstance3D52" type="MeshInstance3D" parent="Planes" unique_id=1910742445]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("53_l0cch")
+
+[node name="MeshInstance3D53" type="MeshInstance3D" parent="Planes" unique_id=924408665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("54_80apo")
+
+[node name="MeshInstance3D54" type="MeshInstance3D" parent="Planes" unique_id=2097093703]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("55_xuhxj")
+
+[node name="MeshInstance3D55" type="MeshInstance3D" parent="Planes" unique_id=488439759]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("56_tcasl")
+
+[node name="MeshInstance3D56" type="MeshInstance3D" parent="Planes" unique_id=191350093]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("57_0ks2w")
+
+[node name="MeshInstance3D57" type="MeshInstance3D" parent="Planes" unique_id=780240058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("58_16mfu")
+
+[node name="MeshInstance3D58" type="MeshInstance3D" parent="Planes" unique_id=393290162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("59_w65ob")
+
+[node name="MeshInstance3D59" type="MeshInstance3D" parent="Planes" unique_id=757677099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("60_viwof")
+
+[node name="MeshInstance3D60" type="MeshInstance3D" parent="Planes" unique_id=1353973108]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("61_c7nrk")
+
+[node name="MeshInstance3D61" type="MeshInstance3D" parent="Planes" unique_id=1223625442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("62_hyesr")
+
+[node name="MeshInstance3D62" type="MeshInstance3D" parent="Planes" unique_id=796496669]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("63_ovixv")
+
+[node name="MeshInstance3D63" type="MeshInstance3D" parent="Planes" unique_id=594413261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("64_6j016")
+
+[node name="MeshInstance3D64" type="MeshInstance3D" parent="Planes" unique_id=252776752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("65_p1nut")
+
+[node name="MeshInstance3D65" type="MeshInstance3D" parent="Planes" unique_id=1625468529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("66_ox5e0")
+
+[node name="MeshInstance3D66" type="MeshInstance3D" parent="Planes" unique_id=1619519130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("67_pfvx4")
+
+[node name="MeshInstance3D67" type="MeshInstance3D" parent="Planes" unique_id=492841920]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("68_imb4l")
+
+[node name="MeshInstance3D68" type="MeshInstance3D" parent="Planes" unique_id=1178287248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 1.1999998, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("69_jrq4j")
+
+[node name="MeshInstance3D69" type="MeshInstance3D" parent="Planes" unique_id=1071431629]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("70_snvvw")
+
+[node name="MeshInstance3D70" type="MeshInstance3D" parent="Planes" unique_id=1623616171]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("71_eiopw")
+
+[node name="MeshInstance3D71" type="MeshInstance3D" parent="Planes" unique_id=357207967]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("72_2ewq6")
+
+[node name="MeshInstance3D72" type="MeshInstance3D" parent="Planes" unique_id=1533200260]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("73_w11ci")
+
+[node name="MeshInstance3D73" type="MeshInstance3D" parent="Planes" unique_id=526626154]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("74_3jbrj")
+
+[node name="MeshInstance3D74" type="MeshInstance3D" parent="Planes" unique_id=364533512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("75_amal1")
+
+[node name="MeshInstance3D75" type="MeshInstance3D" parent="Planes" unique_id=516104872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("76_86etp")
+
+[node name="MeshInstance3D76" type="MeshInstance3D" parent="Planes" unique_id=1508669274]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("77_2ussr")
+
+[node name="MeshInstance3D77" type="MeshInstance3D" parent="Planes" unique_id=142831442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("78_1n72w")
+
+[node name="MeshInstance3D78" type="MeshInstance3D" parent="Planes" unique_id=990644871]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("79_xu3fw")
+
+[node name="MeshInstance3D79" type="MeshInstance3D" parent="Planes" unique_id=1782302805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("80_8jh5t")
+
+[node name="MeshInstance3D80" type="MeshInstance3D" parent="Planes" unique_id=1368277105]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("81_3psv2")
+
+[node name="MeshInstance3D81" type="MeshInstance3D" parent="Planes" unique_id=86370239]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("82_sccyo")
+
+[node name="MeshInstance3D82" type="MeshInstance3D" parent="Planes" unique_id=252349722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("83_88v77")
+
+[node name="MeshInstance3D83" type="MeshInstance3D" parent="Planes" unique_id=436342210]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("84_guibv")
+
+[node name="MeshInstance3D84" type="MeshInstance3D" parent="Planes" unique_id=1285600477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("85_aeetq")
+
+[node name="MeshInstance3D85" type="MeshInstance3D" parent="Planes" unique_id=1185538130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0.19999981, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("86_87dgh")
+
+[node name="MeshInstance3D86" type="MeshInstance3D" parent="Planes" unique_id=451562258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, -0.8000002, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("87_8u5xm")
+
+[node name="MeshInstance3D87" type="MeshInstance3D" parent="Planes" unique_id=1157549891]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -0.8000002, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("87_8u5xm")
+
+[node name="MeshInstance3D88" type="MeshInstance3D" parent="Planes" unique_id=1588367714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, -0.8000002, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("88_6ucxi")
+
+[node name="MeshInstance3D89" type="MeshInstance3D" parent="Planes" unique_id=240127870]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -0.8000002, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("89_rgsek")
+
+[node name="MeshInstance3D90" type="MeshInstance3D" parent="Planes" unique_id=1299080970]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, -0.8000002, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("90_kecnd")
+
+[node name="MeshInstance3D91" type="MeshInstance3D" parent="Planes" unique_id=1827280019]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, -0.8000002, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("91_amyoc")
+
+[node name="MeshInstance3D92" type="MeshInstance3D" parent="Planes" unique_id=1322006429]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, -0.8000002, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("92_oj1p2")
+
+[node name="MeshInstance3D93" type="MeshInstance3D" parent="Planes" unique_id=1042069339]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, -0.8000002, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("93_h1qe2")
+
+[node name="MeshInstance3D94" type="MeshInstance3D" parent="Planes" unique_id=1340533941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.8000002, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("94_fb3uc")
+
+[node name="MeshInstance3D95" type="MeshInstance3D" parent="Planes" unique_id=1286644391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -0.8000002, 0)
+mesh = SubResource("QuadMesh_iy5dr")
+skeleton = NodePath("../..")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

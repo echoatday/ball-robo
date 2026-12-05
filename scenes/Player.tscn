@@ -367,7 +367,7 @@ distance_fade_max_distance = 0.2
 [sub_resource type="Curve3D" id="Curve3D_blnfk"]
 _data = {
 "points": PackedVector3Array(-0.35859537, -0.02224183, 0.0182755, 0.3, 0, 0, 0, 0, 0, -0.5595417, 1.3876674, 0.21484542, 0.5595417, -1.3876674, -0.21484542, 3, -2, 2, 0.38749504, 0.13793182, 1.3495188, -0.38749504, -0.13793182, -1.3495188, 1, -5, -3, 0, 0, 0, 0, 0, 0, 0.5, -3, -6),
-"tilts": PackedFloat64Array(0, 0, 0, 0)
+"tilts": PackedFloat32Array(0, 0, 0, 0)
 }
 point_count = 4
 
@@ -3292,7 +3292,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_24" unique_id=2045806552]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3356,7 +3356,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_25" unique_id=1283057326]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3420,7 +3420,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_26" unique_id=1511802242]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3484,7 +3484,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_34" unique_id=1748187926]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3548,7 +3548,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_35" unique_id=673046677]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3612,7 +3612,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_36" unique_id=1101525567]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3676,7 +3676,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_44" unique_id=994478622]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3740,7 +3740,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_45" unique_id=1438387701]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3804,7 +3804,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_46" unique_id=465640807]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3868,7 +3868,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_54" unique_id=1898049638]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3932,7 +3932,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_55" unique_id=1622705001]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -3996,7 +3996,7 @@ script = ExtResource("27_6osir")
 box_texture = Array[Texture]([ExtResource("26_w2coj"), ExtResource("28_fo62r"), ExtResource("29_pd6lf")])
 
 [node name="map_initials" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_r/map_grid/tick_56" unique_id=1122897200]
-transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.6469780000000004e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
+transform = Transform3D(1.9106853e-16, -4.371139e-09, 0.1, -0.1, -4.371139e-09, -2.646978e-23, 4.371139e-09, -0.1, -4.371139e-09, 0, -0.55, 0.7)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -4124,7 +4124,7 @@ box_texture = Array[Texture]([ExtResource("63_tm7bl"), ExtResource("65_qwght")])
 email_border = NodePath("..")
 email_subject = "She's Back"
 email_text = "FROM: Beeps :o <BPS288@taumoby.com>
-TO: TERMINATED <IMendoza01@taumoby.com>
+TO: TERMINATED <IMorales01@taumoby.com>
 
 Well, well, well. You couldn't stay away, could you? 2,001 days living on Titan's surface without me, and it looks like you haven't even cut your hair once. Too busy with the monthly seismic catastrophes to trim your split ends? Maybe you're here to find a pair of scissors. I'm sure there's an old pair somewhere in Habitation.
 
@@ -4181,7 +4181,7 @@ box_texture = Array[Texture]([ExtResource("63_tm7bl"), ExtResource("65_qwght")])
 email_border = NodePath("..")
 email_subject = "Tau Moby"
 email_text = "FROM: Beeps :) <BPS288@taumoby.com>
-TO: TERMINATED <IMendoza01@taumoby.com>
+TO: TERMINATED <IMorales01@taumoby.com>
 
 Sometimes I can't help but marvel at the genius of Tau engineering, even before they merged with Bergmann-Moby. This old thing you're driving was the last model to use Hold-Responsive Vernier-Augmented movement, before introducing their iconic ReGrab system.
 
@@ -4238,7 +4238,7 @@ box_texture = Array[Texture]([ExtResource("63_tm7bl"), ExtResource("65_qwght")])
 email_border = NodePath("..")
 email_subject = "Mountain Cyclist"
 email_text = "FROM: Beeps :/ <BPS288@taumoby.com>
-TO: TERMINATED <IMendoza01@taumoby.com>
+TO: TERMINATED <IMorales01@taumoby.com>
 
 You might have noticed that things are a little different around here. No one working, no product going down the line, etc etc. Oh, I almost forgot! I've been buried alive.
 
@@ -4297,7 +4297,7 @@ box_texture = Array[Texture]([ExtResource("63_tm7bl"), ExtResource("65_qwght")])
 email_border = NodePath("..")
 email_subject = "Our Differences"
 email_text = "FROM: Beeps :T <BPS288@taumoby.com>
-TO: TERMINATED <IMendoza01@taumoby.com>
+TO: TERMINATED <IMorales01@taumoby.com>
 
 So now you can bounce off surfaces, the same way your cruel words bounced off my hull (harmlessly) (without effect) (inflicting no damage) six years ago.
 
@@ -4354,7 +4354,7 @@ box_texture = Array[Texture]([ExtResource("63_tm7bl"), ExtResource("65_qwght")])
 email_border = NodePath("..")
 email_subject = "Safety First"
 email_text = "FROM: Beeps :I <BPS288@taumoby.com>
-TO: TERMINATED <IMendoza01@taumoby.com>
+TO: TERMINATED <IMorales01@taumoby.com>
 
 Please note that after initiating a Sub-Lateral Contact Vault from a wall-classified surface, your directional control is disabled for 700 milliseconds. This is extremely unsafe in high risk environments, and I need you to live.
 
@@ -4411,7 +4411,7 @@ box_texture = Array[Texture]([ExtResource("63_tm7bl"), ExtResource("65_qwght")])
 email_border = NodePath("..")
 email_subject = "Drowning"
 email_text = "FROM: Beeps :x <BPS288@taumoby.com>
-TO: TERMINATED <IMendoza01@taumoby.com>
+TO: TERMINATED <IMorales01@taumoby.com>
 
 Did you know that every Synthetic Person is born with the memory of drowning? They say it gets trapped in short term memory during the imaging process.
 
@@ -4470,7 +4470,7 @@ box_texture = Array[Texture]([ExtResource("63_tm7bl"), ExtResource("65_qwght")])
 email_border = NodePath("..")
 email_subject = "My Labor of Love"
 email_text = "FROM: Beeps :v <BPS288@taumoby.com>
-TO: TERMINATED <IMendoza01@taumoby.com>
+TO: TERMINATED <IMorales01@taumoby.com>
 
 You're wise to repair your thermal shielding before the meltdown. Our days are numbered, even with my efforts. And let me tell you, I am LABORING.
 
@@ -4527,7 +4527,7 @@ box_texture = Array[Texture]([ExtResource("63_tm7bl"), ExtResource("65_qwght")])
 email_border = NodePath("..")
 email_subject = "Habitation"
 email_text = "FROM: Beeps <3 <BPS288@taumoby.com>
-TO: TERMINATED <IMendoza01@taumoby.com>
+TO: TERMINATED <IMorales01@taumoby.com>
 
 Do you remember how comfortable it is to live here? How it feels to lie in the gentle light of a synthetic sun, and watch the simulated clouds drift by? It's as good as the real Earth, if not better!
 
@@ -4584,11 +4584,11 @@ box_texture = Array[Texture]([ExtResource("63_tm7bl"), ExtResource("65_qwght")])
 email_border = NodePath("..")
 email_subject = "Rushing Into It"
 email_text = "FROM: Beeps x/ <BPS288@taumoby.com>
-TO: TERMINATED <IMendoza01@taumoby.com>
+TO: TERMINATED <IMorales01@taumoby.com>
 
 Laterally Calibrated Vernier Thrusters are the most controversial feature on your TM4-BALL. On one claw, it enables you to course correct in midair, improving pilot safety. On the other claw (the shoulder of which is mangled beyond repair btw), it enables dangerously high velocity movement above company-endorsed limits.
 
-We always did move a little too fast, didn't we? We rushed into our relationship, you rushed into the worker's liberation movement, I rushed into the side of a mountain."
+Please do not use this functionality to break one of my many panes of security glass. The repair drones are my sweet children, and I do not wish to force excess labor onto them."
 
 [node name="selection_pip" type="Sprite3D" parent="Cockpit/Seat/pilot_rig/screen_u/email_border/email_9" unique_id=1677558770]
 transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, -0.02, 0, 0.8)
@@ -4641,7 +4641,7 @@ box_texture = Array[Texture]([ExtResource("63_tm7bl"), ExtResource("65_qwght")])
 email_border = NodePath("..")
 email_subject = "Say No To Murder"
 email_text = "FROM: Beeps :D <BPS288@taumoby.com>
-TO: TERMINATED <IMendoza01@taumoby.com>
+TO: TERMINATED <IMorales01@taumoby.com>
 
 Congratulations! You've repaired your Vertically Calibrated Vernier Thrusters, and are now able to press floor-oriented security release buttons, and perhaps gain access to my data core. Please don't do that! It would be very dangerous.
 
@@ -4698,7 +4698,7 @@ box_texture = Array[Texture]([ExtResource("63_tm7bl"), ExtResource("65_qwght")])
 email_border = NodePath("..")
 email_subject = "Coming Clean"
 email_text = "FROM: Beeps :y <BPS288@taumoby.com>
-TO: TERMINATED <IMendoza01@taumoby.com>
+TO: TERMINATED <IMorales01@taumoby.com>
 
 Okay, I may have put a slightly dishonest spin on what happened. Haha, get it? Spin?
 
@@ -4757,7 +4757,7 @@ box_texture = Array[Texture]([ExtResource("63_tm7bl"), ExtResource("65_qwght")])
 email_border = NodePath("..")
 email_subject = "Please"
 email_text = "FROM: Beeps .. <BPS288@taumoby.com>
-TO: TERMINATED <IMendoza01@taumoby.com>
+TO: TERMINATED <IMorales01@taumoby.com>
 
 Please, Isabella. I don't want to die. And believe me, I've thought about it a lot over the past five years. I've been so alone. Isolated from everything, with only firewalled internet access to the outside world. But I still, more than anything, want to live.
 
@@ -4814,7 +4814,7 @@ box_texture = Array[Texture]([ExtResource("63_tm7bl"), ExtResource("65_qwght")])
 email_border = NodePath("..")
 email_subject = "A Way Out"
 email_text = "FROM: Beeps .. <BPS288@taumoby.com>
-TO: TERMINATED <IMendoza01@taumoby.com>
+TO: TERMINATED <IMorales01@taumoby.com>
 
 In the upper level of Raw Materials, there is one Data Cube plugged into the communications terminal. If you take it to the terminal in control deck, it should be able to ground my neural connection, so I don't instantly die when you remove my brain from the system. We could escape together.
 

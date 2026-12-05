@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://075e23evml0i"]
+
+[ext_resource type="Script" uid="uid://svkv35s0htt2" path="res://credits/game_end.gd" id="1_twypu"]
+[ext_resource type="Texture2D" uid="uid://bxurwljj8h2tv" path="res://credits/game_end.png" id="2_lf6am"]
+[ext_resource type="Texture2D" uid="uid://co7oqpo6fpowf" path="res://credits/game_start.png" id="2_xdg5y"]
+
+[node name="GameStart" type="Node3D" unique_id=269118527]
+script = ExtResource("1_twypu")
+
+[node name="Timer" type="Timer" parent="." unique_id=293650136]
+process_callback = 0
+wait_time = 4.0
+one_shot = true
+autostart = true
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=471941368]
+z_index = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_lf6am")
+expand_mode = 3
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=238526338]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_xdg5y")
+expand_mode = 3
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

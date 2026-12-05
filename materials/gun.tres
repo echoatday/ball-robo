@@ -1,4 +1,4 @@
-[gd_resource type="StandardMaterial3D" load_steps=3 format=3 uid="uid://c83hs1ap8dmee"]
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c83hs1ap8dmee"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_tjy01"]
 noise_type = 2
@@ -10,9 +10,9 @@ cellular_jitter = 7.0
 width = 32
 height = 32
 generate_mipmaps = false
+noise = SubResource("FastNoiseLite_tjy01")
 seamless = true
 seamless_blend_skirt = 1.0
-noise = SubResource("FastNoiseLite_tjy01")
 
 [resource]
 albedo_color = Color(0.215686, 0.215686, 0.215686, 1)
