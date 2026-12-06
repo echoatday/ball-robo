@@ -1,5 +1,7 @@
 extends CharacterBody3D
 
+signal died
+
 @export var camera: Node3D
 @export var camera_gimbal: Node3D
 @export var cockpit: Node3D
@@ -54,6 +56,7 @@ var state_bouncing := false
 var state_boosting := false
 var state_downboosting := false
 var state_dead := false
+var state_stuck := false
 var can_boost := true
 var can_jump := true
 var can_grapple := true
@@ -115,10 +118,18 @@ func _process(_delta: float) -> void:
 	#cockpit.basis = basis
 	#cockpit.position = position
 	
+	if state_stuck:
+		heat += 100
+		
+		if not $StuckArea.has_overlapping_bodies():
+			state_stuck = false
+	
 	if state_looking:
+		pilot_cast.set_enabled(false)
 		camera.rotation = Vector3.ZERO # Camera Movement
 		camera_gimbal.rotation = Vector3.ZERO # Camera Movement
 	else:
+		pilot_cast.set_enabled(true)
 		camera_gimbal.rotate_y(left_aim_amount * 0.002) # Camera Movement
 		camera.rotate_x(up_aim_amount * 0.002) # Camera Movement
 
@@ -234,6 +245,7 @@ func _physics_process(delta: float) -> void:
 	cockpit_light.light_color = Color(heat*0.0005,0.1,0.5-(heat*0.0005))
 	
 	if heat > max_heat:
+		died.emit()
 		state_dead = true
 	
 	if energy < 0:
@@ -303,6 +315,7 @@ func _physics_process(delta: float) -> void:
 			can_grapple = true
 			dead_text.visible = false
 	elif Input.is_action_just_pressed("fire") and pilot_cast.get_collider() == estop_button_body:
+		died.emit()
 		state_dead = true
 		
 	if not regrab_timer.is_stopped():
@@ -533,4 +546,4 @@ func _on_stuck_area_body_entered(_body: Node3D) -> void:
 		state_rolling = true
 		heat += 20
 	elif not state_dead:
-		state_dead = true
+		state_stuck = true

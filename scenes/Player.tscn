@@ -151,6 +151,7 @@
 [ext_resource type="Material" uid="uid://crkiplncnbl6s" path="res://textures/librequake/lq_tech/rw33b_5.tres" id="96_07ay5"]
 [ext_resource type="Material" uid="uid://buqgbbnmpt47b" path="res://textures/librequake/lq_tech/rw33_4b_l.tres" id="97_onyu1"]
 [ext_resource type="Material" uid="uid://w7173v5qlv5u" path="res://textures/librequake/lq_tech/rw33_3.tres" id="98_2cdbf"]
+[ext_resource type="Script" uid="uid://cpvnwt414l8n6" path="res://scripts/ui_timer_text.gd" id="98_v2dqn"]
 [ext_resource type="Material" uid="uid://532rue1sth6u" path="res://textures/librequake/lq_tech/aqconc05.tres" id="99_ksomn"]
 [ext_resource type="Material" uid="uid://cna0mme376ed8" path="res://textures/librequake/lq_tech/rw33b_flat.tres" id="99_xfjxt"]
 [ext_resource type="Material" uid="uid://c73qomv0vbysq" path="res://textures/librequake/lq_tech/rw37_trim1.tres" id="100_we1n3"]
@@ -890,6 +891,7 @@ script = ExtResource("3_84ti5")
 z_distance = 0.11
 fovx = 160.0
 lens = 1
+clip_near = 0.009999999999999998
 clip_far = 400.0
 num_cameras = 5
 camera_environment = ExtResource("4_qycqj")
@@ -4588,7 +4590,7 @@ TO: TERMINATED <IMorales01@taumoby.com>
 
 Laterally Calibrated Vernier Thrusters are the most controversial feature on your TM4-BALL. On one claw, it enables you to course correct in midair, improving pilot safety. On the other claw (the shoulder of which is mangled beyond repair btw), it enables dangerously high velocity movement above company-endorsed limits.
 
-Please do not use this functionality to break one of my many panes of security glass. The repair drones are my sweet children, and I do not wish to force excess labor onto them."
+Please do not use this functionality to break one of my many panes of security glass. The glass repair drones are my sweet children, and I do not wish to force excess labor onto them."
 
 [node name="selection_pip" type="Sprite3D" parent="Cockpit/Seat/pilot_rig/screen_u/email_border/email_9" unique_id=1677558770]
 transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, -0.02, 0, 0.8)
@@ -5438,6 +5440,19 @@ outline_size = 0
 horizontal_alignment = 0
 script = ExtResource("57_difmb")
 
+[node name="timer_text" type="Label3D" parent="Cockpit/Sphere/UI" unique_id=1876431383]
+transform = Transform3D(0.0008485284, 0, -0.0008485284, 0, 0.0011999999, 0, 0.0008485284, 0, 0.0008485284, 0.09, 0.007, -0.05)
+layers = 2
+pixel_size = 0.015
+texture_filter = 0
+modulate = Color(0.47843137, 0.8039216, 0.8039216, 1)
+text = "00:00:00"
+font = ExtResource("9_8bc5l")
+font_size = 200
+outline_size = 0
+horizontal_alignment = 0
+script = ExtResource("98_v2dqn")
+
 [node name="DeadText" type="Label3D" parent="Cockpit/Sphere" unique_id=904329377]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0010524634, -0.06356848)
 layers = 2
@@ -5967,6 +5982,11 @@ pitch_scale = 0.5
 mix_target = 2
 bus = &"SFX_In"
 
+[node name="ToonMachine3" type="AudioStreamPlayer" parent="Audio" unique_id=654216211]
+stream = ExtResource("197_5dwh2")
+mix_target = 2
+bus = &"SFX_In"
+
 [node name="Walk" type="AudioStreamPlayer" parent="Audio" unique_id=1149371550]
 stream = ExtResource("164_rabc0")
 volume_db = 4.0
@@ -6066,11 +6086,7 @@ pitch_scale = 0.75
 mix_target = 2
 bus = &"SFX_Out"
 
-[node name="ToonMachine3" type="AudioStreamPlayer" parent="Audio" unique_id=654216211]
-stream = ExtResource("197_5dwh2")
-mix_target = 2
-bus = &"SFX_In"
-
+[connection signal="died" from="." to="Cockpit/Sphere/UI/timer_text" method="_on_player_died"]
 [connection signal="body_entered" from="StuckArea" to="." method="_on_stuck_area_body_entered"]
 [connection signal="visibility_changed" from="Cockpit/Seat/pilot_rig/screen_l/main_border/game_section" to="Cockpit/Seat/pilot_rig/screen_l/main_border/game_section" method="_on_visibility_changed"]
 [connection signal="visibility_changed" from="Cockpit/Seat/pilot_rig/screen_l/main_border/memory_section" to="Cockpit/Seat/pilot_rig/screen_l/main_border/memory_section" method="_on_visibility_changed"]

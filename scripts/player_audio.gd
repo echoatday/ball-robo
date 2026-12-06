@@ -187,9 +187,7 @@ func _process(delta: float) -> void:
 			$ThrustInside.stop()
 		
 		if Input.is_action_just_pressed("boost"):
-			if owner.state_rolling and Globals.unlock_downboost:
-				$Boost.play()
-			elif not owner.state_rolling and Globals.unlock_lateralboost:
+			if owner.state_boosting:
 				$Boost.play()
 		
 		if Input.is_action_just_released("fire") and owner.state_rolling and Globals.unlock_spin:
@@ -211,5 +209,27 @@ func _process(delta: float) -> void:
 				$CableEnd.play()
 				$Cable.stop()
 	else:
+		if $WalkInside.playing:
+			$WalkInside.stop()
+		if $WalkInsideTurn.playing:
+			$WalkInsideTurn.stop()
+		if $RollScrape.playing:
+			$RollScrape.stop()
+		if $RollScreen.playing:
+			$RollScreen.stop()
+		if $ToonMove.playing:
+			$ToonMove.stop()
+		if $Walk.playing:
+			$Walk.stop()
+		if $WalkTurn.playing:
+			$WalkTurn.stop()
+		if $WallScrape.playing:
+			$WallScrape.stop()
+		if $RollScrape.playing:
+			$RollScrape.stop()
+		if $Cable.playing:
+			$Cable.stop()
+		if $GrapplePull.playing:
+			$GrapplePull.stop()
 		if $RingMove.playing:
 			$RingMove.stop()

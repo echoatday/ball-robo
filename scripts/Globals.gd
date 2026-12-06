@@ -12,6 +12,7 @@ var self_destruct := false
 var current_checkpoint: int
 var rolled_state := false
 var pipenetwork_state := false
+var savetime := 0
 
 var item_locations: Array[int] = [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28]
 
@@ -54,6 +55,7 @@ func save_game():
 		"current_checkpoint" : current_checkpoint,
 		"rolled_state" : rolled_state,
 		"pipenetwork_state" : pipenetwork_state,
+		"savetime" : savetime,
 		
 		"unlock_door" : unlock_door,
 		"unlock_hatch" : unlock_hatch,
@@ -114,6 +116,7 @@ func load_game():
 	current_checkpoint = json.data["current_checkpoint"]
 	rolled_state = json.data["rolled_state"]
 	pipenetwork_state = json.data["pipenetwork_state"]
+	savetime = json.data["savetime"]
 	
 	unlock_door = json.data["unlock_door"]
 	unlock_hatch = json.data["unlock_hatch"]

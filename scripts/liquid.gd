@@ -41,7 +41,8 @@ func _process(_delta: float) -> void:
 func _physics_process(_delta: float) -> void:
 	if underwater and player and player.global_position.y < global_position.y + 0.1 and is_liquid:
 		if not Globals.unlock_waterproofing:
-			player.state_dead = true
+			player.state_stuck = true
+			player.heat -= 50
 		else:
 			player.state_underwater = true
 			player.state_floating = true
