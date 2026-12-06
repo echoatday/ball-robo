@@ -36,9 +36,9 @@ func _on_body_entered(body: Node3D) -> void:
 		if "primary_room" in child.get_child(1) and not child.get_child(1).primary_room:
 			child.queue_free()
 	
-	get_tree().paused = true
-	await spawn_rooms()
-	get_tree().paused = false
+	#get_tree().paused = true
+	spawn_rooms()
+	#get_tree().paused = false
 	
 
 func _on_body_exited(body: Node3D) -> void:
@@ -47,7 +47,7 @@ func _on_body_exited(body: Node3D) -> void:
 
 func spawn_rooms() -> void:
 	for current in door:
-		#await get_tree().process_frame
+		await get_tree().process_frame
 		if is_instance_valid(current):
 			var direction := Vector3.ZERO
 			var opposite_door := "Door"

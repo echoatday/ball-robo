@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" uid="uid://svkv35s0htt2" path="res://credits/game_end.gd" id="1_twypu"]
 [ext_resource type="Texture2D" uid="uid://bxurwljj8h2tv" path="res://credits/game_end.png" id="2_lf6am"]
-[ext_resource type="Texture2D" uid="uid://co7oqpo6fpowf" path="res://credits/game_start.png" id="2_xdg5y"]
+[ext_resource type="FontFile" uid="uid://6ufyqqecj6o1" path="res://ui/Share_Tech_Mono/ShareTechMono-Regular.ttf" id="3_twypu"]
 
-[node name="GameStart" type="Node3D" unique_id=269118527]
+[node name="GameEnd" type="Node3D" unique_id=269118527]
 script = ExtResource("1_twypu")
 
 [node name="Timer" type="Timer" parent="." unique_id=293650136]
@@ -23,13 +23,37 @@ grow_vertical = 2
 texture = ExtResource("2_lf6am")
 expand_mode = 3
 
-[node name="TextureRect2" type="TextureRect" parent="." unique_id=238526338]
+[node name="Label" type="Label" parent="." unique_id=1664347704]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 28.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.47843137, 0.8039216, 0.8039216, 1)
+theme_override_fonts/font = ExtResource("3_twypu")
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=483579966]
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -14.0
+offset_bottom = 14.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.47843137, 0.8039216, 0.8039216, 1)
+theme_override_fonts/font = ExtResource("3_twypu")
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1509480582]
+z_index = -1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("2_xdg5y")
-expand_mode = 3
+color = Color(0, 0, 0, 1)
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

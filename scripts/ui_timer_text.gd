@@ -25,7 +25,6 @@ func _process(delta: float) -> void:
 	
 	text = str(time_h).pad_zeros(2) +":"+ str(time_m).pad_zeros(2) +":"+ str(time_s).pad_zeros(2) +":"+ str(time_ms).pad_zeros(3)
 
-
 func _on_player_died() -> void:
 	Globals.savetime = display_time
 	Globals.save_game()
