@@ -21,9 +21,10 @@ func _ready() -> void:
 	$Label.text += "Time: " + time_text
 	
 	if completion == 100:
-		$Label2.text = ""
+		$Label2.text = "Thank you, Isabella.\n\n"
 	else:
-		$Label2.text = "hiii"
+		$Label2.text += "Dear Ms. Morales,\n\n"
+		$Label2.text += "Thank you."
 
 func _on_timer_timeout() -> void:
 	$TextureRect.set_visible(false)
