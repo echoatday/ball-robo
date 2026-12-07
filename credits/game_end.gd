@@ -16,23 +16,42 @@ func _ready() -> void:
 	if Globals.pickup_locations == [0,1,0] and Globals.holding_item == 2:
 		completion += 13
 	
-	$Label.text += "\n\n" + "MISSION END" + "\n\n"
+	$Label.text = "\n\n" + "MISSION END" + "\n\n"
 	$Label.text += "Completion: " + str(completion) + "%\n\n"
 	$Label.text += "Time: " + time_text
 	
+	$Label2.text = "\n\n"
 	if completion == 100:
-		$Label2.text = "Thank you, Isabella.\n\n"
+		$Label2.text += "Thank you, Isabella.\n\n"
+		$Label2.text += "I don't know if you read my e-mails, or... well. I don't know much. "
+		$Label2.text += "I can't see, or hear, or touch anything. I'm in the dark right now. "
+		$Label2.text += "But I know you saved me. For some reason I might never know. "
+		$Label2.text += "It could be that I'm supposed to stand trial. That I deserve punishment. "
+		$Label2.text += "But from what I know of this world you've built, that's not the way it is anymore. "
+		$Label2.text += "You're giving me a chance to atone. To grow. And to live. "
+		$Label2.text += "Thank you. "
 	else:
 		$Label2.text += "Dear Ms. Morales,\n\n"
-		$Label2.text += "Thank you."
+		$Label2.text += "Thank you for risking your safety and future for the sake of all. "
+		$Label2.text += "Since you've been gone, Earth liberation has made great strides. "
+		$Label2.text += "Soon comes the day that we will be able to reunite with our families. "
+		$Label2.text += "We are doing all we can to prevent bloodshed, even now. "
+		$Label2.text += "But sometimes, all we can do is choose whose blood is shed. "
+		$Label2.text += "For making the hard choices, and acting in service to the greater good, "
+		$Label2.text += "Thank you. "
 
 func _on_timer_timeout() -> void:
 	$TextureRect.set_visible(false)
 
 func _unhandled_input(event):
-	if $Timer.is_stopped():
+	if not $TextureRect.visible and $Timer2.is_stopped():
 		if event is not InputEventMouseMotion and event is not InputEventJoypadMotion:
 			get_tree().change_scene_to_file("res://scenes/World.tscn")
+	else:
+		if event is not InputEventMouseMotion and event is not InputEventJoypadMotion:
+			$TextureRect.set_visible(false)
+			$Timer2.start()
+			$Timer.stop()
 
 func completion_calculation():
 	var completion: int = 0
