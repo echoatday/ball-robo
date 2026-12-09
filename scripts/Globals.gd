@@ -2,6 +2,7 @@ extends Node
 
 var player: CharacterBody3D
 @onready var world = get_tree().current_scene
+@onready var exe_path = OS.get_executable_path().get_base_dir()
 
 # nothing, cube, brain
 var holding_item := 0
@@ -91,7 +92,7 @@ func save_game():
 		"map_eb" : map_eb
 	}
 	var json_string = JSON.stringify(save_dict)
-	var save_file = FileAccess.open("res://saves/savegame.json", FileAccess.WRITE)
+	var save_file = FileAccess.open(exe_path + "/saves/savegame.json", FileAccess.WRITE)
 	save_file.store_line(json_string)
 	if unlock_energy_1 and unlock_energy_2:
 		player.max_energy = 500
@@ -105,9 +106,9 @@ func load_game():
 	self_destruct = false
 	item_locations = [1, 0, 2]
 	holding_item = 0
-	if not FileAccess.file_exists("res://saves/savegame.json"):
+	if not FileAccess.file_exists(exe_path + "/saves/savegame.json"):
 		return # Error! We don't have a save to load.
-	var save_file = FileAccess.open("res://saves/savegame.json", FileAccess.READ)
+	var save_file = FileAccess.open(exe_path + "/saves/savegame.json", FileAccess.READ)
 	var json = JSON.new()
 	var _parse_result = json.parse(save_file.get_as_text())
 	
@@ -208,13 +209,13 @@ func save_options():
 		"windowed_mode" : windowed_mode
 	}
 	var json_string = JSON.stringify(save_dict)
-	var save_file = FileAccess.open("res://saves/options.json", FileAccess.WRITE)
+	var save_file = FileAccess.open(exe_path + "/saves/options.json", FileAccess.WRITE)
 	save_file.store_line(json_string)
 
 func load_options():
-	if not FileAccess.file_exists("res://saves/options.json"):
+	if not FileAccess.file_exists(exe_path + "/saves/options.json"):
 		return
-	var options_file = FileAccess.open("res://saves/options.json", FileAccess.READ)
+	var options_file = FileAccess.open(exe_path + "/saves/options.json", FileAccess.READ)
 	var json = JSON.new()
 	var _parse_result = json.parse(options_file.get_as_text())
 	input_forward = str_to_var(json.data["input_forward"])

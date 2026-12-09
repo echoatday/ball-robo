@@ -252,7 +252,6 @@ shape = SubResource("ConvexPolygonShape3D_2ea3u")
 stream = ExtResource("10_0g553")
 volume_db = 2.0
 max_db = 0.0
-autoplay = true
 max_distance = 50.0
 panning_strength = 0.75
 bus = &"SFX_Out"

@@ -25,3 +25,8 @@ func _physics_process(_delta: float) -> void:
 		fan.rotate_x(rotate_speed)
 	if grate_on:
 		grate.rotate_x(rotate_speed)
+	
+	if not $SFX.playing:
+		var distance_to_player = global_position.distance_to(Globals.player.global_position)
+		if distance_to_player < 20:
+			$SFX.play()

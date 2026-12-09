@@ -11,10 +11,10 @@ var pushing := true
 func _ready() -> void:
 	path.progress_ratio = start_pos
 	if start_pos == 1.0:
-		$SFX2.play()
+		#$SFX2.play()
 		pushing = false
-	else:
-		$SFX.play()
+	#else:
+		#$SFX.play()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

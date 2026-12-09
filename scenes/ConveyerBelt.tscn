@@ -85,7 +85,6 @@ volume_db = -4.0
 unit_size = 4.0
 max_db = 0.0
 pitch_scale = 16.0
-autoplay = true
 panning_strength = 0.75
 bus = &"SFX_Out"
 parameters/looping = true

@@ -36,9 +36,7 @@ func _on_body_entered(body: Node3D) -> void:
 		if "primary_room" in child.get_child(1) and not child.get_child(1).primary_room:
 			child.queue_free()
 	
-	#get_tree().paused = true
 	spawn_rooms()
-	#get_tree().paused = false
 	
 
 func _on_body_exited(body: Node3D) -> void:
@@ -88,6 +86,6 @@ func spawn_rooms() -> void:
 				
 				current.spawn_position = owner.global_position
 				current.spawn_position +=  current.position - entry_door.position
+				instance.position = current.spawn_position
 				world.add_child(instance)
 				#await get_tree().node_added
-				instance.global_position = current.spawn_position

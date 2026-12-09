@@ -736,7 +736,6 @@ volume_db = 7.0
 unit_size = 40.0
 max_db = 0.0
 pitch_scale = 0.7
-autoplay = true
 max_distance = 200.0
 panning_strength = 0.75
 bus = &"SFX_Out"

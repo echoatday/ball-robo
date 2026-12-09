@@ -23,9 +23,9 @@ func _process(_delta: float) -> void:
 			clicked = true
 			match(button_type):
 				0:
-					var default_file = FileAccess.open("res://saves/newgame.json", FileAccess.READ)
+					var default_file = FileAccess.open(Globals.exe_path + "/saves/newgame.json", FileAccess.READ)
 					var parse_result = default_file.get_as_text()
-					var save_file = FileAccess.open("res://saves/savegame.json", FileAccess.WRITE)
+					var save_file = FileAccess.open(Globals.exe_path + "/saves/savegame.json", FileAccess.WRITE)
 					save_file.store_line(parse_result)
 					owner.state_dead = true
 				1:

@@ -2912,10 +2912,18 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Curve3D" id="Curve3D_id81g"]
+[sub_resource type="Curve3D" id="Curve3D_i83oa"]
 resource_local_to_scene = true
 _data = {
 "points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="Curve3D" id="Curve3D_id81g"]
+resource_local_to_scene = true
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0),
 "tilts": PackedFloat32Array(0, 0)
 }
 point_count = 2
@@ -3041,14 +3049,6 @@ _data = {
 point_count = 2
 
 [sub_resource type="Curve3D" id="Curve3D_v4ops"]
-resource_local_to_scene = true
-_data = {
-"points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0),
-"tilts": PackedFloat32Array(0, 0)
-}
-point_count = 2
-
-[sub_resource type="Curve3D" id="Curve3D_8kkmp"]
 resource_local_to_scene = true
 _data = {
 "points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0),
@@ -5350,31 +5350,31 @@ start_pos = 0.4
 
 [node name="LockedDoor2" parent="." unique_id=1984032725 instance=ExtResource("62_uv1q7")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 34, -45)
-curve = SubResource("Curve3D_id81g")
+curve = SubResource("Curve3D_i83oa")
 
 [node name="MovingPiston29" parent="." unique_id=1980398637 instance=ExtResource("24_otlbm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 9, -44)
-curve = SubResource("Curve3D_ej5ku")
+curve = SubResource("Curve3D_id81g")
 start_pos = 1.0
 
 [node name="MovingPiston30" parent="." unique_id=690434207 instance=ExtResource("24_otlbm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17, 13, -44)
-curve = SubResource("Curve3D_5hvke")
+curve = SubResource("Curve3D_ej5ku")
 start_pos = 1.0
 
 [node name="MovingPiston31" parent="." unique_id=1392742915 instance=ExtResource("24_otlbm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 9, -44)
-curve = SubResource("Curve3D_amm2b")
+curve = SubResource("Curve3D_5hvke")
 start_pos = 1.0
 
 [node name="MovingPiston32" parent="." unique_id=649334059 instance=ExtResource("24_otlbm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 13, -44)
-curve = SubResource("Curve3D_ctnov")
+curve = SubResource("Curve3D_amm2b")
 start_pos = 1.0
 
 [node name="MovingPiston33" parent="." unique_id=655879878 instance=ExtResource("24_otlbm")]
 transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, -20, -1, -37)
-curve = SubResource("Curve3D_yyqc1")
+curve = SubResource("Curve3D_ctnov")
 
 [node name="GrappleTarget2" parent="." unique_id=1429918195 instance=ExtResource("55_ss7a2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52, 38, 0)
@@ -5384,60 +5384,60 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52, 38, -16)
 
 [node name="MovingPiston34" parent="." unique_id=1913463010 instance=ExtResource("24_otlbm")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -49, -8, 21)
-curve = SubResource("Curve3D_kwfhm")
+curve = SubResource("Curve3D_yyqc1")
 
 [node name="MovingPiston35" parent="." unique_id=7563309 instance=ExtResource("24_otlbm")]
 transform = Transform3D(-4.371139e-08, 0, 1, -1, -4.3711385e-08, -4.371139e-08, 4.371139e-08, -1, 0, -56, -4.000001, 12)
-curve = SubResource("Curve3D_t8n5y")
+curve = SubResource("Curve3D_kwfhm")
 start_pos = 1.0
 
 [node name="MovingPiston36" parent="." unique_id=31022303 instance=ExtResource("24_otlbm")]
 transform = Transform3D(-4.371139e-08, 0, 1, -1, -4.3711385e-08, -4.371139e-08, 4.371139e-08, -1, 0, -56, -1.0000005, 28)
-curve = SubResource("Curve3D_a2gl2")
+curve = SubResource("Curve3D_t8n5y")
 
 [node name="MovingPiston37" parent="." unique_id=1987763886 instance=ExtResource("24_otlbm")]
 transform = Transform3D(-4.371139e-08, 0, 1, -1, -4.3711385e-08, -4.371139e-08, 4.371139e-08, -1, 0, -56, -1.0000002, 32)
-curve = SubResource("Curve3D_buw4s")
+curve = SubResource("Curve3D_a2gl2")
 start_pos = 1.0
 
 [node name="MovingPiston38" parent="." unique_id=1970665753 instance=ExtResource("24_otlbm")]
 transform = Transform3D(-4.3711385e-08, -0.70710677, 0.70710677, -1, 3.5527137e-15, -6.181724e-08, 4.371139e-08, -0.70710677, -0.70710677, -47.51472, 0.99999976, 40.48528)
-curve = SubResource("Curve3D_75i4w")
+curve = SubResource("Curve3D_buw4s")
 
 [node name="MovingPiston39" parent="." unique_id=1571772665 instance=ExtResource("24_otlbm")]
 transform = Transform3D(0.258819, -0.9659258, -4.371139e-08, -0.9659258, -0.258819, -4.371139e-08, 3.0908616e-08, 5.3535295e-08, -1, -26.034075, 4.2588186, 56)
-curve = SubResource("Curve3D_gfhnj")
+curve = SubResource("Curve3D_75i4w")
 start_pos = 0.8
 
 [node name="MovingPiston40" parent="." unique_id=960651680 instance=ExtResource("24_otlbm")]
 transform = Transform3D(0.258819, -0.9659258, -4.371139e-08, -0.9659258, -0.258819, -4.371139e-08, 3.0908616e-08, 5.3535295e-08, -1, -22.292894, 5.2247443, 56)
-curve = SubResource("Curve3D_ke73m")
+curve = SubResource("Curve3D_gfhnj")
 start_pos = 0.6
 
 [node name="MovingPiston41" parent="." unique_id=283228398 instance=ExtResource("24_otlbm")]
 transform = Transform3D(0.258819, -0.9659258, -4.371139e-08, -0.9659258, -0.258819, -4.371139e-08, 3.0908616e-08, 5.3535295e-08, -1, -18.551712, 6.1906695, 56)
-curve = SubResource("Curve3D_jpavj")
+curve = SubResource("Curve3D_ke73m")
 start_pos = 0.4
 
 [node name="MovingPiston42" parent="." unique_id=1055333252 instance=ExtResource("24_otlbm")]
 transform = Transform3D(0.258819, -0.9659258, -4.371139e-08, -0.9659258, -0.258819, -4.371139e-08, 3.0908616e-08, 5.3535295e-08, -1, -14.810531, 7.1565957, 56)
-curve = SubResource("Curve3D_2wu2e")
+curve = SubResource("Curve3D_jpavj")
 start_pos = 0.2
 
 [node name="MovingPiston43" parent="." unique_id=483134319 instance=ExtResource("24_otlbm")]
 transform = Transform3D(0.258819, -0.9659258, -4.371139e-08, -0.9659258, -0.258819, -4.371139e-08, 3.0908616e-08, 5.3535295e-08, -1, -11.06935, 8.12252, 56)
-curve = SubResource("Curve3D_h13e3")
+curve = SubResource("Curve3D_2wu2e")
 
 [node name="MovingPiston44" parent="." unique_id=1124268250 instance=ExtResource("24_otlbm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26, 13, -36)
-curve = SubResource("Curve3D_v4ops")
+curve = SubResource("Curve3D_h13e3")
 
 [node name="GrappleTarget4" parent="." unique_id=1224272044 instance=ExtResource("55_ss7a2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52, 38, 31)
 
 [node name="MovingPiston45" parent="." unique_id=256957252 instance=ExtResource("24_otlbm")]
 transform = Transform3D(-4.3711385e-08, -0.70710677, 0.70710677, -1, 3.5527137e-15, -6.181724e-08, 4.371139e-08, -0.70710677, -0.70710677, -4.1213183, 28.999998, 51.878677)
-curve = SubResource("Curve3D_8kkmp")
+curve = SubResource("Curve3D_v4ops")
 start_pos = 1.0
 
 [node name="GrappleTarget5" parent="." unique_id=451735999 instance=ExtResource("55_ss7a2")]
