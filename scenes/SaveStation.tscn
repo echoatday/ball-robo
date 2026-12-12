@@ -316,7 +316,7 @@ points = PackedVector3Array(-1.75, 0.5, 0, -1.75, 0, 0, -2, 0.5, 0, -2, 0, 0, -1
 points = PackedVector3Array(-2, 0, 1, -2, 0.5, 1, -4, 0, 1, -2, 0, -1, -2, 0.5, -1, -4, 0, -1)
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_iy5dr"]
-height = 4.0
+height = 3.0
 radius = 0.2
 
 [node name="SaveStation" type="Node3D" unique_id=195611970 node_paths=PackedStringArray("ui_text", "ui_all", "ui_element", "raycast", "save_trigger")]

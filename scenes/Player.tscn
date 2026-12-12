@@ -289,8 +289,6 @@ material = SubResource("StandardMaterial3D_2cdbf")
 flip_faces = true
 radius = 1.0
 height = 2.0
-radial_segments = 128
-rings = 64
 
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_7s8xn"]
 points = PackedVector3Array(0.05, -0.05, 0, -0.05, 0.05, 0, 0.05, 0.05, 0, -0.05, -0.05, 0, -17, -17, 100, 17, -17, 100, -17, 17, 100, 17, 17, 100)
@@ -774,6 +772,7 @@ collision_layer = 2
 collision_mask = 37
 floor_constant_speed = true
 floor_max_angle = 0.523599
+platform_floor_layers = 1
 safe_margin = 0.01
 script = ExtResource("1_mm6ix")
 camera = NodePath("Cockpit/Seat/camera_gimbal/camera")
@@ -809,6 +808,8 @@ email_reference = NodePath("Cockpit/Seat/pilot_rig/screen_u/email_border")
 shape = SubResource("SphereShape3D_v0m4j")
 
 [node name="StuckArea" type="Area3D" parent="." unique_id=837550511]
+collision_layer = 0
+monitorable = false
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StuckArea" unique_id=190861761]
 shape = SubResource("SphereShape3D_iy5dr")
@@ -853,7 +854,7 @@ script = ExtResource("3_84ti5")
 fovx = 160.0
 lens = 1
 clip_near = 0.00999999999999999
-clip_far = 100.0
+clip_far = 50.0
 num_cameras = 5
 camera_environment = ExtResource("4_qycqj")
 subviewport = NodePath("SubViewport")
@@ -892,7 +893,7 @@ z_distance = 0.11
 fovx = 160.0
 lens = 1
 clip_near = 0.00999999999999999
-clip_far = 400.0
+clip_far = 600.0
 num_cameras = 5
 camera_environment = ExtResource("4_qycqj")
 subviewport = NodePath("SubViewport")
@@ -5813,6 +5814,7 @@ light_energy = 6.0
 light_indirect_energy = 0.0
 light_volumetric_fog_energy = 0.0
 light_specular = 0.0
+light_cull_mask = 4294967293
 spot_range = 50.0
 spot_attenuation = -0.05
 spot_angle = 60.0

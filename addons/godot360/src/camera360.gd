@@ -73,6 +73,7 @@ func _ready() -> void:
 	var quad_mesh := QuadMesh.new()
 	quad_mesh.size = Vector2(2, 2)
 	#quad_mesh.center_offset.x = clip_near # for testing purposes
+	render_quad.ignore_occlusion_culling = true
 	render_quad.mesh = quad_mesh
 	render_quad.layers = render_layer
 	render_quad.mesh.surface_set_material(0, mat)

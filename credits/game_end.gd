@@ -1,8 +1,11 @@
 extends Node3D
 
+var can_press := false
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_HIDDEN)
+	$Timer.start()
 	
 	var final_time := Globals.savetime
 	var time_ms: int = final_time%1000
@@ -41,17 +44,17 @@ func _ready() -> void:
 		$Label2.text += "Thank you. "
 
 func _on_timer_timeout() -> void:
-	$TextureRect.set_visible(false)
+	can_press = true
 
 func _unhandled_input(event):
-	if not $TextureRect.visible and $Timer2.is_stopped():
+	if not $TextureRect.visible and can_press:
 		if event is not InputEventMouseMotion and event is not InputEventJoypadMotion:
 			get_tree().change_scene_to_file("res://scenes/World.tscn")
-	else:
+	elif can_press:
 		if event is not InputEventMouseMotion and event is not InputEventJoypadMotion:
 			$TextureRect.set_visible(false)
 			$Timer2.start()
-			$Timer.stop()
+			$Timer.start()
 
 func completion_calculation():
 	var completion: int = 0

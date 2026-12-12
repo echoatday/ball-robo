@@ -81,7 +81,6 @@ shape = SubResource("ConvexPolygonShape3D_rrwlo")
 
 [node name="SFX" type="AudioStreamPlayer3D" parent="." unique_id=1409970481]
 stream = ExtResource("5_nrfx1")
-volume_db = -4.0
 unit_size = 4.0
 max_db = 0.0
 pitch_scale = 16.0

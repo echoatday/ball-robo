@@ -12,7 +12,6 @@ script = ExtResource("1_twypu")
 
 [node name="Timer" type="Timer" parent="." unique_id=293650136]
 process_callback = 0
-wait_time = 30.0
 one_shot = true
 autostart = true
 
