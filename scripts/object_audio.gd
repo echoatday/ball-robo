@@ -30,11 +30,18 @@ func _process(delta: float) -> void:
 			if not current_fan.startingstopping and not current_fan.active:
 				$BigFan.stop()
 	
-	# store pistons in an array and loop through it?
-	# if a piston starts moving play() and += 1
-	# if no pistons moving stop()
-	# if a piston stops moving play() impulse and -= 1
+	if piston_processing:
+		var none_moving := true
+		for piston in current_pistons:
+			if piston.timer.get_time_left() < 0.05:
+				none_moving = false
+				if not piston.timer.is_stopped():
+					$MovingPistonLoop.play()
+			elif piston.timer.get_time_left() > 0.9 and not $MovingPistonImpulse.playing:
+				$MovingPistonImpulse.play()
 		
+		if none_moving:
+			$MovingPistonLoop.stop()
 
 
 func _on_audio_trigger_area_entered(area: Area3D) -> void:
@@ -58,8 +65,9 @@ func _on_audio_trigger_area_entered(area: Area3D) -> void:
 				current_fan = area.owner
 			fan_number += 1
 		"PistonSoundArea":
-			pass
-		
+			if current_pistons.is_empty():
+				piston_processing = true
+			current_pistons.push_back(area.owner)
 
 
 func _on_audio_trigger_area_exited(area: Area3D) -> void:
@@ -82,4 +90,7 @@ func _on_audio_trigger_area_exited(area: Area3D) -> void:
 				$BigFan.stop()
 				fan_processing = false
 		"PistonSoundArea":
-			pass
+			current_pistons.erase(area.owner)
+			if current_pistons.is_empty():
+				$MovingPistonLoop.stop()
+				piston_processing = false
