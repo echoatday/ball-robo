@@ -67,6 +67,9 @@ _surfaces = [{
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_rrwlo"]
 points = PackedVector3Array(14, 1, 4, 14, 0, 4, 0, 1, 4, 0, 0, 4, 14, 1, 0, 14, 0, 0, 0, 1, 0, 0, 0, 0)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_nrfx1"]
+size = Vector3(20, 10, 10)
+
 [node name="ConveyerBelt" type="StaticBody3D" unique_id=579438279 node_paths=PackedStringArray("belt_mesh")]
 collision_mask = 2
 script = ExtResource("1_ha3om")
@@ -87,3 +90,13 @@ pitch_scale = 16.0
 panning_strength = 0.75
 bus = &"SFX_Out"
 parameters/looping = true
+
+[node name="ConveyerSoundArea" type="Area3D" parent="." unique_id=2027961889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 0, 0)
+collision_layer = 16384
+collision_mask = 0
+monitoring = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ConveyerSoundArea" unique_id=1485747788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 2)
+shape = SubResource("BoxShape3D_nrfx1")

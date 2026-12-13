@@ -686,10 +686,9 @@ horizontal_alignment = 0
 autowrap_trim_flags = 0
 justification_flags = 131
 
-[node name="SFX" type="AudioStreamPlayer3D" parent="." unique_id=1872198218]
+[node name="SFX" type="AudioStreamPlayer" parent="." unique_id=1414315116]
 stream = ExtResource("10_fewta")
-max_db = 5.0
-panning_strength = 0.75
+volume_db = 4.0
 bus = &"SFX_Out"
 
 [node name="SFXin" type="AudioStreamPlayer" parent="." unique_id=1655095559]

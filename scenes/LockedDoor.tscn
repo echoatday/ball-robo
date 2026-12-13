@@ -12,7 +12,7 @@
 resource_local_to_scene = true
 _data = {
 "points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0),
-"tilts": PackedFloat64Array(0, 0)
+"tilts": PackedFloat32Array(0, 0)
 }
 point_count = 2
 
@@ -123,12 +123,9 @@ outline_size = 0
 autowrap_trim_flags = 0
 justification_flags = 131
 
-[node name="SFX" type="AudioStreamPlayer3D" parent="." unique_id=1306036793]
+[node name="SFX" type="AudioStreamPlayer" parent="." unique_id=857486509]
 stream = ExtResource("7_bsxro")
-volume_db = 12.0
-unit_size = 20.0
-max_db = 6.0
-panning_strength = 0.75
+volume_db = 4.0
 bus = &"SFX_Out"
 
 [connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]

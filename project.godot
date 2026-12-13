@@ -122,6 +122,7 @@ lookright={
 3d_physics/layer_3="heat_zones"
 3d_physics/layer_4="menu_items"
 3d_physics/layer_9="grapple_targets"
+3d_physics/layer_15="audiotriggers"
 
 [physics]
 

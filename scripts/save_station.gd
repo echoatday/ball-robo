@@ -193,6 +193,7 @@ func _on_save_trigger_body_entered(body: Node3D) -> void:
 				Globals.map_fw = true
 			28:
 				Globals.map_eb = true
+	collected_state = true
 	
 	Globals.current_checkpoint = level_id
 	Globals.rolled_state = body.state_rolling

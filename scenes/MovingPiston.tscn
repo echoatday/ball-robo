@@ -9,8 +9,6 @@
 [ext_resource type="Material" uid="uid://kl6iiscvje6y" path="res://textures/librequake/lq_tech/aqf074.tres" id="6_8smva"]
 [ext_resource type="Material" uid="uid://bc3pm15xm8hrq" path="res://textures/librequake/lq_tech/metalstrip_1.tres" id="8_g2gc3"]
 [ext_resource type="Material" uid="uid://bscvyj8c4bgxv" path="res://textures/librequake/lq_tech/doortrak2.tres" id="9_kwwsn"]
-[ext_resource type="AudioStream" uid="uid://b5oqf5jisnamb" path="res://audio/level_objects/piston.ogg" id="10_ih00t"]
-[ext_resource type="AudioStream" uid="uid://dbkjwidmu2vcs" path="res://audio/level_objects/pistonend.ogg" id="11_yu2ng"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_g2gc3"]
 _surfaces = [{
@@ -108,6 +106,9 @@ points = PackedVector3Array(4.5, 4.5, 0.5000005, 5.0000005, 5.0000005, 0, 4.5, -
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_1dtlk"]
 points = PackedVector3Array(4.5, -0.5, 0.5, 5, -1, 0, -0.5, -0.5, 0.5, -1, -1, 0, 4.5, -0.5, 0, -0.5, -0.5, 0)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_kwwsn"]
+size = Vector3(20, 20, 20)
+
 [node name="MovingPiston" type="Path3D" unique_id=850175750]
 curve = ExtResource("1_np8sq")
 script = ExtResource("2_vcq7f")
@@ -175,19 +176,11 @@ shape = SubResource("ConvexPolygonShape3D_1dtlk")
 [node name="Timer" type="Timer" parent="." unique_id=326014359]
 one_shot = true
 
-[node name="SFX" type="AudioStreamPlayer3D" parent="." unique_id=2018880074]
-stream = ExtResource("10_ih00t")
-volume_db = -6.0
-max_db = 0.0
-max_distance = 50.0
-panning_strength = 0.75
-bus = &"SFX_Out"
+[node name="PistonSoundArea" type="Area3D" parent="." unique_id=1171712225]
+collision_layer = 16384
+collision_mask = 0
+monitoring = false
 
-[node name="SFX2" type="AudioStreamPlayer3D" parent="." unique_id=1408529651]
-stream = ExtResource("11_yu2ng")
-volume_db = -6.0
-max_db = 0.0
-pitch_scale = 0.7
-max_distance = 50.0
-panning_strength = 0.75
-bus = &"SFX_Out"
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PistonSoundArea" unique_id=456653534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2, 5)
+shape = SubResource("BoxShape3D_kwwsn")

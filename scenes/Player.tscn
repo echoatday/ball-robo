@@ -198,6 +198,11 @@
 [ext_resource type="AudioStream" uid="uid://cg1608bkrkdum" path="res://audio/level_objects/grabbox.ogg" id="195_8xyap"]
 [ext_resource type="AudioStream" uid="uid://col0n1gcub1vd" path="res://audio/level_objects/grabbrain.ogg" id="196_5dwh2"]
 [ext_resource type="AudioStream" uid="uid://jdmdk3fii74y" path="res://audio/toonmachine3.ogg" id="197_5dwh2"]
+[ext_resource type="AudioStream" uid="uid://bn57duhi68qrw" path="res://audio/level_objects/rotator.ogg" id="199_n8b5i"]
+[ext_resource type="Script" uid="uid://5dh036vni8oc" path="res://scripts/object_audio.gd" id="199_plc60"]
+[ext_resource type="AudioStream" uid="uid://b0j20ukic1irs" path="res://audio/level_objects/wind.ogg" id="201_fm2o7"]
+[ext_resource type="AudioStream" uid="uid://b5oqf5jisnamb" path="res://audio/level_objects/piston.ogg" id="202_5mvin"]
+[ext_resource type="AudioStream" uid="uid://dbkjwidmu2vcs" path="res://audio/level_objects/pistonend.ogg" id="203_aa4dh"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_v0m4j"]
 radius = 0.9
@@ -765,6 +770,8 @@ _surfaces = [{
 "vertex_count": 60,
 "vertex_data": PackedByteArray("AACAPgAAAAAAAAC/AABAPwAAAAAAAAC/AABAPwAAgD8AAAC/AACAPgAAgD8AAAC/AAAAPwAAAAAAAAC+AABAPwAAAAAAAAC/AACAPgAAAAAAAAC/AAAAPwAAgD8AAAC+AACAPgAAgD8AAAC/AABAPwAAgD8AAAC/AAAAPwAAAAAAAAC+AACAPgAAAAAAAAC/AACAPgAAgD8AAAC/AAAAPwAAgD8AAAC+AAAAPwAAgD8AAAC+AABAPwAAgD8AAAC/AABAPwAAAAAAAAC/AAAAPwAAAAAAAAC+AACAvgAAkD8AAEA/AACAvgAAAAAAAKA+AACAPgAAAAAAAKA+AACAPgAAkD8AAEA/AAAAAAAAgL4AABA/AACAPgAAAAAAAKA+AACAvgAAAAAAAKA+AAAAAAAAYD8AAIA/AACAPgAAkD8AAEA/AACAPgAAAAAAAKA+AAAAAAAAgL4AABA/AAAAAAAAYD8AAIA/AAAAAAAAgL4AABA/AACAvgAAAAAAAKA+AACAvgAAkD8AAEA/AACAvgAAkD8AAEA/AACAPgAAkD8AAEA/AAAAAAAAYD8AAIA/AAAAvwAAwL4AAMC+AAAgvgAAAL4AAMC+AAA4vwAAQD8AADi/AADAvgAAgD8AABi/AAA4vwAAQD8AADi/AAAgvgAAAL4AAMC+AABYvwAAgD8AAIC+AAA4vwAAQD8AADi/AADAvgAAgD8AABi/AAAAvwAAwL4AAMC+AAA4vwAAQD8AADi/AABYvwAAgD8AAIC+AADAvgAAAL4AAAC9AAAgvgAAAL4AAMC+AAAAvwAAwL4AAMC+AABYvwAAgD8AAIC+AADAvgAAAL4AAAC9AAAAvwAAwL4AAMC+AADAvgAAAL4AAAC9AADAvgAAgD8AABi/AAAgvgAAAL4AAMC+AADAvgAAAL4AAAC9AABYvwAAgD8AAIC+AADAvgAAgD8AABi//////////z//////////P/////////8//////////z//fwAA/3//P/9/AAD/f/8//38AAP9//z//f////3//v/9/////f/+//3////9//78yM/9//3//vzIz/3//f/+/MjP/f/9//78yM/9//3//v8zM/3//f/8/zMz/f/9//z/MzP9//3//P8zM/3//f/8/otv//////z+i2///////P6Lb//////8/otv//////z//vwAA/3//P/+/AAD/f/8//78AAP9//z//v9Ft/3//P/+/0W3/f/8//7/Rbf9//z//v9Ft/3//P/8/0W3//wAA/z/Rbf//AAD/P9Ft//8AAP8/0W3//wAA/3//v/9/AAD/f/+//38AAP9//7//fwAAGejlEP+//z8Z6OUQ/7//Pxno5RD/v/8/jfbmI/+//z+N9uYj/7//P4325iP/v/8/Nzwy4/+//z83PDLj/7//Pzc8MuP/v/8/qRboXP///x+pFuhc////H6kW6Fz///8f0anaRAAA/x/RqdpEAAD/H9Gp2kQAAP8f7zv8agAA/x/vO/xqAAD/H+87/GoAAP8frMCClf8//z+swIKV/z//P6zAgpX/P/8/8qlEnf8//z/yqUSd/z//P/KpRJ3/P/8/")
 }]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pnher"]
 
 [node name="Player" type="CharacterBody3D" unique_id=218428464 node_paths=PackedStringArray("camera", "camera_gimbal", "cockpit", "collider", "stuck_area_shape", "sphere", "bounce_sphere", "entire_ui", "reticle", "reticle_pilot", "dummy_reticle", "dummy_reticle2", "box_display", "dead_text", "pilot_cast", "grapple_cable", "grapple_cast", "spin_cast", "pilot_rig", "seat", "cockpit_light", "estop_button", "estop_button_body", "disable_movement_timer", "regrab_timer", "coyote_timer", "lever_timer", "email_reference")]
 physics_interpolation_mode = 1
@@ -6088,6 +6095,53 @@ pitch_scale = 0.75
 mix_target = 2
 bus = &"SFX_Out"
 
+[node name="ObjectAudio" type="Node3D" parent="." unique_id=530288576]
+script = ExtResource("199_plc60")
+
+[node name="FurnaceRotator" type="AudioStreamPlayer" parent="ObjectAudio" unique_id=1901424094]
+stream = ExtResource("199_n8b5i")
+volume_db = -2.0
+pitch_scale = 0.5
+bus = &"SFX_Out"
+parameters/looping = true
+
+[node name="RotatorMedium" type="AudioStreamPlayer" parent="ObjectAudio" unique_id=2018738653]
+stream = ExtResource("199_n8b5i")
+volume_db = 2.0
+bus = &"SFX_Out"
+parameters/looping = true
+
+[node name="ConveyerBelt" type="AudioStreamPlayer" parent="ObjectAudio" unique_id=2126158630]
+stream = ExtResource("167_j7ddg")
+volume_db = -4.0
+pitch_scale = 16.0
+bus = &"SFX_Out"
+parameters/looping = true
+
+[node name="BigFan" type="AudioStreamPlayer" parent="ObjectAudio" unique_id=711124592]
+stream = ExtResource("201_fm2o7")
+volume_db = -4.0
+bus = &"SFX_Out"
+parameters/looping = true
+
+[node name="MovingPistonLoop" type="AudioStreamPlayer" parent="ObjectAudio" unique_id=884463625]
+stream = ExtResource("202_5mvin")
+volume_db = -4.0
+bus = &"SFX_Out"
+
+[node name="MovingPistonImpulse" type="AudioStreamPlayer" parent="ObjectAudio" unique_id=914656824]
+stream = ExtResource("203_aa4dh")
+pitch_scale = 0.7
+bus = &"SFX_Out"
+
+[node name="AudioTrigger" type="Area3D" parent="ObjectAudio" unique_id=498319853]
+collision_layer = 0
+collision_mask = 16384
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ObjectAudio/AudioTrigger" unique_id=1286764914]
+shape = SubResource("BoxShape3D_pnher")
+
 [connection signal="died" from="." to="Cockpit/Sphere/UI/timer_text" method="_on_player_died"]
 [connection signal="body_entered" from="StuckArea" to="." method="_on_stuck_area_body_entered"]
 [connection signal="visibility_changed" from="Cockpit/Seat/pilot_rig/screen_l/main_border/game_section" to="Cockpit/Seat/pilot_rig/screen_l/main_border/game_section" method="_on_visibility_changed"]
@@ -6096,3 +6150,5 @@ bus = &"SFX_Out"
 [connection signal="visibility_changed" from="Cockpit/Seat/pilot_rig/screen_l/main_border/control_section" to="Cockpit/Seat/pilot_rig/screen_l/main_border/control_section" method="_on_visibility_changed"]
 [connection signal="visibility_changed" from="Cockpit/Seat/pilot_rig/screen_l/main_border/quit_section" to="Cockpit/Seat/pilot_rig/screen_l/main_border/quit_section" method="_on_visibility_changed"]
 [connection signal="curve_changed" from="Cockpit/Sphere/Icosphere/Screens/walking/ArmPath" to="Cockpit/Sphere/Icosphere/Screens/walking/ArmPath" method="_on_curve_changed"]
+[connection signal="area_entered" from="ObjectAudio/AudioTrigger" to="ObjectAudio" method="_on_audio_trigger_area_entered"]
+[connection signal="area_exited" from="ObjectAudio/AudioTrigger" to="ObjectAudio" method="_on_audio_trigger_area_exited"]

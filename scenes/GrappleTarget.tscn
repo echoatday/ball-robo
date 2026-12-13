@@ -337,8 +337,6 @@ alpha_cut = 1
 render_priority = 1
 texture = ExtResource("9_2fijd")
 
-[node name="SFX" type="AudioStreamPlayer3D" parent="." unique_id=889327186]
+[node name="SFX" type="AudioStreamPlayer" parent="." unique_id=478710027]
 stream = ExtResource("11_xrngk")
-max_db = 5.0
-panning_strength = 0.75
 bus = &"SFX_Out"

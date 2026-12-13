@@ -219,4 +219,5 @@ func _on_pickup_trigger_body_entered(_body: Node3D) -> void:
 		$RobotOutside0003/OmniLight3D.visible = false
 		$RobotOutside0003/RobotArm0003.visible = false
 		ui_element.visible = false
+		collected_state = true
 		Globals.save_game()
