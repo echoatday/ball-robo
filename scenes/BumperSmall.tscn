@@ -75,7 +75,6 @@ one_shot = true
 
 [node name="SFX" type="AudioStreamPlayer" parent="." unique_id=398179661]
 stream = ExtResource("6_yrjmx")
-volume_db = 4.0
 pitch_scale = 2.0
 bus = &"SFX_Out"
 

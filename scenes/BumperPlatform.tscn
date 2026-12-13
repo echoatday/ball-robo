@@ -118,7 +118,6 @@ shape = SubResource("BoxShape3D_2ts4i")
 
 [node name="SFX" type="AudioStreamPlayer" parent="." unique_id=890943407]
 stream = ExtResource("7_4xm02")
-volume_db = 4.0
 pitch_scale = 1.5
 bus = &"SFX_Out"
 
