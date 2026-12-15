@@ -3417,7 +3417,7 @@ points = PackedVector3Array(-48, -31, 4, -48, -32, 4, -50, -31, 4, -50, -32, 4, 
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_lydop"]
 points = PackedVector3Array(-46, -29, -24, -46, -30, -24, -50, -29, -24, -50, -30, -24, -46, -29, -40, -46, -30, -40, -50, -29, -40, -50, -30, -40)
 
-[sub_resource type="Curve3D" id="Curve3D_dumbr"]
+[sub_resource type="Curve3D" id="Curve3D_ch6ql"]
 resource_local_to_scene = true
 _data = {
 "points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0),
@@ -3425,7 +3425,7 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Curve3D" id="Curve3D_2qxls"]
+[sub_resource type="Curve3D" id="Curve3D_tvy0s"]
 resource_local_to_scene = true
 _data = {
 "points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0),
@@ -6219,11 +6219,11 @@ transform = Transform3D(9, 0, 0, 0, 2, 0, 0, 0, 1, 56, -24, -7)
 
 [node name="LockedSheetDoor" parent="." unique_id=1984032725 instance=ExtResource("56_0kite")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -32, -14, -19.5)
-curve = SubResource("Curve3D_dumbr")
+curve = SubResource("Curve3D_ch6ql")
 
 [node name="LockedSheetDoor2" parent="." unique_id=340486989 instance=ExtResource("56_0kite")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28, -14, -31.5)
-curve = SubResource("Curve3D_2qxls")
+curve = SubResource("Curve3D_tvy0s")
 
 [node name="RotatingTunnel" parent="." unique_id=1028812783 instance=ExtResource("57_0hm2o")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -49, 0, -38)

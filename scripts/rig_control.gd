@@ -10,6 +10,6 @@ func _process(_delta: float) -> void:
 	
 	if not shake_timer.is_stopped():
 		if owner.state_looking:
-			position = position + Vector3(randf_range(-0.004,0.004),randf_range(-0.004,0.004),randf_range(-0.004,0.004))
+			position = position + Vector3(randf_range(-0.001,0.001),randf_range(-0.001,0.001),randf_range(-0.001,0.001))
 		else:
 			position = position + Vector3(randf_range(-0.001,0.001),randf_range(-0.001,0.001),randf_range(-0.001,0.001))

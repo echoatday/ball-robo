@@ -45,7 +45,7 @@ func _on_body_exited(body: Node3D) -> void:
 
 func spawn_rooms() -> void:
 	for current in door:
-		await get_tree().process_frame
+		#await get_tree().process_frame
 		if is_instance_valid(current):
 			var direction := Vector3.ZERO
 			var opposite_door := "Door"
@@ -81,7 +81,7 @@ func spawn_rooms() -> void:
 			
 			if is_instance_valid(StationMap.rooms[current.spawn_room]):
 				var instance = StationMap.rooms[current.spawn_room].instantiate()
-				var entry_door = instance.find_child(opposite_door)
+				var entry_door: Node3D = instance.find_child(opposite_door)
 				instance.get_child(1).this_room = current.spawn_room
 				
 				current.spawn_position = owner.global_position
