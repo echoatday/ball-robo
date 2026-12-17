@@ -1,7 +1,6 @@
 [gd_scene format=4 uid="uid://bjh2lsv65m6lb"]
 
 [ext_resource type="Script" uid="uid://cwu5cf7a0awcd" path="res://addons/func_godot/src/map/func_godot_map.gd" id="1_dx1ry"]
-[ext_resource type="Resource" uid="uid://bkhxcqsquw1yg" path="res://addons/func_godot/func_godot_default_map_settings.tres" id="2_rt4wn"]
 [ext_resource type="Material" uid="uid://cxf4w3sm6fww8" path="res://textures/value_0.tres" id="3_nn3tn"]
 [ext_resource type="Material" uid="uid://nutssommalqb" path="res://textures/librequake/lq_conc/conc1_a1.tres" id="7_8merx"]
 [ext_resource type="Material" uid="uid://btcri4tix0ajh" path="res://textures/librequake/lq_conc/conc1_2.tres" id="7_lcg52"]
@@ -3437,8 +3436,6 @@ point_count = 2
 
 [node name="FuncGodotMap" type="Node3D" parent="." unique_id=312778904]
 script = ExtResource("1_dx1ry")
-local_map_file = "uid://de7w074t86ps2"
-map_settings = ExtResource("2_rt4wn")
 
 [node name="entity_0_worldspawn" type="StaticBody3D" parent="FuncGodotMap" unique_id=1961403379]
 collision_mask = 0
@@ -6148,15 +6145,6 @@ transform = Transform3D(175, 0, 0, 0, 120, 0, 0, 0, 115, 20, 0, -2)
 heat_level = 0
 fog_color = Color(0.27273616, 0.32496983, 0.20500758, 1)
 ambient_light_color = Color(0.8347333, 0.95, 0.8265, 1)
-
-[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1728845328]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -31, -1)
-visible = false
-light_color = Color(1, 0.816445, 0.778427, 1)
-light_energy = 2.0
-light_specular = 0.0
-omni_range = 100.0
-omni_attenuation = 0.0
 
 [node name="DoorNorth" type="Node3D" parent="." unique_id=369027586]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 112, -32, -36)

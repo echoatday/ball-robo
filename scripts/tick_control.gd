@@ -12,12 +12,12 @@ var current_map
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	current_index = int(self.name.remove_chars("tick_"))
-	#var current_room = StationMap.rooms[current_index].instantiate()
-	#current_item = current_room.get_node("Pickup").target_item
-	#current_map = current_room.get_node("SaveStation").target_item
-	#if current_room.has_node("Button"):
-		#current_button = current_room.get_node("Button").target_item
-		#$button_tick.visible = true
+	var current_room: Node = StationMap.rooms[current_index].instantiate()
+	current_item = current_room.get_node("Pickup").target_item
+	current_map = current_room.get_node("SaveStation").target_item
+	if current_room.has_node("Button"):
+		current_button = current_room.get_node("Button").target_item
+		$button_tick.visible = true
 	
 	var display_text = ""
 	match(current_index):
