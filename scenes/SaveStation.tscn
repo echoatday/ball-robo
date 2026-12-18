@@ -607,5 +607,6 @@ stream = ExtResource("14_aggwk")
 mix_target = 2
 bus = &"SFX_In"
 
+[connection signal="visibility_changed" from="." to="." method="_on_visibility_changed"]
 [connection signal="body_entered" from="SaveTrigger" to="." method="_on_save_trigger_body_entered"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -154,14 +154,13 @@ func load_game():
 	
 	player.state_rolling = rolled_state
 	
-	var instance = StationMap.rooms[current_checkpoint].instantiate()
-	var instance_checkpoint_transform = instance.find_child("SaveStation").transform
-	for child in world.get_children():
-		if child != player:
-			child.queue_free()
-	await get_tree().process_frame
-	world.add_child(instance)
-	return(instance_checkpoint_transform)
+	var room_name = "Room" + str(current_checkpoint)
+	var the_room = Globals.world.find_child(room_name)
+	var room_checkpoint_transform = the_room.find_child("SaveStation").transform
+	the_room.position = Vector3.ZERO
+	the_room.set_process_mode(PROCESS_MODE_INHERIT)
+	the_room.visible = true
+	return(room_checkpoint_transform)
 
 
 var input_forward: InputEvent = str_to_var("InputEventKey: keycode=87 (W), mods=none, physical=false, location=unspecified, pressed=true, echo=false")

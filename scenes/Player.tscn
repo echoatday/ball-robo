@@ -858,11 +858,11 @@ cull_mask = 2
 current = true
 far = 500.0
 script = ExtResource("3_84ti5")
-fovx = 160.0
+fovx = 155.0
 lens = 1
 clip_near = 0.00999999999999999
 clip_far = 50.0
-num_cameras = 5
+num_cameras = 3
 camera_environment = ExtResource("4_qycqj")
 subviewport = NodePath("SubViewport")
 metadata/_custom_type_script = "uid://7m0ekawqrbcw"
@@ -897,11 +897,11 @@ current = true
 far = 500.0
 script = ExtResource("3_84ti5")
 z_distance = 0.11
-fovx = 160.0
+fovx = 155.0
 lens = 1
 clip_near = 0.00999999999999999
 clip_far = 600.0
-num_cameras = 5
+num_cameras = 3
 camera_environment = ExtResource("4_qycqj")
 subviewport = NodePath("SubViewport")
 metadata/_custom_type_script = "uid://7m0ekawqrbcw"
@@ -5435,7 +5435,7 @@ wait_time = 300.0
 one_shot = true
 
 [node name="level_text" type="Label3D" parent="Cockpit/Sphere/UI" unique_id=1429863020]
-transform = Transform3D(0.0008485284, 0, 0.0008485284, 0, 0.0012000004, 0, -0.0008485284, 0, 0.0008485284, -0.12, 0.034, -0.037)
+transform = Transform3D(0.0009708207, 0, 0.0007053425, 0, 0.0012000004, 0, -0.0007053425, 0, 0.0009708207, -0.09, 0.029, -0.052)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0
@@ -5449,7 +5449,7 @@ horizontal_alignment = 0
 script = ExtResource("57_difmb")
 
 [node name="timer_text" type="Label3D" parent="Cockpit/Sphere/UI" unique_id=1876431383]
-transform = Transform3D(0.0008485284, 0, -0.0008485284, 0, 0.0011999999, 0, 0.0008485284, 0, 0.0008485284, 0.09, 0.007, -0.05)
+transform = Transform3D(0.0008485284, 0, -0.0008485284, 0, 0.0011999999, 0, 0.0008485284, 0, 0.0008485284, 0.08, 0.026, -0.055)
 layers = 2
 pixel_size = 0.015
 texture_filter = 0

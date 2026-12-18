@@ -1,7 +1,55 @@
 [gd_scene format=3 uid="uid://3ilansp4ikci"]
 
 [ext_resource type="PackedScene" uid="uid://c82iey1rryacy" path="res://scenes/Player.tscn" id="1_dow2d"]
+[ext_resource type="PackedScene" uid="uid://c0is1s88853nj" path="res://scenes/rooms/RoomBlastFurnace.tscn" id="2_nrtoj"]
+[ext_resource type="PackedScene" uid="uid://8hcdekfldd0s" path="res://scenes/rooms/RoomControlDeck.tscn" id="3_i4b1j"]
+[ext_resource type="PackedScene" uid="uid://bj3tcxdbwj20u" path="res://scenes/rooms/RoomCoolingSystem.tscn" id="4_c0d7e"]
+[ext_resource type="PackedScene" uid="uid://diblg12864ctx" path="res://scenes/rooms/RoomEngineBlock.tscn" id="5_o1tcx"]
+[ext_resource type="PackedScene" uid="uid://bnxxyusyhsad4" path="res://scenes/rooms/RoomForgeWorks.tscn" id="6_rpuxp"]
+[ext_resource type="PackedScene" uid="uid://bsai2gp20cknk" path="res://scenes/rooms/RoomHabitation.tscn" id="7_nthub"]
+[ext_resource type="PackedScene" uid="uid://1pkktaypwu43" path="res://scenes/rooms/RoomMoonlitCave.tscn" id="8_44lqw"]
+[ext_resource type="PackedScene" uid="uid://bxvll1iqou1ss" path="res://scenes/rooms/RoomOuterHull.tscn" id="9_dwmkc"]
+[ext_resource type="PackedScene" uid="uid://crm16bl6jflka" path="res://scenes/rooms/RoomPipeNetwork.tscn" id="10_30fn3"]
+[ext_resource type="PackedScene" uid="uid://cmfjmwmeybbrq" path="res://scenes/rooms/RoomPowerShovel.tscn" id="11_dgldv"]
+[ext_resource type="PackedScene" uid="uid://b1r631revkidw" path="res://scenes/rooms/RoomRawMaterials.tscn" id="12_rm3lh"]
+[ext_resource type="PackedScene" uid="uid://bjh2lsv65m6lb" path="res://scenes/rooms/RoomWasteManagement.tscn" id="13_yncth"]
 
 [node name="Node3D" type="Node3D" unique_id=840908749]
 
 [node name="Player" parent="." unique_id=1268744149 instance=ExtResource("1_dow2d")]
+
+[node name="Room24" parent="." unique_id=946987621 instance=ExtResource("8_44lqw")]
+visible = false
+
+[node name="Room25" parent="." unique_id=2031644693 instance=ExtResource("11_dgldv")]
+visible = false
+
+[node name="Room26" parent="." unique_id=2056783493 instance=ExtResource("10_30fn3")]
+visible = false
+
+[node name="Room34" parent="." unique_id=1138657059 instance=ExtResource("9_dwmkc")]
+visible = false
+
+[node name="Room35" parent="." unique_id=197372357 instance=ExtResource("12_rm3lh")]
+visible = false
+
+[node name="Room36" parent="." unique_id=1041072270 instance=ExtResource("13_yncth")]
+visible = false
+
+[node name="Room44" parent="." unique_id=159268437 instance=ExtResource("7_nthub")]
+visible = false
+
+[node name="Room45" parent="." unique_id=1901160722 instance=ExtResource("2_nrtoj")]
+visible = false
+
+[node name="Room46" parent="." unique_id=1438187795 instance=ExtResource("4_c0d7e")]
+visible = false
+
+[node name="Room54" parent="." unique_id=1931250370 instance=ExtResource("3_i4b1j")]
+visible = false
+
+[node name="Room55" parent="." unique_id=1957264946 instance=ExtResource("6_rpuxp")]
+visible = false
+
+[node name="Room56" parent="." unique_id=857827880 instance=ExtResource("5_o1tcx")]
+visible = false

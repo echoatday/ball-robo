@@ -102,6 +102,11 @@ func _ready() -> void:
 	Globals.player = self
 	state_dead = true
 
+	for child in Globals.world.get_children():
+		if child.get_index() > 0:
+			child.set_process_mode(PROCESS_MODE_DISABLED)
+			child.visible = false
+
 func _process(_delta: float) -> void:
 	if fog_counter < 120:
 		var new_fog_color = camera.camera_environment.get_fog_light_color().lerp(fog_color, 0.001*(fog_counter/2))

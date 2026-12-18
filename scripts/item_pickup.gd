@@ -18,7 +18,7 @@ extends Node3D
 var collected_state := false
 
 # Called when the node enters the scene tree for the first time.
-func _ready() -> void:
+func loader() -> void:
 	match(Globals.item_locations[target_item]):
 		0:
 			ui_text.text = "security_1"
@@ -221,3 +221,7 @@ func _on_pickup_trigger_body_entered(_body: Node3D) -> void:
 		ui_element.visible = false
 		collected_state = true
 		Globals.save_game()
+
+
+func _on_visibility_changed() -> void:
+	loader()

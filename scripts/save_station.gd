@@ -24,7 +24,7 @@ extends Node3D
 
 var collected_state := false
 
-func _ready() -> void:
+func loader() -> void:
 	match(Globals.item_locations[target_item]):
 		0:
 			ui_text.text = "security_1"
@@ -193,7 +193,6 @@ func _on_save_trigger_body_entered(body: Node3D) -> void:
 				Globals.map_fw = true
 			28:
 				Globals.map_eb = true
-	collected_state = true
 	
 	Globals.current_checkpoint = level_id
 	Globals.rolled_state = body.state_rolling
@@ -203,8 +202,13 @@ func _on_save_trigger_body_entered(body: Node3D) -> void:
 	$Timer.start()
 	ui_element.visible = false
 	$OmniLight3D2.visible = false
+	collected_state = true
 	Globals.save_game()
 
 
 func _on_timer_timeout() -> void:
 	$OmniLight3D.visible = false
+
+
+func _on_visibility_changed() -> void:
+	loader()
