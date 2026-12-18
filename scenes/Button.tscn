@@ -232,4 +232,5 @@ stream = ExtResource("12_ut2l2")
 mix_target = 2
 bus = &"SFX_In"
 
+[connection signal="visibility_changed" from="." to="." method="_on_visibility_changed"]
 [connection signal="body_entered" from="PickupTrigger" to="." method="_on_pickup_trigger_body_entered"]

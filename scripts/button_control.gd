@@ -24,7 +24,7 @@ const y_pos_pressed := 0.0
 var collected_state := false
 
 # Called when the node enters the scene tree for the first time.
-func _ready() -> void:
+func loader() -> void:
 	match(Globals.item_locations[target_item]):
 		0:
 			ui_text.text = "security_1"
@@ -214,3 +214,7 @@ func _on_pickup_trigger_body_entered(body: Node3D) -> void:
 		$OmniLight3D.visible = false
 		button.position.y = 0
 		pickup_trigger.position.y = -0.2
+
+
+func _on_visibility_changed() -> void:
+	loader()
