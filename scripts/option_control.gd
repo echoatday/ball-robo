@@ -4,6 +4,13 @@ extends Sprite3D
 @export var resolution_buttons: Array[Node3D]
 @export var window_buttons: Array[Node3D]
 
+@export var sfxin_slider: Node3D
+@export var sfxout_slider: Node3D
+@export var music_slider: Node3D
+@onready var sfxin_collision := $inside_slider_body
+@onready var sfxout_collision := $outside_slider_body
+@onready var music_collision := $music_slider_body
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	Globals.load_options()
@@ -43,6 +50,8 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
+	slider(sfxin_slider,sfxin_collision)
+	
 	if Input.is_action_just_released("fire") and Globals.player.state_looking == false:
 		for i in fps_buttons.size():
 			var button = fps_buttons[i]
@@ -152,3 +161,31 @@ func _process(_delta: float) -> void:
 						window_buttons[1].selected = false
 				Globals.save_options()
 		DisplayServer.window_set_mode(Globals.windowed_mode)
+		
+func slider(current_slider: Node3D, current_collision: Node3D) -> void:
+	match current_slider:
+		sfxin_slider:
+			current_slider.position.z = -(Globals.volume_inside * 0.1)
+		sfxout_slider:
+			current_slider.position.z = -(Globals.volume_outside * 0.1)
+		music_slider:
+			current_slider.position.z = -(Globals.volume_music * 0.1)
+	
+	if owner.pilot_cast.get_collider() == current_collision:
+		print(current_slider.position.z)
+		current_slider.selected = true
+		var cast_point = get_parent().to_local(owner.pilot_cast.get_collision_point())
+		cast_point.x -= 0.1
+		cast_point.z = snappedf(cast_point.z, 0.2)
+		current_slider.position.z = cast_point.z
+		if Input.is_action_just_released("fire"):
+			match current_slider:
+				sfxin_slider:
+					Globals.volume_inside = snappedf(-cast_point.z * 4, 0.1)
+				sfxout_slider:
+					Globals.volume_outside = snappedf(-cast_point.z * 4, 0.1)
+				music_slider:
+					Globals.volume_music = snappedf(-cast_point.z * 4, 0.1)
+			Globals.save_options()
+	else:
+		current_slider.selected = false
