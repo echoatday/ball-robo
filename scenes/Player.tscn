@@ -251,7 +251,7 @@ size = Vector3(0.1, 0.5, 1.4)
 size = Vector3(0.1, 0.5, 3.9)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_swmfq"]
-size = Vector3(0.1, 0.6, 2.5)
+size = Vector3(0.1, 0.5, 2.5)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_g6jhj"]
 size = Vector3(0.1, 0.5, 0.5)
@@ -1866,7 +1866,7 @@ vertical_alignment = 2
 line_spacing = -200.0
 
 [node name="inside_slider_body" type="StaticBody3D" parent="Cockpit/Seat/pilot_rig/screen_l/main_border/option_section/option_border" unique_id=2048587107]
-transform = Transform3D(0.99999994, 0, -3.5584096e-15, 2.9802322e-08, 1.0000001, 2.0843221e-15, 3.5584087e-15, -2.084322e-15, 1.0000001, 0, 1.87, -1.47)
+transform = Transform3D(0.99999994, 0, -3.5584096e-15, 2.9802322e-08, 1.0000001, 2.0843221e-15, 3.5584087e-15, -2.084322e-15, 1.0000001, 4.6566126e-10, 1.8590693, -1.5)
 collision_layer = 0
 collision_mask = 0
 
@@ -1888,6 +1888,15 @@ horizontal_alignment = 2
 vertical_alignment = 2
 line_spacing = -200.0
 
+[node name="outside_slider_body" type="StaticBody3D" parent="Cockpit/Seat/pilot_rig/screen_l/main_border/option_section/option_border" unique_id=1711925077]
+transform = Transform3D(0.99999994, 5.9604645e-08, -3.5584096e-15, 2.9802322e-08, 1.0000001, 2.0843223e-15, 3.558409e-15, -2.084322e-15, 1.0000001, 4.5984913e-07, 1.327176, -1.5)
+collision_layer = 0
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cockpit/Seat/pilot_rig/screen_l/main_border/option_section/option_border/outside_slider_body" unique_id=1502030969]
+transform = Transform3D(1, 0, 0, -2.9802322e-08, 0.99999994, 0, 1.4901161e-08, 2.9802322e-08, 0.99999994, 0.17504737, 0.030000001, 0.050000004)
+shape = SubResource("BoxShape3D_swmfq")
+
 [node name="music_text" type="Label3D" parent="Cockpit/Seat/pilot_rig/screen_l/main_border/option_section/option_border" unique_id=2080881209]
 transform = Transform3D(-4.371139e-09, 0, 0.1, 0, 0.1, 0, -0.1, 0, -4.371139e-09, 0.1, 0.62, 0.02)
 layers = 2
@@ -1901,6 +1910,15 @@ outline_size = 0
 horizontal_alignment = 2
 vertical_alignment = 2
 line_spacing = -200.0
+
+[node name="music_slider_body" type="StaticBody3D" parent="Cockpit/Seat/pilot_rig/screen_l/main_border/option_section/option_border" unique_id=1989035898]
+transform = Transform3D(0.99999994, 5.9604645e-08, -3.5584096e-15, 2.9802322e-08, 1.0000001, 2.0843223e-15, 3.558409e-15, -2.084322e-15, 1.0000001, 4.429075e-07, 0.79294217, -1.5)
+collision_layer = 0
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cockpit/Seat/pilot_rig/screen_l/main_border/option_section/option_border/music_slider_body" unique_id=157760776]
+transform = Transform3D(1, 0, 0, -2.9802322e-08, 0.99999994, 0, 1.4901161e-08, 2.9802322e-08, 0.99999994, 0.17504737, 0.030000001, 0.050000004)
+shape = SubResource("BoxShape3D_swmfq")
 
 [node name="inside_slider" type="Sprite3D" parent="Cockpit/Seat/pilot_rig/screen_l/main_border/option_section" unique_id=1815671974]
 transform = Transform3D(0.9999999, 2.9802322e-08, 0, 2.9802322e-08, 1, 0, 3.5584083e-15, -2.0843217e-15, 1.0000001, 0.07999945, 1.7294415, -1.48)
@@ -5959,7 +5977,7 @@ bus = &"SFX_In"
 
 [node name="DeadDrone" type="AudioStreamPlayer" parent="Audio" unique_id=1952149147]
 stream = ExtResource("163_m46cm")
-volume_db = -6.0
+volume_db = -12.0
 mix_target = 2
 bus = &"SFX_In"
 parameters/looping = true
@@ -6032,7 +6050,6 @@ bus = &"SFX_Out"
 
 [node name="Jump" type="AudioStreamPlayer" parent="Audio" unique_id=1233735255]
 stream = ExtResource("166_hoa85")
-volume_db = 4.0
 mix_target = 2
 bus = &"SFX_Out"
 
@@ -6044,7 +6061,6 @@ bus = &"SFX_Out"
 
 [node name="Bounce" type="AudioStreamPlayer" parent="Audio" unique_id=1917177225]
 stream = ExtResource("167_068sr")
-volume_db = 4.0
 mix_target = 2
 bus = &"SFX_Out"
 
@@ -6083,13 +6099,11 @@ parameters/looping = true
 
 [node name="RollStart" type="AudioStreamPlayer" parent="Audio" unique_id=637152569]
 stream = ExtResource("173_rfy5u")
-volume_db = 4.0
 mix_target = 2
 bus = &"SFX_Out"
 
 [node name="RollStop" type="AudioStreamPlayer" parent="Audio" unique_id=16301949]
 stream = ExtResource("174_p18ga")
-volume_db = 4.0
 mix_target = 2
 bus = &"SFX_Out"
 

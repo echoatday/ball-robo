@@ -14,6 +14,10 @@ extends Sprite3D
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	Globals.load_options()
+	AudioServer.set_bus_volume_linear(AudioServer.get_bus_index("SFX_In"), (Globals.volume_inside*0.2))
+	AudioServer.set_bus_volume_linear(AudioServer.get_bus_index("SFX_Out"), (Globals.volume_outside*0.2))
+	AudioServer.set_bus_volume_linear(AudioServer.get_bus_index("Music"), (Globals.volume_music*0.2))
+	
 	match Globals.max_framerate:
 		30:
 			fps_buttons[0].selected = true
@@ -51,6 +55,8 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	slider(sfxin_slider,sfxin_collision)
+	slider(sfxout_slider,sfxout_collision)
+	slider(music_slider,music_collision)
 	
 	if Input.is_action_just_released("fire") and Globals.player.state_looking == false:
 		for i in fps_buttons.size():
@@ -161,31 +167,35 @@ func _process(_delta: float) -> void:
 						window_buttons[1].selected = false
 				Globals.save_options()
 		DisplayServer.window_set_mode(Globals.windowed_mode)
-		
+
+
 func slider(current_slider: Node3D, current_collision: Node3D) -> void:
 	match current_slider:
 		sfxin_slider:
-			current_slider.position.z = -(Globals.volume_inside * 0.1)
+			current_slider.position.z = -(Globals.volume_inside * 2.6) / 10
 		sfxout_slider:
-			current_slider.position.z = -(Globals.volume_outside * 0.1)
+			current_slider.position.z = -(Globals.volume_outside * 2.6) / 10
 		music_slider:
-			current_slider.position.z = -(Globals.volume_music * 0.1)
+			current_slider.position.z = -(Globals.volume_music * 2.6) / 10
 	
 	if owner.pilot_cast.get_collider() == current_collision:
-		print(current_slider.position.z)
 		current_slider.selected = true
 		var cast_point = get_parent().to_local(owner.pilot_cast.get_collision_point())
 		cast_point.x -= 0.1
 		cast_point.z = snappedf(cast_point.z, 0.2)
 		current_slider.position.z = cast_point.z
 		if Input.is_action_just_released("fire"):
+			print(current_slider)
 			match current_slider:
 				sfxin_slider:
-					Globals.volume_inside = snappedf(-cast_point.z * 4, 0.1)
+					Globals.volume_inside = roundi((-cast_point.z / 2.6) * 10)
+					AudioServer.set_bus_volume_linear(AudioServer.get_bus_index("SFX_In"), (Globals.volume_inside*0.2))
 				sfxout_slider:
-					Globals.volume_outside = snappedf(-cast_point.z * 4, 0.1)
+					Globals.volume_outside = roundi((-cast_point.z / 2.6) * 10)
+					AudioServer.set_bus_volume_linear(AudioServer.get_bus_index("SFX_Out"), (Globals.volume_outside*0.2))
 				music_slider:
-					Globals.volume_music = snappedf(-cast_point.z * 4, 0.1)
+					Globals.volume_music = roundi((-cast_point.z / 2.6) * 10)
+					AudioServer.set_bus_volume_linear(AudioServer.get_bus_index("Music"), (Globals.volume_music*0.2))
 			Globals.save_options()
 	else:
 		current_slider.selected = false
