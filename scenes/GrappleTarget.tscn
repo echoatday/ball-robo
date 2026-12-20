@@ -339,4 +339,5 @@ texture = ExtResource("9_2fijd")
 
 [node name="SFX" type="AudioStreamPlayer" parent="." unique_id=478710027]
 stream = ExtResource("11_xrngk")
+volume_db = -6.0
 bus = &"SFX_Out"

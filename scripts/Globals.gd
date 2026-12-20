@@ -1,5 +1,7 @@
 extends Node
 
+signal loading
+
 var player: CharacterBody3D
 @onready var world = get_tree().current_scene
 @onready var exe_path = OS.get_executable_path().get_base_dir()
@@ -160,6 +162,7 @@ func load_game():
 	the_room.position = Vector3.ZERO
 	the_room.set_process_mode(PROCESS_MODE_INHERIT)
 	the_room.visible = true
+	loading.emit()
 	return(room_checkpoint_transform)
 
 

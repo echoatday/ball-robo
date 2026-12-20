@@ -322,6 +322,9 @@ func _physics_process(delta: float) -> void:
 	elif Input.is_action_just_pressed("fire") and pilot_cast.get_collider() == estop_button_body:
 		died.emit()
 		state_dead = true
+	elif Input.is_action_just_pressed("emergency"):
+		died.emit()
+		state_dead = true
 		
 	if not regrab_timer.is_stopped():
 		coyote_timer.stop()

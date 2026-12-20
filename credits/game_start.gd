@@ -7,7 +7,10 @@ func _ready() -> void:
 	Engine.max_fps = 60
 
 func _on_timer_timeout() -> void:
-	if ResourceLoader.THREAD_LOAD_LOADED:
+	if $TextureRect.visible:
+		$TextureRect.visible = false
+		$Timer.start()
+	elif ResourceLoader.THREAD_LOAD_LOADED:
 		var world_scene = ResourceLoader.load_threaded_get("res://scenes/World.tscn")
 		get_tree().change_scene_to_packed(world_scene)
 	else:

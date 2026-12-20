@@ -20,7 +20,7 @@ func _physics_process(_delta: float) -> void:
 				model_open.visible = true
 				model_closed.visible = false
 		else:
-			if model_open.visible:
+			if model_open.visible and not Globals.player.state_grappling:
 				$SFX.play()
 				model_open.visible = false
 				model_closed.visible = true

@@ -1829,6 +1829,7 @@ shape = SubResource("BoxShape3D_2iwf0")
 
 [node name="option_section" type="Node3D" parent="Cockpit/Seat/pilot_rig/screen_l/main_border" unique_id=912796539]
 transform = Transform3D(1, -2.9802322e-08, 0, 0, 1, 0, 0, 0, 1, 0, 0.099999905, 0)
+visible = false
 script = ExtResource("30_1qwah")
 
 [node name="option_border" type="Sprite3D" parent="Cockpit/Seat/pilot_rig/screen_l/main_border/option_section" unique_id=1724616484 node_paths=PackedStringArray("fps_buttons", "resolution_buttons", "window_buttons", "sfxin_slider", "sfxout_slider", "music_slider")]
@@ -2548,7 +2549,6 @@ shape = SubResource("BoxShape3D_nl87q")
 
 [node name="control_section" type="Node3D" parent="Cockpit/Seat/pilot_rig/screen_l/main_border" unique_id=1911329758]
 transform = Transform3D(1, -2.9802322e-08, 0, 0, 1, 0, 0, 0, 1, 0, 0.099999905, 0)
-visible = false
 script = ExtResource("30_1qwah")
 
 [node name="control_border" type="Sprite3D" parent="Cockpit/Seat/pilot_rig/screen_l/main_border/control_section" unique_id=622860738 node_paths=PackedStringArray("rebind_buttons", "sensitivity_slider")]
@@ -6055,7 +6055,7 @@ bus = &"SFX_Out"
 
 [node name="Boost" type="AudioStreamPlayer" parent="Audio" unique_id=261003306]
 stream = ExtResource("167_p18ga")
-volume_db = 4.0
+volume_db = 2.0
 mix_target = 2
 bus = &"SFX_Out"
 

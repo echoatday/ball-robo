@@ -23,7 +23,13 @@ const y_pos_pressed := 0.0
 
 var collected_state := false
 
-# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	Globals.loading.connect(_on_game_load)
+
+func _on_game_load() -> void:
+	loader()
+
+
 func loader() -> void:
 	match(Globals.item_locations[target_item]):
 		0:
@@ -120,6 +126,8 @@ func loader() -> void:
 		button.position.y = 0
 		pickup_trigger.position.y = -0.2
 	else:
+		ui_element.visible = true
+		$OmniLight3D.visible = true
 		button.position.y = 0.75
 		pickup_trigger.position.y = 1
 		

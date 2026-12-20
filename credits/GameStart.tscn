@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://lu4mne7egrri" path="res://credits/game_start.gd" id="1_bblru"]
 [ext_resource type="Material" uid="uid://bpxi0l621ahdn" path="res://materials/cable.tres" id="2_bblru"]
 [ext_resource type="Material" uid="uid://dl2prsr523g2r" path="res://materials/ui_item.tres" id="3_0dims"]
+[ext_resource type="Texture2D" uid="uid://df2avn7odvnsc" path="res://credits/game_start_kbm.png" id="3_cpvy2"]
 [ext_resource type="Material" uid="uid://bhe8qkmrjyxtk" path="res://materials/unit_seat.tres" id="4_cpvy2"]
 [ext_resource type="Material" uid="uid://ct08yrxl6wl3n" path="res://materials/black_back.tres" id="5_x8ons"]
 [ext_resource type="Material" uid="uid://bcmkbj7lgvjwn" path="res://materials/gauge_back.tres" id="6_jyr40"]
@@ -103,6 +104,7 @@ script = ExtResource("1_bblru")
 
 [node name="Timer" type="Timer" parent="." unique_id=293650136]
 process_callback = 0
+wait_time = 2.0
 one_shot = true
 autostart = true
 
@@ -113,6 +115,16 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("1_7wj0d")
+expand_mode = 3
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=684680803]
+z_index = -1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_cpvy2")
 expand_mode = 3
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=759181413]

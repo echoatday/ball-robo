@@ -17,7 +17,13 @@ extends Node3D
 
 var collected_state := false
 
-# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	Globals.loading.connect(_on_game_load)
+
+func _on_game_load() -> void:
+	loader()
+
+
 func loader() -> void:
 	match(Globals.item_locations[target_item]):
 		0:
@@ -116,6 +122,9 @@ func loader() -> void:
 			if collected_state:
 				ui_element.visible = false
 				$RobotOutside0001/OmniLight3D.visible = false
+			else:
+				ui_element.visible = true
+				$RobotOutside0001/OmniLight3D.visible = true
 		1:
 			$RobotOutside0001.visible = false
 			$RobotOutside0002.visible = true
@@ -123,6 +132,9 @@ func loader() -> void:
 			if collected_state:
 				ui_element.visible = false
 				$RobotOutside0002/OmniLight3D.visible = false
+			else:
+				ui_element.visible = true
+				$RobotOutside0002/OmniLight3D.visible = true
 		2:
 			$RobotOutside0001.visible = false
 			$RobotOutside0002.visible = false
@@ -132,7 +144,13 @@ func loader() -> void:
 				$RobotOutside0003/RobotArm0003.visible = false
 				$RobotOutside0003/OmniLight3D.visible = false
 			elif Globals.item_locations[target_item] != 11:
+				ui_element.visible = true
+				$RobotOutside0003/OmniLight3D.visible = true
 				$RobotOutside0003/RobotArm0003.visible = false
+			else:
+				ui_element.visible = true
+				$RobotOutside0003/OmniLight3D.visible = true
+				$RobotOutside0003/RobotArm0003.visible = true
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

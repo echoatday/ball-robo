@@ -24,6 +24,13 @@ extends Node3D
 
 var collected_state := false
 
+func _ready() -> void:
+	Globals.loading.connect(_on_game_load)
+
+func _on_game_load() -> void:
+	loader()
+
+
 func loader() -> void:
 	match(Globals.item_locations[target_item]):
 		0:
@@ -115,8 +122,11 @@ func loader() -> void:
 			collected_state = Globals.map_eb
 	
 	if collected_state:
-				ui_element.visible = false
-				$OmniLight3D2.visible = false
+		ui_element.visible = false
+		$OmniLight3D2.visible = false
+	else:
+		ui_element.visible = true
+		$OmniLight3D2.visible = true
 
 func _process(_delta: float) -> void:
 	if not collected_state:
