@@ -30,6 +30,7 @@
 [ext_resource type="Material" uid="uid://de4nobppqfur8" path="res://textures/librequake/lq_tech/plat_top4.tres" id="24_psdpi"]
 [ext_resource type="Material" uid="uid://b511asbqw76p6" path="res://textures/librequake/lq_utility/black.tres" id="24_q4x11"]
 [ext_resource type="Material" uid="uid://2dpiticqgk5r" path="res://textures/librequake/lq_dev/clip.tres" id="25_rgmxv"]
+[ext_resource type="ArrayOccluder3D" uid="uid://lo03lsq3go40" path="res://scenes/rooms/RoomMoonlitCave.occ" id="27_dvhc0"]
 [ext_resource type="PackedScene" uid="uid://gexycccskxam" path="res://scenes/ItemPickup.tscn" id="29_cqw4j"]
 [ext_resource type="PackedScene" uid="uid://byomuuudncq66" path="res://scenes/CaveFan.tscn" id="32_rgmxv"]
 [ext_resource type="PackedScene" uid="uid://bhke7i3xfrkv4" path="res://scenes/CaveIn.tscn" id="33_si1nr"]
@@ -2542,14 +2543,11 @@ heat_level = 0
 fog_color = Color(0.14, 0.14, 0.2, 1)
 ambient_light_color = Color(0.56, 0.5833333, 0.7, 1)
 
-[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1728845328]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -31, -3)
-visible = false
-light_color = Color(1, 0.816445, 0.778427, 1)
-light_energy = 2.0
-light_specular = 0.0
-omni_range = 100.0
-omni_attenuation = 0.0
+[node name="OccluderInstance3D" type="OccluderInstance3D" parent="." unique_id=1897199059]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, 9.536743e-07, -14.000002, -2.9802322e-08)
+occluder = ExtResource("27_dvhc0")
+bake_mask = 4293918721
+bake_simplification_distance = 1.0
 
 [node name="DoorNorth" type="Node3D" parent="." unique_id=369027586]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 76, -6, -3)

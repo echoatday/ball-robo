@@ -73,6 +73,7 @@
 [ext_resource type="Material" uid="uid://bjcpq13xkp556" path="res://textures/librequake/lq_tech/t_trim2e.tres" id="61_aa2eu"]
 [ext_resource type="PackedScene" uid="uid://kqd0jxf22hsx" path="res://scenes/glass.tscn" id="62_lyf8c"]
 [ext_resource type="Material" uid="uid://c5o37jvjiaf30" path="res://textures/librequake/lq_tech/rw33b_2.tres" id="63_0vrcf"]
+[ext_resource type="ArrayOccluder3D" uid="uid://bvceiaaryohse" path="res://scenes/rooms/RoomHabitation.occ" id="65_tjvqd"]
 [ext_resource type="PackedScene" uid="uid://d1dayeiv365ny" path="res://scenes/LiquidWastewater.tscn" id="73_aa2eu"]
 [ext_resource type="PackedScene" uid="uid://b4xlbhb7f5o31" path="res://scenes/LockedVault.tscn" id="75_0vrcf"]
 [ext_resource type="PackedScene" uid="uid://gexycccskxam" path="res://scenes/ItemPickup.tscn" id="76_rryw6"]
@@ -3503,7 +3504,7 @@ points = PackedVector3Array(-66, 37, 18, -66, 31, 18, -76, 37, 18, -76, 31, 18, 
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_yk525"]
 points = PackedVector3Array(-66, 33, 22, -66, 31, 22, -76, 33, 22, -76, 31, 22, -66, 33, 18, -66, 31, 18, -76, 33, 18, -76, 31, 18)
 
-[sub_resource type="Curve3D" id="Curve3D_7eptn"]
+[sub_resource type="Curve3D" id="Curve3D_x8gqj"]
 resource_local_to_scene = true
 _data = {
 "points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0),
@@ -3511,7 +3512,7 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Curve3D" id="Curve3D_uqmsy"]
+[sub_resource type="Curve3D" id="Curve3D_kwhgk"]
 resource_local_to_scene = true
 _data = {
 "points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0),
@@ -3519,7 +3520,7 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Curve3D" id="Curve3D_gjmh2"]
+[sub_resource type="Curve3D" id="Curve3D_km113"]
 resource_local_to_scene = true
 _data = {
 "points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0),
@@ -6251,14 +6252,11 @@ heat_level = 0
 fog_color = Color(0.48299998, 0.66585, 0.69, 1)
 ambient_light_color = Color(0.8075, 0.95, 0.91437495, 1)
 
-[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1728845328]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -31, -3)
-visible = false
-light_color = Color(1, 0.816445, 0.778427, 1)
-light_energy = 2.0
-light_specular = 0.0
-omni_range = 100.0
-omni_attenuation = 0.0
+[node name="OccluderInstance3D" type="OccluderInstance3D" parent="." unique_id=1006527784]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, 9.536743e-07, -14.000002, -2.9802322e-08)
+occluder = ExtResource("65_tjvqd")
+bake_mask = 4293918721
+bake_simplification_distance = 1.0
 
 [node name="DoorNorth" type="Node3D" parent="." unique_id=369027586]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 68, -9, 4)
@@ -6286,7 +6284,7 @@ transform = Transform3D(35, 0, 0, 0, 1, 0, 0, 0, 55, -17, -2.5, -23)
 
 [node name="MovingPiston" parent="." unique_id=850175750 instance=ExtResource("37_523xk")]
 transform = Transform3D(1.9106855e-15, -1, -4.371139e-08, -4.371139e-08, -4.371139e-08, 1, -1, 0, -4.371139e-08, 6, -8, -70)
-curve = SubResource("Curve3D_7eptn")
+curve = SubResource("Curve3D_x8gqj")
 speed = 2.0
 
 [node name="GrappleTarget" parent="." unique_id=2044146846 instance=ExtResource("40_sa1e0")]
@@ -6339,11 +6337,11 @@ transform = Transform3D(6, 0, 0, 0, 1, 0, 0, 0, 4, -41, 14.2, 54)
 
 [node name="MovingPiston2" parent="." unique_id=532805801 instance=ExtResource("37_523xk")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -64, 15, 44)
-curve = SubResource("Curve3D_uqmsy")
+curve = SubResource("Curve3D_kwhgk")
 
 [node name="LockedDoor2" parent="." unique_id=1984032725 instance=ExtResource("75_0vrcf")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 10, 24.5, -61.5)
-curve = SubResource("Curve3D_gjmh2")
+curve = SubResource("Curve3D_km113")
 
 [node name="Pickup" parent="." unique_id=2011625114 instance=ExtResource("76_rryw6")]
 transform = Transform3D(-0.8660253, 0, -0.5000001, 0, 1, 0, 0.5000001, 0, -0.8660253, -45, 1, 13)

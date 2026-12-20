@@ -2,8 +2,13 @@ extends Node3D
 
 @export var sky_material := Material
 
-@onready var old_position = Globals.player.camera.global_position
-@onready var old_rotation = Globals.player.camera.global_rotation_degrees
+var old_position: Vector3
+var old_rotation: Vector3
+
+func _ready() -> void:
+	if Globals.player is Node3D:
+		old_position = Globals.player.camera.global_position
+		old_rotation = Globals.player.camera.global_rotation_degrees
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:

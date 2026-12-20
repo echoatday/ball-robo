@@ -24,6 +24,7 @@
 [ext_resource type="PackedScene" uid="uid://pmq5sfkyce4m" path="res://scenes/rooms/PipeNetworkTcorridor.tscn" id="20_pabi1"]
 [ext_resource type="PackedScene" uid="uid://buv4qrr1lvopq" path="res://scenes/rooms/PipeNetworkElbow.tscn" id="21_272cy"]
 [ext_resource type="Material" uid="uid://2dpiticqgk5r" path="res://textures/librequake/lq_dev/clip.tres" id="21_nbm2p"]
+[ext_resource type="ArrayOccluder3D" uid="uid://v44bqhid1gmw" path="res://scenes/rooms/RoomPipeNetwork.occ" id="23_01mpx"]
 [ext_resource type="PackedScene" uid="uid://1l2a6wh85vhi" path="res://scenes/RotatorMedium.tscn" id="24_walix"]
 [ext_resource type="Material" uid="uid://bhpx37d0y40ks" path="res://textures/librequake/lq_tech/rw33_5.tres" id="25_tvvgi"]
 [ext_resource type="PackedScene" uid="uid://dsc3ykcodwj3t" path="res://scenes/rooms/PipeNetworkStraight.tscn" id="26_walix"]
@@ -1545,7 +1546,7 @@ points = PackedVector3Array(-36, 5, -34, -36, 4.5, -34, -38, 5, -34, -38, 4.5, -
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_kc5qo"]
 points = PackedVector3Array(-36, 5, -40.999996, -36, 4.5, -40.999996, -38, 5, -39.999996, -38, 4.5, -39.999996, -36, 5, -42, -36, 4.5, -42, -38, 5, -42, -38, 4.5, -42)
 
-[sub_resource type="Curve3D" id="Curve3D_l2xse"]
+[sub_resource type="Curve3D" id="Curve3D_1ouka"]
 resource_local_to_scene = true
 _data = {
 "points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, -7, 0, 0, 0, 0, 0, 0, 0, 0, 0),
@@ -2847,14 +2848,11 @@ heat_level = 0
 fog_color = Color(0.43, 0.33683336, 0.15050001, 1)
 ambient_light_color = Color(0.9, 0.825, 0.71999997, 1)
 
-[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1728845328]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9, -31, -3)
-visible = false
-light_color = Color(1, 0.816445, 0.778427, 1)
-light_energy = 2.0
-light_specular = 0.0
-omni_range = 100.0
-omni_attenuation = 0.0
+[node name="OccluderInstance3D" type="OccluderInstance3D" parent="." unique_id=1307324169]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, 9.536743e-07, -14.000002, -2.9802322e-08)
+occluder = ExtResource("23_01mpx")
+bake_mask = 4293918721
+bake_simplification_distance = 1.0
 
 [node name="DoorNorth" type="Node3D" parent="." unique_id=369027586]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 64, 0, 2)
@@ -2985,4 +2983,4 @@ transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -54.
 
 [node name="MovingPiston" parent="." unique_id=850175750 instance=ExtResource("38_l2xse")]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -46, -12, 32)
-curve = SubResource("Curve3D_l2xse")
+curve = SubResource("Curve3D_1ouka")

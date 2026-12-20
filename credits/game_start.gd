@@ -10,6 +10,10 @@ func _on_timer_timeout() -> void:
 	if $TextureRect.visible:
 		$TextureRect.visible = false
 		$Timer.start()
+	elif $TextureRect2.visible:
+		$Timer.set_wait_time(0.01)
+		$TextureRect2.visible = false
+		$Timer.start()
 	elif ResourceLoader.THREAD_LOAD_LOADED:
 		var world_scene = ResourceLoader.load_threaded_get("res://scenes/World.tscn")
 		get_tree().change_scene_to_packed(world_scene)

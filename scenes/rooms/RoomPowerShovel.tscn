@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://cmfjmwmeybbrq"]
 
 [ext_resource type="Script" uid="uid://cwu5cf7a0awcd" path="res://addons/func_godot/src/map/func_godot_map.gd" id="1_pntcj"]
+[ext_resource type="Resource" uid="uid://bkhxcqsquw1yg" path="res://addons/func_godot/func_godot_default_map_settings.tres" id="2_xwu56"]
 [ext_resource type="Material" uid="uid://duyyhijqq6fup" path="res://textures/librequake/lq_tech/t_tech05.tres" id="3_328e3"]
 [ext_resource type="Material" uid="uid://bc3pm15xm8hrq" path="res://textures/librequake/lq_tech/metalstrip_1.tres" id="4_wgsxr"]
 [ext_resource type="Material" uid="uid://c4a6ou442krg6" path="res://textures/librequake/lq_tech/aqpipe13.tres" id="5_4tsgu"]
@@ -31,6 +32,7 @@
 [ext_resource type="Material" uid="uid://ta0exkdorcp5" path="res://textures/librequake/lq_tech/t_wall05.tres" id="24_qyh1d"]
 [ext_resource type="Material" uid="uid://c888fwas0b5w6" path="res://textures/librequake/lq_terra/gravel3.tres" id="25_qyh1d"]
 [ext_resource type="Material" uid="uid://dc86pwc2k24tw" path="res://textures/librequake/lq_conc/conc1_4.tres" id="26_0ym3h"]
+[ext_resource type="ArrayOccluder3D" uid="uid://cvbc83s8oas0w" path="res://scenes/rooms/RoomPowerShovel.occ" id="27_k4kru"]
 [ext_resource type="PackedScene" uid="uid://1l2a6wh85vhi" path="res://scenes/RotatorMedium.tscn" id="31_icvin"]
 [ext_resource type="PackedScene" uid="uid://cqf3fq38cac7k" path="res://scenes/LiquidLavaShallow.tscn" id="36_0ym3h"]
 [ext_resource type="PackedScene" uid="uid://nf0jiglt354b" path="res://scenes/LiquidGas.tscn" id="36_hvtj3"]
@@ -1283,6 +1285,7 @@ points = PackedVector3Array(144, -30, 4, 144, -34, 4, 126, -30, 4, 126, -34, 4, 
 
 [node name="FuncGodotMap" type="Node3D" parent="." unique_id=312778904]
 script = ExtResource("1_pntcj")
+map_settings = ExtResource("2_xwu56")
 
 [node name="entity_0_worldspawn" type="StaticBody3D" parent="FuncGodotMap" unique_id=919383979]
 collision_mask = 0
@@ -2258,6 +2261,12 @@ transform = Transform3D(203, 0, 0, 0, 200, 0, 0, 0, 148, 42, 0, 2.177)
 heat_level = 0
 fog_color = Color(0.2, 0.18533334, 0.16000001, 1)
 ambient_light_color = Color(0.85, 0.75083333, 0.63750005, 1)
+
+[node name="OccluderInstance3D" type="OccluderInstance3D" parent="." unique_id=671971839]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, 9.536743e-07, -14.000002, -2.9802322e-08)
+occluder = ExtResource("27_k4kru")
+bake_mask = 4293918721
+bake_simplification_distance = 1.0
 
 [node name="DoorNorth" type="Node3D" parent="." unique_id=369027586]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 148, -38, 0)

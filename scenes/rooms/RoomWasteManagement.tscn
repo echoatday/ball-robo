@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://bjh2lsv65m6lb"]
 
 [ext_resource type="Script" uid="uid://cwu5cf7a0awcd" path="res://addons/func_godot/src/map/func_godot_map.gd" id="1_dx1ry"]
+[ext_resource type="Resource" uid="uid://bkhxcqsquw1yg" path="res://addons/func_godot/func_godot_default_map_settings.tres" id="2_61r2c"]
 [ext_resource type="Material" uid="uid://cxf4w3sm6fww8" path="res://textures/value_0.tres" id="3_nn3tn"]
 [ext_resource type="Material" uid="uid://nutssommalqb" path="res://textures/librequake/lq_conc/conc1_a1.tres" id="7_8merx"]
 [ext_resource type="Material" uid="uid://btcri4tix0ajh" path="res://textures/librequake/lq_conc/conc1_2.tres" id="7_lcg52"]
@@ -64,6 +65,7 @@
 [ext_resource type="PackedScene" uid="uid://kqd0jxf22hsx" path="res://scenes/glass.tscn" id="56_amw66"]
 [ext_resource type="PackedScene" uid="uid://d0j8q0jh1xkrj" path="res://scenes/RotatingTunnel.tscn" id="57_0hm2o"]
 [ext_resource type="PackedScene" uid="uid://1l2a6wh85vhi" path="res://scenes/RotatorMedium.tscn" id="58_qn423"]
+[ext_resource type="ArrayOccluder3D" uid="uid://dg82tciq6mtbl" path="res://scenes/rooms/RoomWasteManagement.occ" id="58_stew2"]
 [ext_resource type="PackedScene" uid="uid://7lt2mtpgunn3" path="res://scenes/GrappleTarget.tscn" id="66_ch6ql"]
 [ext_resource type="PackedScene" uid="uid://cqf3fq38cac7k" path="res://scenes/LiquidLavaShallow.tscn" id="67_tvy0s"]
 [ext_resource type="PackedScene" uid="uid://gexycccskxam" path="res://scenes/ItemPickup.tscn" id="68_38ko2"]
@@ -3416,7 +3418,7 @@ points = PackedVector3Array(-48, -31, 4, -48, -32, 4, -50, -31, 4, -50, -32, 4, 
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_lydop"]
 points = PackedVector3Array(-46, -29, -24, -46, -30, -24, -50, -29, -24, -50, -30, -24, -46, -29, -40, -46, -30, -40, -50, -29, -40, -50, -30, -40)
 
-[sub_resource type="Curve3D" id="Curve3D_ch6ql"]
+[sub_resource type="Curve3D" id="Curve3D_rarme"]
 resource_local_to_scene = true
 _data = {
 "points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0),
@@ -3424,7 +3426,7 @@ _data = {
 }
 point_count = 2
 
-[sub_resource type="Curve3D" id="Curve3D_tvy0s"]
+[sub_resource type="Curve3D" id="Curve3D_c2d57"]
 resource_local_to_scene = true
 _data = {
 "points": PackedVector3Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0),
@@ -3436,6 +3438,7 @@ point_count = 2
 
 [node name="FuncGodotMap" type="Node3D" parent="." unique_id=312778904]
 script = ExtResource("1_dx1ry")
+map_settings = ExtResource("2_61r2c")
 
 [node name="entity_0_worldspawn" type="StaticBody3D" parent="FuncGodotMap" unique_id=1961403379]
 collision_mask = 0
@@ -6146,6 +6149,12 @@ heat_level = 0
 fog_color = Color(0.27273616, 0.32496983, 0.20500758, 1)
 ambient_light_color = Color(0.8347333, 0.95, 0.8265, 1)
 
+[node name="OccluderInstance3D" type="OccluderInstance3D" parent="." unique_id=1306320715]
+transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1.0000001, 9.536743e-07, -14.000002, -2.9802322e-08)
+occluder = ExtResource("58_stew2")
+bake_mask = 4293918721
+bake_simplification_distance = 1.0
+
 [node name="DoorNorth" type="Node3D" parent="." unique_id=369027586]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 112, -32, -36)
 script = ExtResource("28_amw66")
@@ -6207,11 +6216,11 @@ transform = Transform3D(9, 0, 0, 0, 2, 0, 0, 0, 1, 56, -24, -7)
 
 [node name="LockedSheetDoor" parent="." unique_id=1984032725 instance=ExtResource("56_0kite")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -32, -14, -19.5)
-curve = SubResource("Curve3D_ch6ql")
+curve = SubResource("Curve3D_rarme")
 
 [node name="LockedSheetDoor2" parent="." unique_id=340486989 instance=ExtResource("56_0kite")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28, -14, -31.5)
-curve = SubResource("Curve3D_tvy0s")
+curve = SubResource("Curve3D_c2d57")
 
 [node name="RotatingTunnel" parent="." unique_id=1028812783 instance=ExtResource("57_0hm2o")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -49, 0, -38)

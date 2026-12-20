@@ -5,6 +5,7 @@
 [ext_resource type="Material" uid="uid://bpxi0l621ahdn" path="res://materials/cable.tres" id="2_bblru"]
 [ext_resource type="Material" uid="uid://dl2prsr523g2r" path="res://materials/ui_item.tres" id="3_0dims"]
 [ext_resource type="Texture2D" uid="uid://df2avn7odvnsc" path="res://credits/game_start_kbm.png" id="3_cpvy2"]
+[ext_resource type="FontFile" uid="uid://6ufyqqecj6o1" path="res://ui/Share_Tech_Mono/ShareTechMono-Regular.ttf" id="4_43q1x"]
 [ext_resource type="Material" uid="uid://bhe8qkmrjyxtk" path="res://materials/unit_seat.tres" id="4_cpvy2"]
 [ext_resource type="Material" uid="uid://ct08yrxl6wl3n" path="res://materials/black_back.tres" id="5_x8ons"]
 [ext_resource type="Material" uid="uid://bcmkbj7lgvjwn" path="res://materials/gauge_back.tres" id="6_jyr40"]
@@ -96,6 +97,18 @@
 [ext_resource type="Material" uid="uid://c83hs1ap8dmee" path="res://materials/gun.tres" id="92_oj1p2"]
 [ext_resource type="Material" uid="uid://v03khpxdagdt" path="res://textures/shade_0.tres" id="93_h1qe2"]
 [ext_resource type="Material" uid="uid://b82donr0anca" path="res://textures/shade_1.tres" id="94_fb3uc"]
+[ext_resource type="PackedScene" uid="uid://1pkktaypwu43" path="res://scenes/rooms/RoomMoonlitCave.tscn" id="97_dyo6b"]
+[ext_resource type="PackedScene" uid="uid://cmfjmwmeybbrq" path="res://scenes/rooms/RoomPowerShovel.tscn" id="98_43q1x"]
+[ext_resource type="PackedScene" uid="uid://crm16bl6jflka" path="res://scenes/rooms/RoomPipeNetwork.tscn" id="99_eubx1"]
+[ext_resource type="PackedScene" uid="uid://bxvll1iqou1ss" path="res://scenes/rooms/RoomOuterHull.tscn" id="100_dwwds"]
+[ext_resource type="PackedScene" uid="uid://b1r631revkidw" path="res://scenes/rooms/RoomRawMaterials.tscn" id="101_matix"]
+[ext_resource type="PackedScene" uid="uid://bjh2lsv65m6lb" path="res://scenes/rooms/RoomWasteManagement.tscn" id="102_m4j62"]
+[ext_resource type="PackedScene" uid="uid://bsai2gp20cknk" path="res://scenes/rooms/RoomHabitation.tscn" id="103_k6giv"]
+[ext_resource type="PackedScene" uid="uid://c0is1s88853nj" path="res://scenes/rooms/RoomBlastFurnace.tscn" id="104_8ckp8"]
+[ext_resource type="PackedScene" uid="uid://bj3tcxdbwj20u" path="res://scenes/rooms/RoomCoolingSystem.tscn" id="105_m48lm"]
+[ext_resource type="PackedScene" uid="uid://8hcdekfldd0s" path="res://scenes/rooms/RoomControlDeck.tscn" id="106_iujtq"]
+[ext_resource type="PackedScene" uid="uid://bnxxyusyhsad4" path="res://scenes/rooms/RoomForgeWorks.tscn" id="107_d1lbl"]
+[ext_resource type="PackedScene" uid="uid://diblg12864ctx" path="res://scenes/rooms/RoomEngineBlock.tscn" id="108_4eq0u"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_iy5dr"]
 
@@ -129,8 +142,22 @@ expand_mode = 3
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=759181413]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 7)
+current = true
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Camera3D" unique_id=1106107905]
+
+[node name="GameText" type="Label3D" parent="Camera3D" unique_id=1286830069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.001, -0.07)
+layers = 2
+pixel_size = 0.0001
+modulate = Color(0.47843137, 0.8039216, 0.8039216, 1)
+text = "Loading"
+font = ExtResource("4_43q1x")
+font_size = 64
+outline_size = 0
 
 [node name="Planes" type="Node3D" parent="." unique_id=1356387191]
+visible = false
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Planes" unique_id=652951218]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 4.2, 0)
@@ -700,5 +727,47 @@ surface_material_override/0 = ExtResource("94_fb3uc")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, -0.8000002, 0)
 mesh = SubResource("QuadMesh_iy5dr")
 skeleton = NodePath("../..")
+
+[node name="Node3D" type="Node3D" parent="." unique_id=1117017944]
+process_mode = 4
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, -10, -10, -65)
+
+[node name="Room24" parent="Node3D" unique_id=1901160722 instance=ExtResource("97_dyo6b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150, 0, 0)
+sky_material = null
+
+[node name="Room25" parent="Node3D" unique_id=478042478 instance=ExtResource("98_43q1x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -700, 0, 0)
+
+[node name="Room26" parent="Node3D" unique_id=2059267019 instance=ExtResource("99_eubx1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 0, 0)
+
+[node name="Room34" parent="Node3D" unique_id=231541338 instance=ExtResource("100_dwwds")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 800, 0, 0)
+
+[node name="Room35" parent="Node3D" unique_id=1274907155 instance=ExtResource("101_matix")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 400, 0)
+
+[node name="Room36" parent="Node3D" unique_id=820736746 instance=ExtResource("102_m4j62")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 400, 400, 0)
+
+[node name="Room44" parent="Node3D" unique_id=1273868161 instance=ExtResource("103_k6giv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 800, 400, 0)
+sky_material = null
+
+[node name="Room45" parent="Node3D" unique_id=1707893768 instance=ExtResource("104_8ckp8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -300, 0, 0)
+
+[node name="Room46" parent="Node3D" unique_id=611788553 instance=ExtResource("105_m48lm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -400, 400, 0)
+
+[node name="Room54" parent="Node3D" unique_id=693493529 instance=ExtResource("106_iujtq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -700, 400, 0)
+
+[node name="Room55" parent="Node3D" unique_id=532457394 instance=ExtResource("107_d1lbl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 300, 200, 0)
+
+[node name="Room56" parent="Node3D" unique_id=1570211 instance=ExtResource("108_4eq0u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50, 0, 0)
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
