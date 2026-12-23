@@ -14,7 +14,9 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 [application]
 
-config/name="Ball Robo"
+config/name="Ball Operator"
+config/description="Get back in the robot. Shut off the last Titan excavator. Reconnect with a lost love."
+config/version="0.1"
 run/main_scene="uid://hm1dx4vl5uif"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="uid://thtkciq2f4n1"

@@ -126,6 +126,7 @@
 [ext_resource type="Script" uid="uid://cqbrn225cwby2" path="res://scripts/email_button.gd" id="63_ype7c"]
 [ext_resource type="ArrayMesh" uid="uid://clqr1td1k4wou" path="res://models/ico_37.obj" id="64_mw4ah"]
 [ext_resource type="ArrayMesh" uid="uid://bif2wpd82jhv7" path="res://models/ico_38.obj" id="65_a608u"]
+[ext_resource type="Script" uid="uid://c42trxbgu5dpf" path="res://scripts/lightemail.gd" id="65_aa4dh"]
 [ext_resource type="Texture2D" uid="uid://cgl0y54ur1wtu" path="res://textures/menus/email_button_selected.png" id="65_qwght"]
 [ext_resource type="ArrayMesh" uid="uid://b14ciimm302bd" path="res://models/ico_39.obj" id="66_12t65"]
 [ext_resource type="ArrayMesh" uid="uid://qu2l2q86hofg" path="res://models/ico_40.obj" id="67_7riei"]
@@ -4107,7 +4108,7 @@ surface_material_override/0 = ExtResource("5_3wou3")
 surface_material_override/1 = ExtResource("24_difmb")
 
 [node name="email_border" type="Sprite3D" parent="Cockpit/Seat/pilot_rig/screen_u" unique_id=2042446608 node_paths=PackedStringArray("emails")]
-transform = Transform3D(-1.2950531, -0.11330255, 0, 0.11330255, -1.2950531, 0, 0, 0, 1.3, 0.9, 0.1, 0)
+transform = Transform3D(-1.25, 1.09278474e-07, 0, -1.09278474e-07, -1.25, 0, 0, 0, 1.25, 1.1, 0.1, 0)
 layers = 2
 cast_shadow = 0
 modulate = Color(0.47843137, 0.8039216, 0.8039216, 1)
@@ -4895,6 +4896,31 @@ collision_mask = 0
 transform = Transform3D(1, 0, 0, -2.9802322e-08, 0.99999994, 0, 1.4901161e-08, 2.9802322e-08, 0.99999994, 0, 0.03, 0)
 shape = SubResource("BoxShape3D_tm7bl")
 
+[node name="lightemail" type="MeshInstance3D" parent="Cockpit/Seat/pilot_rig/screen_u" unique_id=2039105154 node_paths=PackedStringArray("notification_text")]
+transform = Transform3D(-4.371139e-08, 0, 0.833, 0, 0.5, 0, -1, 0, -3.6411585e-08, 1.0495661, 3.2, 3.445)
+layers = 2
+mesh = SubResource("QuadMesh_pnher")
+script = ExtResource("65_aa4dh")
+notification_text = NodePath("../../../../Sphere/MailText")
+
+[node name="glow" type="Sprite3D" parent="Cockpit/Seat/pilot_rig/screen_u/lightemail" unique_id=1753828465]
+transform = Transform3D(6, 0, 0, 0, 9, 0, 0, 0, 6, 0.01, 0, 0.02)
+visible = false
+layers = 2
+modulate = Color(1, 1, 1, 0.78431374)
+double_sided = false
+texture_filter = 0
+texture = ExtResource("20_2cdbf")
+
+[node name="glow_bright" type="Sprite3D" parent="Cockpit/Seat/pilot_rig/screen_u/lightemail/glow" unique_id=902963007]
+transform = Transform3D(0.22216666, -1.7768011e-15, 1.777023e-15, 1.7763568e-15, 0.22222224, 2.9806046e-08, -8.881784e-16, -1.490116e-08, 0.4445, 0, 1.1920929e-07, 0.0016665459)
+visible = false
+layers = 2
+modulate = Color(0.9, 0.9, 0.9, 1)
+double_sided = false
+texture_filter = 0
+texture = ExtResource("21_ksomn")
+
 [node name="array" type="MeshInstance3D" parent="Cockpit/Seat/pilot_rig" unique_id=999686786 node_paths=PackedStringArray("lights", "bright_lights")]
 transform = Transform3D(0.005, 0, 0, 0, 0.005, 0, 0, 0, 0.005, 0, -0.025474988, -0.03727204)
 layers = 2
@@ -5498,7 +5524,18 @@ pixel_size = 0.0001
 modulate = Color(0.47843137, 0.8039216, 0.8039216, 1)
 text = "offline"
 font = ExtResource("9_8bc5l")
-font_size = 64
+font_size = 56
+outline_size = 0
+
+[node name="MailText" type="Label3D" parent="Cockpit/Sphere" unique_id=850426469]
+transform = Transform3D(0.35355338, 0, -0.35355338, 0, 0.5, 0, 0.35355338, 0, 0.35355338, 0.084, 0.016, -0.047)
+visible = false
+layers = 2
+pixel_size = 0.0001
+modulate = Color(0.47843137, 0.8039216, 0.8039216, 1)
+text = "New Mail!"
+font = ExtResource("9_8bc5l")
+font_size = 72
 outline_size = 0
 
 [node name="Icosphere" type="MeshInstance3D" parent="Cockpit/Sphere" unique_id=518802272]

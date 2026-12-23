@@ -1,6 +1,7 @@
 extends Node
 
 signal loading
+signal new_email
 
 var player: CharacterBody3D
 @onready var world = get_tree().current_scene
@@ -279,72 +280,84 @@ func email_display():
 		player.email_reference.emails[0].visible = false
 		player.email_reference.emails[0].collision.set_collision_layer_value(4,false)
 	if unlock_jump:
+		new_email.emit()
 		player.email_reference.emails[1].visible = true
 		player.email_reference.emails[1].collision.set_collision_layer_value(4,true)
 	else:
 		player.email_reference.emails[1].visible = false
 		player.email_reference.emails[1].collision.set_collision_layer_value(4,false)
 	if unlock_roll:
+		new_email.emit()
 		player.email_reference.emails[2].visible = true
 		player.email_reference.emails[2].collision.set_collision_layer_value(4,true)
 	else:
 		player.email_reference.emails[2].visible = false
 		player.email_reference.emails[2].collision.set_collision_layer_value(4,false)
 	if unlock_bounce:
+		new_email.emit()
 		player.email_reference.emails[3].visible = true
 		player.email_reference.emails[3].collision.set_collision_layer_value(4,true)
 	else:
 		player.email_reference.emails[3].visible = false
 		player.email_reference.emails[3].collision.set_collision_layer_value(4,false)
 	if unlock_walljump:
+		new_email.emit()
 		player.email_reference.emails[4].visible = true
 		player.email_reference.emails[4].collision.set_collision_layer_value(4,true)
 	else:
 		player.email_reference.emails[4].visible = false
 		player.email_reference.emails[4].collision.set_collision_layer_value(4,false)
 	if unlock_heat:
+		new_email.emit()
 		player.email_reference.emails[5].visible = true
 		player.email_reference.emails[5].collision.set_collision_layer_value(4,true)
 	else:
 		player.email_reference.emails[5].visible = false
 		player.email_reference.emails[5].collision.set_collision_layer_value(4,false)
 	if unlock_grapple:
+		new_email.emit()
 		player.email_reference.emails[6].visible = true
 		player.email_reference.emails[6].collision.set_collision_layer_value(4,true)
 	else:
 		player.email_reference.emails[6].visible = false
 		player.email_reference.emails[6].collision.set_collision_layer_value(4,false)
 	if unlock_waterproofing:
+		new_email.emit()
 		player.email_reference.emails[7].visible = true
 		player.email_reference.emails[7].collision.set_collision_layer_value(4,true)
 	else:
 		player.email_reference.emails[7].visible = false
 		player.email_reference.emails[7].collision.set_collision_layer_value(4,false)
 	if unlock_lateralboost:
+		new_email.emit()
 		player.email_reference.emails[8].visible = true
 		player.email_reference.emails[8].collision.set_collision_layer_value(4,true)
 	else:
 		player.email_reference.emails[8].visible = false
 		player.email_reference.emails[8].collision.set_collision_layer_value(4,false)
 	if unlock_downboost:
+		new_email.emit()
 		player.email_reference.emails[9].visible = true
 		player.email_reference.emails[9].collision.set_collision_layer_value(4,true)
 	else:
 		player.email_reference.emails[9].visible = false
 		player.email_reference.emails[9].collision.set_collision_layer_value(4,false)
 	if unlock_spin:
+		new_email.emit()
 		player.email_reference.emails[10].visible = true
 		player.email_reference.emails[10].collision.set_collision_layer_value(4,true)
 	else:
 		player.email_reference.emails[10].visible = false
 		player.email_reference.emails[10].collision.set_collision_layer_value(4,false)
 	if unlock_iris:
+		new_email.emit()
 		player.email_reference.emails[11].visible = true
 		player.email_reference.emails[11].collision.set_collision_layer_value(4,true)
 	else:
 		player.email_reference.emails[11].visible = false
 		player.email_reference.emails[11].collision.set_collision_layer_value(4,false)
 	if unlock_vault:
+		new_email.emit()
 		player.email_reference.emails[12].visible = true
 		player.email_reference.emails[12].collision.set_collision_layer_value(4,true)
 	else:
