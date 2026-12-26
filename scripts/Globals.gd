@@ -18,7 +18,8 @@ var rolled_state := false
 var pipenetwork_state := false
 var savetime := 0
 
-var item_locations: Array[int] = [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28]
+const default_item_locations: Array[int] = [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28]
+var item_locations: Array[int] = default_item_locations
 
 var unlock_door := false
 var unlock_hatch := false
@@ -55,7 +56,7 @@ var unlock_heat := true
 
 func save_game():
 	var save_dict = {
-		"item_locations" : item_locations,
+		"item_locations" : item_locations.duplicate(),
 		"current_checkpoint" : current_checkpoint,
 		"rolled_state" : rolled_state,
 		"pipenetwork_state" : pipenetwork_state,
@@ -107,7 +108,7 @@ func save_game():
 
 func load_game():
 	self_destruct = false
-	item_locations = [1, 0, 2]
+	pickup_locations = [1, 0, 2]
 	holding_item = 0
 	if not FileAccess.file_exists(exe_path + "/saves/savegame.json"):
 		return # Error! We don't have a save to load.

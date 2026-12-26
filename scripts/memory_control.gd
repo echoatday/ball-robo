@@ -2,10 +2,6 @@ extends Sprite3D
 
 var selected_slot := 0
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(_delta: float) -> void:
-	pass
-
 
 func save_to_slot() -> void:
 	var slot_file

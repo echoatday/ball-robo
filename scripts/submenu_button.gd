@@ -29,7 +29,16 @@ func _process(_delta: float) -> void:
 					save_file.store_line(parse_result)
 					owner.state_dead = true
 				1:
-					# this is not real yet
+					var default_file = FileAccess.open(Globals.exe_path + "/saves/newgame.json", FileAccess.READ)
+					var parse_result = default_file.get_as_text()
+					var save_file = FileAccess.open(Globals.exe_path + "/saves/savegame.json", FileAccess.WRITE)
+					
+					var new_locations: Array[int] = Globals.item_locations.duplicate()
+					new_locations.shuffle()
+					parse_result = parse_result.replace("[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28]",str(new_locations))
+					var possible_checkpoints = [24,25,26,34,35,36,44,45,46,54,55,56]
+					parse_result = parse_result.replace(":34",":"+str(possible_checkpoints[randi_range(0,11)]))
+					save_file.store_line(parse_result)
 					owner.state_dead = true
 				2:
 					get_parent().get_node("memory_border").save_to_slot()
