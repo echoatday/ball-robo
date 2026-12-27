@@ -71,7 +71,7 @@ func _process(_delta: float) -> void:
 		elif Globals.unlock_downboost and owner.state_rolling and not owner.is_on_floor():
 			lights[8].visible = true
 			lights[6].visible = false
-		elif Globals.unlock_downboost and not owner.state_rolling and owner.can_boost:
+		elif Globals.unlock_lateralboost and not owner.state_rolling and owner.can_boost:
 			lights[6].visible = true
 			lights[8].visible = false
 		else:
